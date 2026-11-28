@@ -72,6 +72,13 @@ gehört weiterhin zum getrennten Kompressionsoperator.
 Mit `rₛ=2GM/c²` und diesen Parametern liegt die reelle Schwelle bei etwa
 `log₂(0,30/rₛ) ≈ 95,03`; die erste ganze Modellstufe unter `rₛ` ist **96**.
 Mit `ℓₚ=1,616255×10⁻³⁵ m` beträgt die erste ganze Modellstufe **114**.
+`firstIntegerCrossing(initial, target)` bestimmt die kleinste nichtnegative
+ganze Zahl `n` mit `initial / 2ⁿ ≤ target`. Die Entscheidung vergleicht die
+exakten Binärwerte der beiden positiven, endlichen JavaScript-Zahlen.
+Dadurch zählt ein Wert knapp über einer Zweierpotenz nicht versehentlich als
+bereits erreichte Schwelle. Die übrigen Modellgrößen bleiben
+Gleitkommarechnungen; Messunsicherheit und Unsicherheit der Konstanten werden
+durch diesen Vergleich nicht entfernt.
 Eine reale Entstehung eines schwarzen Lochs oder eine diskrete Raumstruktur
 folgt aus diesen Rechnungen nicht. Der Schwarzschild-Vergleich verwendet eine
 klassische Formel außerhalb ihres verifizierten Gültigkeitsbereichs für die

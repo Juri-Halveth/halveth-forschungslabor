@@ -45,3 +45,26 @@ test("invalid folds and inputs fail, and inspection steps keep a reopen conditio
   for (const item of Object.values(inspectionQuestions))
     assert.ok(item.question && item.resolution && item.reentry);
 });
+
+test("the first crossing never rounds a value above the boundary down to that boundary", () => {
+  for (let exponent = 0; exponent <= 240; exponent++) {
+    const boundary = 2 ** exponent;
+    assert.equal(firstIntegerCrossing(boundary, 1), exponent);
+    assert.equal(firstIntegerCrossing(boundary * (1 + Number.EPSILON), 1), exponent + 1);
+    assert.equal(firstIntegerCrossing(boundary * (1 - Number.EPSILON), 1), exponent);
+  }
+  assert.equal(firstIntegerCrossing(1, 2 ** -96 * (1 - Number.EPSILON)), 97);
+});
+
+test("the first crossing handles finite extremes without quotient overflow or subnormal rounding", () => {
+  assert.equal(firstIntegerCrossing(Number.MAX_VALUE, Number.MIN_VALUE), 2098);
+  assert.equal(firstIntegerCrossing(5 * Number.MIN_VALUE, Number.MIN_VALUE), 3);
+  assert.equal(firstIntegerCrossing(Number.MIN_VALUE, Number.MAX_VALUE), 0);
+});
+
+test("the first crossing requires positive finite numeric measurements", () => {
+  for (const invalid of [Infinity, -Infinity, NaN, 0, -1, '1', null, undefined]) {
+    assert.throws(() => firstIntegerCrossing(invalid, 1), RangeError);
+    assert.throws(() => firstIntegerCrossing(1, invalid), RangeError);
+  }
+});
