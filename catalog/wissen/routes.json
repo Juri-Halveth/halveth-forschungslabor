@@ -320,18 +320,18 @@
       "files": [
         {
           "path": "branches/fold-resolution-lab/model.js",
-          "bytes": 3316,
-          "sha256": "2d1741c7ece2ab6386aa6cf11d15d6e34b4edfc4b0ec3518a5d93ee400d9b5a3"
+          "bytes": 4387,
+          "sha256": "957744f8d5733689a32390ffd65b912084311dcac39f4f3e74c1cbffb4a79488"
         },
         {
           "path": "branches/fold-resolution-lab/README.md",
-          "bytes": 7079,
-          "sha256": "444453c69ced582330aae66e6450bd2f1252c8d32d73583ef039cc26cc1a5c20"
+          "bytes": 7566,
+          "sha256": "8ac09e97e363a7d82874649a8ae476b096e0f90b62507054c47ebe06878346c3"
         },
         {
           "path": "branches/fold-resolution-lab/model.test.mjs",
-          "bytes": 2417,
-          "sha256": "fe375e37bd16cd6902deb00e8058c2cd7400c7dfd9180aae943b02530735a5b5"
+          "bytes": 3597,
+          "sha256": "df19894aa08dfa53f3acd081a8b51d7abdea0706914b12dc20b8724455e3152b"
         },
         {
           "path": "branches/fold-resolution-lab/fold-motion.test.mjs",

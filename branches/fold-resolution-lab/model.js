@@ -12,8 +12,28 @@ export const G = 6.67430e-11;
 export const C = 299792458;
 
 export function firstIntegerCrossing(initial, target) {
-  if (!(initial > 0) || !(target > 0)) throw new RangeError("positive lengths required");
-  return Math.max(0, Math.ceil(Math.log2(initial / target)));
+  if (![initial, target].every(value => Number.isFinite(value) && value > 0))
+    throw new RangeError("positive finite numeric lengths required");
+  if (initial <= target) return 0;
+  // Compare the exact binary values supplied by the caller. ceil(log2(a/b))
+  // can round down just above a power of two, or overflow for finite a and b.
+  function binaryParts(value) {
+    const view = new DataView(new ArrayBuffer(8));
+    view.setFloat64(0, value);
+    const bits = view.getBigUint64(0);
+    const encodedExponent = Number((bits >> 52n) & 0x7ffn);
+    const fraction = bits & ((1n << 52n) - 1n);
+    const significand = encodedExponent === 0 ? fraction : fraction | (1n << 52n);
+    const exponent = encodedExponent === 0 ? -1074 : encodedExponent - 1075;
+    return {significand, exponent, top: exponent + significand.toString(2).length - 1};
+  }
+  const left = binaryParts(initial), right = binaryParts(target);
+  const candidate = left.top - right.top;
+  const shift = right.exponent + candidate - left.exponent;
+  const reached = shift >= 0
+    ? left.significand <= (right.significand << BigInt(shift))
+    : (left.significand << BigInt(-shift)) <= right.significand;
+  return reached ? candidate : candidate + 1;
 }
 
 export function foldState(folds, parameters = DEFAULTS) {
