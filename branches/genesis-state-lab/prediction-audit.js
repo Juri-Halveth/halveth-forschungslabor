@@ -26,13 +26,16 @@ export function predictMacro(beforeState, actorId) {
 
 export function evaluateMacroPrediction(prediction, observedState = null, originalPrediction = prediction) {
   if (!prediction || typeof prediction !== 'object' || Array.isArray(prediction)) throw new TypeError('Invalid prediction');
-  const { fingerprint, ...fields } = prediction;
+  // Read candidate data once. A Proxy can otherwise expose one value through
+  // property access and another through canonical()'s data descriptors.
+  const candidate = canonical(prediction);
+  const { fingerprint, ...fields } = JSON.parse(candidate);
   if (fields.schema !== SCHEMA || fields.observationRule !== 'genesis.macro-projection.v1'
     || Object.keys(fields).length !== 5 || typeof fingerprint !== 'string'
     || fingerprint !== checksum(fields)) throw new TypeError('Prediction fingerprint or contract mismatch');
   const original = issuedOriginals.get(originalPrediction);
   if (original === undefined) throw new TypeError('A separately retained original prediction is required');
-  if (canonical(prediction) !== original) throw new TypeError('Candidate differs from original prediction');
+  if (candidate !== original) throw new TypeError('Candidate differs from original prediction');
   if (observedState === null) {
     return { schema: 'genesis.prediction-evaluation.v1', status: 'UNKNOWN_NO_OBSERVATION',
       predictionFingerprint: fingerprint, observationKind: null, observed: null };
