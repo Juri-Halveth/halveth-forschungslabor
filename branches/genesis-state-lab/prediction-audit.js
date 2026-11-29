@@ -3,6 +3,9 @@
 import { applyImpulse, canonical, checksum, contentId, createGraph, macroProjection, validateState } from './model.js';
 
 const SCHEMA = 'genesis.prediction.v1';
+// Preserve the exact original separately from any later candidate. This is
+// process-local provenance, not a signature or an external time witness.
+const issuedOriginals = new WeakMap();
 
 export function predictMacro(beforeState, actorId) {
   validateState(beforeState);
@@ -16,15 +19,20 @@ export function predictMacro(beforeState, actorId) {
   };
   // Object freezing protects this in-memory instance; the checksum is a local
   // change indicator, not a signature or a secure timestamp.
-  return Object.freeze({ ...fields, expected: Object.freeze(fields.expected), fingerprint: checksum(fields) });
+  const prediction = Object.freeze({ ...fields, expected: Object.freeze(fields.expected), fingerprint: checksum(fields) });
+  issuedOriginals.set(prediction, canonical(prediction));
+  return prediction;
 }
 
-export function evaluateMacroPrediction(prediction, observedState = null) {
+export function evaluateMacroPrediction(prediction, observedState = null, originalPrediction = prediction) {
   if (!prediction || typeof prediction !== 'object' || Array.isArray(prediction)) throw new TypeError('Invalid prediction');
   const { fingerprint, ...fields } = prediction;
   if (fields.schema !== SCHEMA || fields.observationRule !== 'genesis.macro-projection.v1'
     || Object.keys(fields).length !== 5 || typeof fingerprint !== 'string'
     || fingerprint !== checksum(fields)) throw new TypeError('Prediction fingerprint or contract mismatch');
+  const original = issuedOriginals.get(originalPrediction);
+  if (original === undefined) throw new TypeError('A separately retained original prediction is required');
+  if (canonical(prediction) !== original) throw new TypeError('Candidate differs from original prediction');
   if (observedState === null) {
     return { schema: 'genesis.prediction-evaluation.v1', status: 'UNKNOWN_NO_OBSERVATION',
       predictionFingerprint: fingerprint, observationKind: null, observed: null };

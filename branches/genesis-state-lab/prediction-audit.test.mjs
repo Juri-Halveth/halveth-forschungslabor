@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { canonical, createInitialState } from './model.js';
+import { applyImpulse, canonical, checksum, createGraph, createInitialState, macroProjection } from './model.js';
 import { evaluateMacroPrediction, predictMacro, predictionControlAudit } from './prediction-audit.js';
 
 test('the prediction is fixed before three distinct synthetic observation outcomes', () => {
@@ -22,4 +22,27 @@ test('the evaluation rejects a changed prediction and an invalid observation', (
   assert.throws(() => evaluateMacroPrediction({ ...prediction, expected: { ...prediction.expected, totalSignal: -1 } }), /mismatch/);
   assert.throws(() => evaluateMacroPrediction(prediction, { schema: 'unknown', agents: [] }), /Expected one Genesis state/);
   assert.throws(() => predictMacro(createInitialState(1), 'A999'), /outside the model/);
+});
+
+test('a self-rehashed copy cannot replace the original prediction', () => {
+  const before = createInitialState(1);
+  const original = predictMacro(before, 'A000');
+  const observedState = structuredClone(applyImpulse(before, createGraph(), 'A000', 1).state);
+  observedState.agents[0].signal -= 1;
+  const adjusted = { ...original, expected: macroProjection(observedState) };
+  const { fingerprint: ignored, ...fields } = adjusted;
+  adjusted.fingerprint = checksum(fields);
+
+  assert.equal(evaluateMacroPrediction(original, observedState).status, 'MISMATCH_IN_MODEL_CONTROL');
+  assert.equal(canonical(adjusted.expected), canonical(macroProjection(observedState)));
+  assert.notEqual(adjusted.fingerprint, original.fingerprint);
+  assert.throws(() => evaluateMacroPrediction(adjusted, observedState), /original prediction/);
+  assert.throws(() => evaluateMacroPrediction(adjusted, observedState, original), /original prediction/);
+});
+
+test('serialized predictions need the separately retained original', () => {
+  const original = predictMacro(createInitialState(1), 'A000');
+  const imported = JSON.parse(canonical(original));
+  assert.throws(() => evaluateMacroPrediction(imported), /original prediction/);
+  assert.equal(evaluateMacroPrediction(imported, null, original).status, 'UNKNOWN_NO_OBSERVATION');
 });

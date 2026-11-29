@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { createInitialState } from './model.js';
+import { applyImpulse, checksum, createGraph, createInitialState, macroProjection } from './model.js';
 import { predictMacro } from './prediction-audit.js';
 
 const script = fileURLToPath(new URL('./prediction-process-probe.mjs', import.meta.url));
@@ -31,6 +31,15 @@ test('process evaluator rejects a different input binding and modified candidate
   changed.expected.totalSignal += 1;
   assert.throws(() => run(['evaluate', 'matching'], `${JSON.stringify(changed)}\n`), error =>
     error.stderr.toString().includes('Prediction fingerprint or contract mismatch'));
+  const rehashed = JSON.parse(run(['generate']));
+  const before = createInitialState(1);
+  const differingState = structuredClone(applyImpulse(before, createGraph(), 'A000', 1).state);
+  differingState.agents[0].signal -= 1;
+  rehashed.expected = macroProjection(differingState);
+  const { fingerprint: ignored, ...fields } = rehashed;
+  rehashed.fingerprint = checksum(fields);
+  assert.throws(() => run(['evaluate', 'differing'], `${JSON.stringify(rehashed)}\n`), error =>
+    error.stderr.toString().includes('original prediction'));
   assert.throws(() => run(['evaluate', 'matching'], ''), error =>
     error.stderr.toString().includes('Candidate is not bound to this synthetic input'));
 });

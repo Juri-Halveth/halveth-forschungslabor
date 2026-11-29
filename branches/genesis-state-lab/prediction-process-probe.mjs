@@ -7,6 +7,8 @@ const [command, mode, ...rest] = process.argv.slice(2);
 const seed = 1;
 const actorId = 'A000';
 const before = createInitialState(seed);
+// Captured before reading the candidate or constructing an observation.
+const originalPrediction = predictMacro(before, actorId);
 
 async function readCandidate(stream) {
   const maxLineBytes = 8192;
@@ -27,7 +29,7 @@ async function readCandidate(stream) {
 }
 
 if (command === 'generate' && mode === undefined && rest.length === 0) {
-  process.stdout.write(`${canonical(predictMacro(before, actorId))}\n`);
+  process.stdout.write(`${canonical(originalPrediction)}\n`);
 } else if (command === 'evaluate' && ['pending', 'matching', 'differing'].includes(mode) && rest.length === 0) {
   const record = await readCandidate(process.stdin);
   if (record?.actorId !== actorId || record.beforeContentId !== contentId(before)) {
@@ -41,7 +43,7 @@ if (command === 'generate' && mode === undefined && rest.length === 0) {
       observedState.agents[0].signal -= 1;
     }
   }
-  const evaluation = evaluateMacroPrediction(record, observedState);
+  const evaluation = evaluateMacroPrediction(record, observedState, originalPrediction);
   process.stdout.write(`${canonical({ candidateFingerprint: record.fingerprint, evaluation })}\n`);
 } else {
   throw new TypeError('Usage: generate OR evaluate pending|matching|differing');
