@@ -1,6 +1,6 @@
 # HALVETH Forschungslabor
 
-**Kleine Werkzeuge. Konkrete Modelle. Nachvollziehbare Prüfungen.** Dieses Repository enthält ausgewählte lokale JavaScript- und Python-Bausteine sowie Browserexperimente von Juri im Projekt HALVETH. Eingaben, Grenzen und Gegenproben stehen bei den jeweiligen Modulen.
+Im [Faltlabor](branches/fold-resolution-lab/) kannst du ein ideales Blatt falten. Bei jeder Faltung halbiert sich die Grundfläche des Stapels und die Zahl der Lagen verdoppelt sich. Weitere Browserexperimente und lokale Werkzeuge in JavaScript und Python zeigen, welche Regel sie verwenden und wie du das Ergebnis prüfen kannst.
 
 [**Forschungslabor direkt öffnen**](https://juri-halveth.github.io/halveth-forschungslabor/) · [Wissen & Code](https://juri-halveth.github.io/halveth-forschungslabor/wissen/) · [Modulquellen](branches/)
 
