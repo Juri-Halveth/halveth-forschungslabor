@@ -9,7 +9,14 @@ const TYPES={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset
 export async function createPreview(repoRoot) {
   const root=await fs.realpath(repoRoot),files=new Map();
   for(const entry of publicFiles){
-    const target=path.join(root,entry.sourcePath),stat=await fs.lstat(target),real=await fs.realpath(target);
+    const target=path.join(root,entry.sourcePath);
+    let stat;
+    try { stat=await fs.lstat(target); }
+    catch(error) {
+      if(entry.generatorPath && error.code==='ENOENT') continue;
+      throw error;
+    }
+    const real=await fs.realpath(target);
     if(!stat.isFile()||stat.isSymbolicLink()||!real.startsWith(root+path.sep))throw Error('Public regular file required: '+entry.path);
     files.set('/'+entry.path,{bytes:await fs.readFile(real),type:TYPES[path.extname(entry.path)]||'application/octet-stream'});
   }

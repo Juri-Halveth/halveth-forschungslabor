@@ -1,0 +1,12 @@
+[
+  {
+    "id": "solidity-anteile", "title": "Basispunkte in Solidity ohne Zwischenüberlauf",
+    "year": 2026, "date_note": "Lokale Implementierung und Nachrechnung im Dezember 2026.",
+    "field": "Programmverifikation", "kind": "verfahren", "status": "konstruktiv", "usage": "experimentell", "deployment": "lokal",
+    "statement": "Für einen uint256-Betrag T und ganze Basispunkte 0 ≤ b ≤ 10000 berechnet die eigene Funktion den abgerundeten Anteil ⌊Tb/10000⌋ und den exakten Ergänzungsbetrag. Alle Zwischenergebnisse passen in uint256.",
+    "assessment": "Schreibt man T = 10000q + r, ist der Anteil qb + ⌊rb/10000⌋. Der zweite Produktterm bleibt unter 100 Millionen, der volle Anteil höchstens T. Die Quellen enthalten eigenen Solidity-Code und die Ausführung des kompilierten Programms in einer lokalen EVM. Die schnelle Konsolenprobe vergleicht die Rechnung zusätzlich mit unbeschränkter Ganzzahlarithmetik.",
+    "tags": ["Solidity", "Basispunkte", "Rundung", "Werteerhaltung", "uint256", "Invariante", "Programmierung"],
+    "sources": [{"title":"HALVETH · Eigene Bibliotheksfunktion split","url":"beispiele/anteile/src/Anteile.sol"},{"title":"Gebundener lokaler EVM-Prüflauf","url":"beispiele/anteile/pruefbeleg.json"}],
+    "check": "anteile"
+  }
+]

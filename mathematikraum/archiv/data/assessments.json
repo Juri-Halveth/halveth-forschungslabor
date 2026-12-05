@@ -1,0 +1,104 @@
+{
+  "riemann": {
+    "basis": "Riemanns Publikation und der Clay-Problemtext fixieren die Aussage. Rechenprüfungen bestätigen die Lage zahlreicher einzelner Nullstellen.",
+    "obstacle": "Die Nullstellen liegen in einem unbeschränkten Höhenbereich. Eine noch größere endliche Prüfhöhe liefert keine Kontrolle für den gesamten verbleibenden Bereich.",
+    "outlook": "Für eine allgemeine Entscheidung bis zum 5. Dezember 2031 unbestimmbar. Ein neuer numerischer Rekord wäre ein anderer, leichter zu beobachtender Fortschritt.",
+    "sources": [
+      "https://www.claymath.org/millennium/riemann-hypothesis/"
+    ]
+  },
+  "einsamer-laeufer": {
+    "basis": "Perarnau und Serra dokumentieren Teilresultate. Rosenfeld beschreibt einen Beweis für neun Läufer in einem jüngeren Preprint.",
+    "obstacle": "Die Zahl der Läufer ist im allgemeinen Problem unbeschränkt. Ein Verfahren für einen festen Wert braucht ein Argument, das für jedes k greift.",
+    "outlook": "Weitere einzelne Läuferzahlen haben einen konkreten Ansatzpunkt. Für den Satz für alle k lässt sich aus dieser Folge kein belastbarer Termin bis zum 5. Dezember 2031 herleiten.",
+    "sources": [
+      "https://arxiv.org/abs/2409.20160",
+      "https://arxiv.org/abs/2512.01912"
+    ]
+  },
+  "p-vs-np": {
+    "basis": "Die Definitionen der beiden Entscheidungsklassen und die Reduktionsbegriffe präzisieren, wie sich ein positives oder negatives Ergebnis überprüfen ließe.",
+    "obstacle": "Eine Trennung verlangt eine allgemeine untere Schranke. Ein effizienter Algorithmus müsste einen NP-vollständigen Fall auf allen Eingaben korrekt in Polynomialzeit entscheiden.",
+    "outlook": "Für eine Entscheidung bis zum 5. Dezember 2031 unbestimmbar. Messungen an ausgewählten Instanzen liefern keine vergleichbare Erfolgsrate für die offene Klassenfrage.",
+    "sources": [
+      "https://www.claymath.org/millennium/p-vs-np/"
+    ]
+  },
+  "bsd-rang": {
+    "basis": "Der Clay-Bericht nennt numerische Unterstützung. Der algebraische Rang und die analytische Nullstellenordnung sind separat definiert und an konkreten Kurven vergleichbar.",
+    "obstacle": "Der Gleichheitssatz quantifiziert über alle elliptischen Kurven über Q. Eine Zahlenliste beweist diesen Übergang selbst bei durchgängiger Übereinstimmung nicht.",
+    "outlook": "Für den vollständigen Rang-Satz bis zum 5. Dezember 2031 unbestimmbar. Ein neues Resultat für eine abgegrenzte Kurvenfamilie müsste separat bewertet werden.",
+    "sources": [
+      "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"
+    ]
+  },
+  "hodge": {
+    "basis": "In kleinen Dimensionen gelten Spezialfälle. Die rationale Formulierung legt die zulässigen Koeffizienten der algebraischen Zyklen fest.",
+    "obstacle": "Nach Clay treten bereits in komplexer Dimension vier offene Fälle auf. Der Übergang zu allen Varietäten und allen relevanten Graden benötigt ein einheitliches Existenzargument.",
+    "outlook": "Eine Lösung eines einzelnen geometrischen Falls wäre ein überprüfbarer Zwischenschritt. Der Ausgang der allgemeinen rationalen Vermutung bis zum 5. Dezember 2031 ist unbestimmbar.",
+    "sources": [
+      "https://www.claymath.org/millennium/hodge-conjecture/"
+    ]
+  },
+  "navier-stokes-3d": {
+    "basis": "Clay und Fefferman formulieren Glattheits- und Zusammenbruchsszenarien mit präzisen Annahmen an Gebiet, Kraftfeld und Anfangsdaten. Die Karte betrachtet den ungetriebenen R³-Fall.",
+    "obstacle": "Ein Nachweis müsste die Glattheit für beliebig lange Zeit kontrollieren oder für ein zugelassenes Anfangsdatum einen Zusammenbruch mathematisch nachweisen.",
+    "outlook": "Für genau diese 3D-Aussage bis zum 5. Dezember 2031 unbestimmbar. Diensttaugliche Strömungssimulationen liefern keine Referenzhäufigkeit für die Lösung des Regularitätsproblems.",
+    "sources": [
+      "https://www.claymath.org/millennium/navier-stokes-equation/"
+    ]
+  },
+  "yang-mills": {
+    "basis": "Clay berichtet Hinweise aus Experimenten und Simulationen. Der präzise Gegenstand ist eine vierdimensionale Quantentheorie mit positiver Lücke.",
+    "obstacle": "Eine geschlossene Argumentation muss sowohl die Existenz der geforderten Theorie als auch eine im Kontinuum positive Massenlücke tragen.",
+    "outlook": "Für den vollständigen Satz bis zum 5. Dezember 2031 unbestimmbar. Numerische Evidenz für die physikalische Aussage und Zeit bis zu einem mathematischen Beweis sind unterschiedliche Größen.",
+    "sources": [
+      "https://www.claymath.org/millennium/yang-mills-the-maths-gap/"
+    ]
+  },
+  "collatz": {
+    "basis": "Der begutachtete Teilsatz von Tao betrifft das Minimum der Bahn für logarithmisch fast alle Startwerte. Endliche Rechnungen können einzelne Bahnen bis zur Eins verfolgen.",
+    "obstacle": "Eine Menge von Ausnahmen kann logarithmische Dichte null haben und dennoch Elemente enthalten. Die Kontrolle des Minimums mit wachsender Schranke erzwingt außerdem nicht das Erreichen der Eins.",
+    "outlook": "Die vorhandenen Resultate schränken einige denkbare Verläufe ein. Für einen allgemeinen Beweis oder eine Widerlegung bis zum 5. Dezember 2031 ist die Aussicht unbestimmbar.",
+    "sources": [
+      "https://arxiv.org/abs/1909.03562",
+      "https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/almost-all-orbits-of-the-collatz-map-attain-almost-bounded-values/1008CC2DF91AF87F66D190C5E01C907F"
+    ]
+  },
+  "frankl": {
+    "basis": "Gilmer erzielte 2022 erstmals eine positive absolute Unterschranke. Costa und Sadhu berichten 2026 in einem Preprint eine weitere Verbesserung über 0,3828.",
+    "obstacle": "Die universell geforderte Schranke beträgt 1/2. Der neuere Preprint begründet zugleich eine Grenze für die Leistungsfähigkeit der untersuchten Ungleichung.",
+    "outlook": "Eine Verbesserung einer Teilschranke hat einen belegten Forschungsansatz. Für das Erreichen von 1/2 oder ein Gegenbeispiel bis zum 5. Dezember 2031 fehlt eine belastbare Prognose.",
+    "sources": [
+      "https://arxiv.org/abs/2211.09055",
+      "https://arxiv.org/abs/2610.02295"
+    ]
+  },
+  "perfekter-quader": {
+    "basis": "Die vier Ganzzahligkeitsbedingungen sind exakt prüfbar. Peschmann berichtet 2026 eine strukturierte Teilsuche unter Euler-Quadern.",
+    "obstacle": "Ein Fund würde die Frage entscheiden. Ein Nichtexistenzbeweis müsste alle positiven Kantenlängen abdecken. Die untersuchte parametrisierte Familie und ihre endlichen Suchgrenzen decken diesen Bereich nicht ab.",
+    "outlook": "Für eine Entscheidung bis zum 5. Dezember 2031 unbestimmbar. Die Zahl vergeblicher Versuche ist ohne Verteilung über sämtliche Kandidaten keine Wahrscheinlichkeit für die Existenz.",
+    "sources": [
+      "https://mathworld.wolfram.com/PerfectCuboid.html",
+      "https://arxiv.org/abs/2605.00573"
+    ]
+  },
+  "labor-goldbach": {
+    "basis": "Die Autorenseite von Oliveira e Silva, Herzog und Pardi dokumentiert eine umfangreiche endliche Verifikation. Das Labor erlaubt kleinere exakte Rechnungen mit überprüfbaren Primzahlpaaren.",
+    "obstacle": "Eine universelle Darstellung für jede gerade Zahl ab vier erfordert auch Kontrolle jenseits der jeweils geprüften Grenze. Ein einzelner fehlender Summenzerlegungszeuge müsste vollständig ausgeschlossen werden.",
+    "outlook": "Die Existenz weiterer endlicher Prüffenster ist plausibel. Für eine allgemeine Entscheidung bis zum 5. Dezember 2031 geben weder die lokalen noch die veröffentlichten Suchläufe eine belastbare Vorhersage.",
+    "sources": [
+      "https://mathworld.wolfram.com/GoldbachConjecture.html",
+      "https://sweet.ua.pt/tos/bib/4.12.html"
+    ]
+  },
+  "labor-collatz": {
+    "basis": "Diese Laborkarte prüft einzelne Startwerte derselben Collatz-Aussage wie die Karte collatz. Für das Urteil über den allgemeinen Fall wird dieselbe Forschungsquelle genau einmal gewertet.",
+    "obstacle": "Eine Menge von Ausnahmen kann logarithmische Dichte null haben und dennoch Elemente enthalten. Die Kontrolle des Minimums mit wachsender Schranke erzwingt außerdem nicht das Erreichen der Eins.",
+    "outlook": "Die vorhandenen Resultate schränken einige denkbare Verläufe ein. Für einen allgemeinen Beweis oder eine Widerlegung bis zum 5. Dezember 2031 ist die Aussicht unbestimmbar.",
+    "sources": [
+      "https://arxiv.org/abs/1909.03562",
+      "https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/almost-all-orbits-of-the-collatz-map-attain-almost-bounded-values/1008CC2DF91AF87F66D190C5E01C907F"
+    ]
+  }
+}

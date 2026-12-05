@@ -1,0 +1,1445 @@
+{
+  "version": "1",
+  "classification": {
+    "title": "Mathematics Subject Classification 2020 · Mathematical Reviews und zbMATH",
+    "url": "https://msc2020.org/",
+    "local": "vendor/MSC_2020.csv"
+  },
+  "entries_checked": "2026-12-05",
+  "subjects": [
+    {
+      "code": "00",
+      "name": "Mathematik im Überblick",
+      "example": "00A08",
+      "question": "Wie wird aus einem scheinbar spielerischen Rätsel eine präzise Frage über alle zulässigen Lösungen?",
+      "entry": {
+        "title": "Recreational Mathematics -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/topics/RecreationalMathematics.html"
+      }
+    },
+    {
+      "code": "01",
+      "name": "Geschichte der Mathematik",
+      "example": "01A16",
+      "question": "Welche Rechenregel lässt sich direkt aus einem ägyptischen Papyrus erschließen, und wo beginnt die heutige Interpretation?",
+      "entry": {
+        "title": "Rhind Papyrus -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/RhindPapyrus.html"
+      }
+    },
+    {
+      "code": "03",
+      "name": "Logik und Grundlagen",
+      "example": "03B05",
+      "question": "Welche Wahrheitsbelegungen sind Modelle einer aussagenlogischen Formel?",
+      "entry": {
+        "title": "Propositional Calculus -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/PropositionalCalculus.html"
+      }
+    },
+    {
+      "code": "05",
+      "name": "Kombinatorik",
+      "example": "05A10",
+      "question": "Wie viele Teilmengen einer festen Größe hat eine endliche Menge?",
+      "entry": {
+        "title": "Binomial Coefficient -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/BinomialCoefficient.html"
+      }
+    },
+    {
+      "code": "06",
+      "name": "Ordnungen und Verbände",
+      "example": "06A06",
+      "question": "Welche Elemente einer Teilordnung sind vergleichbar, und wann besitzen zwei davon eine kleinste obere Schranke?",
+      "entry": {
+        "title": "Partially Ordered Set -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/PartiallyOrderedSet.html"
+      }
+    },
+    {
+      "code": "08",
+      "name": "Universelle Algebra",
+      "example": "08A30",
+      "question": "Welche Äquivalenzrelationen vertragen sich mit den Operationen einer Algebra, sodass der Quotient dieselben Rechenregeln erbt?",
+      "entry": {
+        "title": "Universal Algebra -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/UniversalAlgebra.html"
+      }
+    },
+    {
+      "code": "11",
+      "name": "Zahlentheorie",
+      "example": "11A05",
+      "question": "Warum ändert sich der größte gemeinsame Teiler beim Übergang vom Zahlenpaar zum Divisor und Rest nicht?",
+      "entry": {
+        "title": "Euclidean Algorithm -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/EuclideanAlgorithm.html"
+      }
+    },
+    {
+      "code": "12",
+      "name": "Körper und Polynome",
+      "example": "12E05",
+      "question": "Wann zerfällt ein Polynom über dem gewählten Körper, und wie ändert sich die Antwort bei einer Körpererweiterung?",
+      "entry": {
+        "title": "Irreducible Polynomial -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/IrreduciblePolynomial.html"
+      }
+    },
+    {
+      "code": "13",
+      "name": "Kommutative Algebra",
+      "example": "13A15",
+      "question": "Welche Aussagen über einen kommutativen Ring lassen sich aus seinen Idealen und ihren Inklusionen gewinnen?",
+      "entry": {
+        "title": "Ideal -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/Ideal.html"
+      }
+    },
+    {
+      "code": "14",
+      "name": "Algebraische Geometrie",
+      "example": "14A10",
+      "question": "Wie übersetzen sich Polynomgleichungen und Abbildungen in Varietäten und Morphismen?",
+      "entry": {
+        "title": "Algebraic Variety -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/AlgebraicVariety.html"
+      }
+    },
+    {
+      "code": "15",
+      "name": "Lineare Algebra",
+      "example": "15A03",
+      "question": "Wie viele Spalten einer Matrix können gleichzeitig linear unabhängig sein?",
+      "entry": {
+        "title": "Matrix Rank -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/MatrixRank.html"
+      }
+    },
+    {
+      "code": "16",
+      "name": "Assoziative Ringe und Algebren",
+      "example": "16D10",
+      "question": "Wie wirkt ein Ring auf einem Modul, und welche Teilmoduln bleiben unter dieser Wirkung erhalten?",
+      "entry": {
+        "title": "Module -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/Module.html"
+      }
+    },
+    {
+      "code": "17",
+      "name": "Nichtassoziative Algebren",
+      "example": "17A15",
+      "question": "Welche Rechengesetze bleiben in einer Jordanalgebra erhalten, obwohl man Klammern nicht beliebig verschieben kann?",
+      "entry": {
+        "title": "Jordan Algebra -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/JordanAlgebra.html"
+      }
+    },
+    {
+      "code": "18",
+      "name": "Kategorientheorie und homologische Algebra",
+      "example": "18A05",
+      "question": "Welche Eigenschaften eines Objekts kann man allein durch seine Morphismen beschreiben?",
+      "entry": {
+        "title": "Category -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/Category.html"
+      }
+    },
+    {
+      "code": "19",
+      "name": "K-Theorie",
+      "example": "19A13",
+      "question": "Wann werden projektive Moduln nach Hinzufügen freier Summanden isomorph?",
+      "entry": {
+        "title": "K-Theory -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/K-Theory.html"
+      }
+    },
+    {
+      "code": "20",
+      "name": "Gruppentheorie",
+      "example": "20B05",
+      "question": "Wie zerlegt die Wirkung einer Permutationsgruppe eine endliche Menge in Bahnen?",
+      "entry": {
+        "title": "Permutation Group -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/PermutationGroup.html"
+      }
+    },
+    {
+      "code": "22",
+      "name": "Topologische Gruppen und Lie-Gruppen",
+      "example": "22A05",
+      "question": "Wie passen Topologie, Gruppenmultiplikation und Inversion so zusammen, dass die Gruppenoperationen stetig sind?",
+      "entry": {
+        "title": "Topological Group -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/TopologicalGroup.html"
+      }
+    },
+    {
+      "code": "26",
+      "name": "Reelle Funktionen",
+      "example": "26A03",
+      "question": "Welche Bedingung garantiert, dass die Funktionswerte in der Nähe eines Punktes einen bestimmten Grenzwert haben?",
+      "entry": {
+        "title": "Limit -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/Limit.html"
+      }
+    },
+    {
+      "code": "28",
+      "name": "Maß und Integration",
+      "example": "28A12",
+      "question": "Wie lässt sich aus einem äußeren Maß ein Maß auf einer Familie messbarer Mengen gewinnen?",
+      "entry": {
+        "title": "Outer Measure -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/OuterMeasure.html"
+      }
+    },
+    {
+      "code": "30",
+      "name": "Funktionen einer komplexen Variablen",
+      "example": "30B10",
+      "question": "Wie weit vom Entwicklungspunkt entfernt konvergiert eine komplexe Potenzreihe?",
+      "entry": {
+        "title": "Power Series -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/PowerSeries.html"
+      }
+    },
+    {
+      "code": "31",
+      "name": "Potentialtheorie",
+      "example": "31A05",
+      "question": "Was verrät die Mittelwerteigenschaft einer harmonischen Funktion über Werte im Inneren eines Gebiets?",
+      "entry": {
+        "title": "Harmonic Function -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/HarmonicFunction.html"
+      }
+    },
+    {
+      "code": "32",
+      "name": "Mehrere komplexe Variablen",
+      "example": "32A10",
+      "question": "Was bedeutet Holomorphie für eine Funktion von zwei oder mehr komplexen Variablen?",
+      "entry": {
+        "title": "Function of several complex variables · Überblick und Literatur",
+        "url": "https://en.wikipedia.org/wiki/Function_of_several_complex_variables"
+      }
+    },
+    {
+      "code": "33",
+      "name": "Spezielle Funktionen",
+      "example": "33B15",
+      "question": "Wie setzt die Gammafunktion die Fakultätswerte auf geeignete nichtganzzahlige Argumente fort?",
+      "entry": {
+        "title": "Gamma Function -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/GammaFunction.html"
+      }
+    },
+    {
+      "code": "34",
+      "name": "Gewöhnliche Differentialgleichungen",
+      "example": "34A05",
+      "question": "Welche Größe bleibt entlang aller Lösungen einer gegebenen Differentialgleichung konstant?",
+      "entry": {
+        "title": "First Integral -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/FirstIntegral.html"
+      }
+    },
+    {
+      "code": "35",
+      "name": "Partielle Differentialgleichungen",
+      "example": "35J05",
+      "question": "Welche Funktionen lösen in einem Gebiet die Laplace-Gleichung zu vorgegebenen Randwerten?",
+      "entry": {
+        "title": "MathWorld · Laplace’s Equation",
+        "url": "https://mathworld.wolfram.com/LaplacesEquation.html"
+      }
+    },
+    {
+      "code": "37",
+      "name": "Dynamische Systeme und Ergodentheorie",
+      "example": "37A05",
+      "question": "Wann ist eine maßerhaltende Transformation ergodisch, sodass invariante messbare Mengen nur triviales Maß besitzen?",
+      "entry": {
+        "title": "Ergodic Transformation -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/ErgodicTransformation.html"
+      }
+    },
+    {
+      "code": "39",
+      "name": "Differenzen- und Funktionalgleichungen",
+      "example": "39A06",
+      "question": "Wie bestimmen Anfangswerte und Koeffizienten die Folge einer linearen Rekursion?",
+      "entry": {
+        "title": "Linear Recurrence Equation -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/LinearRecurrenceEquation.html"
+      }
+    },
+    {
+      "code": "40",
+      "name": "Folgen, Reihen und Summierbarkeit",
+      "example": "40A05",
+      "question": "Welche Information über die Partialsummen entscheidet die Konvergenz einer Reihe?",
+      "entry": {
+        "title": "Convergent Series -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/ConvergentSeries.html"
+      }
+    },
+    {
+      "code": "41",
+      "name": "Approximation und Entwicklung",
+      "example": "41A05",
+      "question": "Wie rekonstruiert ein Interpolationspolynom die vorgegebenen Stützwerte?",
+      "entry": {
+        "title": "Lagrange Interpolating Polynomial -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/LagrangeInterpolatingPolynomial.html"
+      }
+    },
+    {
+      "code": "42",
+      "name": "Harmonische Analysis auf euklidischen Räumen",
+      "example": "42A16",
+      "question": "Wie erfassen Fourierkoeffizienten die Frequenzanteile eines periodischen Signals?",
+      "entry": {
+        "title": "Fourier Series -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/FourierSeries.html"
+      }
+    },
+    {
+      "code": "43",
+      "name": "Abstrakte harmonische Analysis",
+      "example": "43A05",
+      "question": "Wie kann man auf einer lokal kompakten Gruppe integrieren, sodass Linksverschiebungen das Integral unverändert lassen?",
+      "entry": {
+        "title": "Haar Measure -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/HaarMeasure.html"
+      }
+    },
+    {
+      "code": "44",
+      "name": "Integraltransformationen",
+      "example": "44A10",
+      "question": "Wie verwandelt die Laplace-Transformation eine Ableitung in einen Ausdruck mit der Transformationsvariablen und Anfangsdaten?",
+      "entry": {
+        "title": "Laplace Transform -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/LaplaceTransform.html"
+      }
+    },
+    {
+      "code": "45",
+      "name": "Integralgleichungen",
+      "example": "45B05",
+      "question": "Welche Funktion reproduziert eine vorgegebene Quelle plus ihr Integral gegen einen festen Kern?",
+      "entry": {
+        "title": "Fredholm Integral Equation of the Second Kind -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/FredholmIntegralEquationoftheSecondKind.html"
+      }
+    },
+    {
+      "code": "46",
+      "name": "Funktionalanalysis",
+      "example": "46A03",
+      "question": "Wie beschreiben Halbnormen die Umgebung der Null in einem lokal konvexen Vektorraum?",
+      "entry": {
+        "title": "Locally Convex Space -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/LocallyConvexSpace.html"
+      }
+    },
+    {
+      "code": "47",
+      "name": "Operatortheorie",
+      "example": "47A05",
+      "question": "Welcher adjungierte Operator verschiebt einen linearen Operator auf die andere Seite des Skalarprodukts?",
+      "entry": {
+        "title": "Adjoint Operator -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/AdjointOperator.html"
+      }
+    },
+    {
+      "code": "49",
+      "name": "Variationsrechnung und optimale Steuerung",
+      "example": "49K05",
+      "question": "Welche notwendige Bedingung erfüllt ein Weg, dessen kleine Variationen ein Funktional nicht in erster Ordnung verändern?",
+      "entry": {
+        "title": "Calculus of Variations -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/CalculusofVariations.html"
+      }
+    },
+    {
+      "code": "51",
+      "name": "Geometrie",
+      "example": "51A05",
+      "question": "Welche Inzidenzbeziehungen bleiben unverändert, wenn ein projektiver Raum unterschiedlich koordiniert wird?",
+      "entry": {
+        "title": "Projective Geometry -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/ProjectiveGeometry.html"
+      }
+    },
+    {
+      "code": "52",
+      "name": "Konvexe und diskrete Geometrie",
+      "example": "52A05",
+      "question": "Ist mit je zwei Punkten auch ihre gesamte Verbindungsstrecke in der betrachteten Menge enthalten?",
+      "entry": {
+        "title": "Convex Set -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/ConvexSet.html"
+      }
+    },
+    {
+      "code": "53",
+      "name": "Differentialgeometrie",
+      "example": "53A04",
+      "question": "Wie schnell ändert sich die Tangentenrichtung einer glatten, nach Bogenlänge parametrisierten Kurve?",
+      "entry": {
+        "title": "Curvature -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/Curvature.html"
+      }
+    },
+    {
+      "code": "54",
+      "name": "Allgemeine Topologie",
+      "example": "54A05",
+      "question": "Welche Teilmengen dürfen als offen gelten, damit beliebige Vereinigungen und endliche Schnitte wieder offen sind?",
+      "entry": {
+        "title": "Topological Space -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/TopologicalSpace.html"
+      }
+    },
+    {
+      "code": "55",
+      "name": "Algebraische Topologie",
+      "example": "55M20",
+      "question": "Welche topologische Eigenschaft erzwingt einen Fixpunkt einer stetigen Selbstabbildung?",
+      "entry": {
+        "title": "Brouwer Fixed Point Theorem -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/BrouwerFixedPointTheorem.html"
+      }
+    },
+    {
+      "code": "57",
+      "name": "Mannigfaltigkeiten und Zellkomplexe",
+      "example": "57K10",
+      "question": "Welche Invarianten unterscheiden zwei geschlossene Knoten bis auf stetige Umformung im Raum?",
+      "entry": {
+        "title": "Knot -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/Knot.html"
+      }
+    },
+    {
+      "code": "58",
+      "name": "Globale Analysis auf Mannigfaltigkeiten",
+      "example": "58A10",
+      "question": "Wie integriert man Differentialformen unabhängig von der Wahl lokaler Koordinaten?",
+      "entry": {
+        "title": "Differential Form -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/DifferentialForm.html"
+      }
+    },
+    {
+      "code": "60",
+      "name": "Wahrscheinlichkeit und stochastische Prozesse",
+      "example": "60A05",
+      "question": "Welche Regeln müssen Wahrscheinlichkeiten auf einer Menge möglicher Ereignisse erfüllen?",
+      "entry": {
+        "title": "Probability Axioms -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/ProbabilityAxioms.html"
+      }
+    },
+    {
+      "code": "62",
+      "name": "Statistik",
+      "example": "62B05",
+      "question": "Wann enthält eine Statistik alle für einen Parameter relevante Stichprobeninformation?",
+      "entry": {
+        "title": "Sufficient Statistic -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/SufficientStatistic.html"
+      }
+    },
+    {
+      "code": "65",
+      "name": "Numerische Analysis",
+      "example": "65B05",
+      "question": "Wie kombiniert man zwei Näherungen mit verschiedenen Schrittweiten, um den führenden Fehlerterm zu eliminieren?",
+      "entry": {
+        "title": "Richardson Extrapolation -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/RichardsonExtrapolation.html"
+      }
+    },
+    {
+      "code": "68",
+      "name": "Informatik",
+      "example": "68P10",
+      "question": "Welche Invariante stellt bei der binären Suche sicher, dass der gesuchte Index im verbleibenden Intervall liegt?",
+      "entry": {
+        "title": "Binary Search -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/BinarySearch.html"
+      }
+    },
+    {
+      "code": "70",
+      "name": "Mechanik von Teilchen und Systemen",
+      "example": "70F05",
+      "question": "Wie lässt sich das gravitative Zweikörperproblem in Relativbewegung und Schwerpunktsbewegung zerlegen?",
+      "entry": {
+        "title": "Kepler Problem -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/KeplerProblem.html"
+      }
+    },
+    {
+      "code": "74",
+      "name": "Mechanik deformierbarer Festkörper",
+      "example": "74A10",
+      "question": "Wie hängen mechanische Spannung, Dehnung und Elastizitätsmodul im linearen Materialmodell zusammen?",
+      "entry": {
+        "title": "12.3 Stress, Strain, and Elastic Modulus - University Physics Volume 1 | OpenStax",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+      }
+    },
+    {
+      "code": "76",
+      "name": "Strömungsmechanik",
+      "example": "76D05",
+      "question": "Wie koppeln die Navier–Stokes-Gleichungen Geschwindigkeit, Druck, Zähigkeit und Inkompressibilität?",
+      "entry": {
+        "title": "Navier-Stokes Equations -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/Navier-StokesEquations.html"
+      }
+    },
+    {
+      "code": "78",
+      "name": "Optik und Elektromagnetismus",
+      "example": "78A05",
+      "question": "Wie beeinflusst ein räumlich variierender Brechungsindex den stationären optischen Weg?",
+      "entry": {
+        "title": "Fermat's Principle -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/FermatsPrinciple.html"
+      }
+    },
+    {
+      "code": "80",
+      "name": "Thermodynamik und Wärmeübertragung",
+      "example": "80A19",
+      "question": "Wodurch unterscheidet sich Energieübertragung durch Wärmeleitung von ihrem Transport durch eine Strömung?",
+      "entry": {
+        "title": "1.6 Mechanisms of Heat Transfer - University Physics Volume 2 | OpenStax",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer"
+      }
+    },
+    {
+      "code": "81",
+      "name": "Quantentheorie",
+      "example": "81Q05",
+      "question": "Welche Energien und Zustände erlaubt die Schrödingergleichung bei vorgegebenem Potential und Randbedingungen?",
+      "entry": {
+        "title": "Schrödinger Equation -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/SchroedingerEquation.html"
+      }
+    },
+    {
+      "code": "82",
+      "name": "Statistische Mechanik",
+      "example": "82B20",
+      "question": "Welche kollektiven Zustände entstehen im Isingmodell aus lokalen Wechselwirkungen zwischen Gitterplätzen?",
+      "entry": {
+        "title": "Ising Model -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/IsingModel.html"
+      }
+    },
+    {
+      "code": "83",
+      "name": "Relativität und Gravitation",
+      "example": "83A05",
+      "question": "Welche Koordinatentransformationen zwischen Inertialsystemen erhalten das Raumzeitintervall?",
+      "entry": {
+        "title": "Lorentz Transformation -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/LorentzTransformation.html"
+      }
+    },
+    {
+      "code": "85",
+      "name": "Astronomie und Astrophysik",
+      "example": "85A05",
+      "question": "Wie hängen Bahnen von Sternen mit der räumlichen Verteilung der anziehenden Massen zusammen?",
+      "entry": {
+        "title": "3.3 Newton’s Universal Law of Gravitation - Astronomy 2e | OpenStax",
+        "url": "https://openstax.org/books/astronomy-2e/pages/3-3-newtons-universal-law-of-gravitation"
+      }
+    },
+    {
+      "code": "86",
+      "name": "Geophysik",
+      "example": "86A05",
+      "question": "Wie trägt die räumlich unterschiedliche Anziehung von Mond und Sonne zu den Gezeiten der Erde bei?",
+      "entry": {
+        "title": "NOAA · What Causes Tides?",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+      }
+    },
+    {
+      "code": "90",
+      "name": "Operations Research und mathematische Optimierung",
+      "example": "90B06",
+      "question": "Welcher zulässige Transportfluss erfüllt Angebot, Nachfrage und Kapazitäten zu minimalen Gesamtkosten?",
+      "entry": {
+        "title": "Minimum Cost Flows  |  OR-Tools  |  Google for Developers",
+        "url": "https://developers.google.com/optimization/flow/mincostflow"
+      }
+    },
+    {
+      "code": "91",
+      "name": "Spieltheorie und mathematische Sozialwissenschaften",
+      "example": "91A05",
+      "question": "Welche Strategie sichert einem Spieler in einem endlichen Zweipersonen-Nullsummenspiel den besten garantierten Wert?",
+      "entry": {
+        "title": "Zero-Sum Game -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/Zero-SumGame.html"
+      }
+    },
+    {
+      "code": "92",
+      "name": "Biomathematik",
+      "example": "92D25",
+      "question": "Wie verändert eine begrenzte Tragfähigkeit das Wachstum einer idealisierten Population?",
+      "entry": {
+        "title": "Logistic Equation -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/LogisticEquation.html"
+      }
+    },
+    {
+      "code": "93",
+      "name": "Systemtheorie und Regelung",
+      "example": "93E11",
+      "question": "Wie schätzt ein Filter den verborgenen Zustand eines Systems aus verrauschten Beobachtungen?",
+      "entry": {
+        "title": "Kalman Filter -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/KalmanFilter.html"
+      }
+    },
+    {
+      "code": "94",
+      "name": "Informations- und Kommunikationstheorie",
+      "example": "94A05",
+      "question": "Wie viel Redundanz erlaubt bei einer gestörten Übertragung die eindeutige Korrektur eines Bitfehlers?",
+      "entry": {
+        "title": "Hamming Code -- from Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/HammingCode.html"
+      }
+    },
+    {
+      "code": "97",
+      "name": "Mathematikdidaktik",
+      "example": "97D60",
+      "question": "Welche Aufgaben und Auswertungskriterien machen die Begründungsstrategie eines Lernenden sichtbar?",
+      "entry": {
+        "title": "MARS/Shell Centre Websites",
+        "url": "https://www.mathshell.org/"
+      }
+    }
+  ],
+  "assignments": [
+    {
+      "id": "rhind-circle",
+      "classes": [
+        "01",
+        "51"
+      ],
+      "reason": "Die Rekonstruktion einer ägyptischen Kreisflächenregel verbindet ein historisches Textzeugnis mit ebener Geometrie."
+    },
+    {
+      "id": "babylon-sqrt2",
+      "classes": [
+        "01",
+        "65"
+      ],
+      "reason": "Die Tontafel belegt einen historischen Näherungswert für die Quadratdiagonale."
+    },
+    {
+      "id": "euclid-gcd",
+      "classes": [
+        "01",
+        "11"
+      ],
+      "reason": "Der Algorithmus zur Bestimmung des größten gemeinsamen Teilers ist im historischen Euklid-Text verankert."
+    },
+    {
+      "id": "euclid-primes",
+      "classes": [
+        "01",
+        "11"
+      ],
+      "reason": "Euklids Argument über Teilbarkeit begründet die Unendlichkeit der Primzahlen."
+    },
+    {
+      "id": "archimedes-pi",
+      "classes": [
+        "01",
+        "51",
+        "65"
+      ],
+      "reason": "Polygonumfänge liefern historische und geometrisch kontrollierte Schranken für eine numerische Konstante."
+    },
+    {
+      "id": "liu-hui-polygon",
+      "classes": [
+        "01",
+        "51",
+        "65"
+      ],
+      "reason": "Eine chinesische Quelle konstruiert durch Polygonverdopplung eine genauere Flächennäherung."
+    },
+    {
+      "id": "brahmagupta-area",
+      "classes": [
+        "01",
+        "51"
+      ],
+      "reason": "Eine historisch datierte Formel behandelt die Fläche eines ebenen Sehnenvierecks."
+    },
+    {
+      "id": "khwarizmi-square",
+      "classes": [
+        "01",
+        "12"
+      ],
+      "reason": "Der historische Rechenweg formt eine quadratische Polynomgleichung durch Ergänzung um."
+    },
+    {
+      "id": "khayyam-conics",
+      "classes": [
+        "01",
+        "12",
+        "51"
+      ],
+      "reason": "Kegelschnitte liefern in einer historischen Quelle eine geometrische Konstruktion für kubische Gleichungen."
+    },
+    {
+      "id": "fibonacci-rabbits",
+      "classes": [
+        "01",
+        "39",
+        "92"
+      ],
+      "reason": "Das historische Kaninchenmodell erzeugt eine lineare Rekurrenz für eine idealisierte Population."
+    },
+    {
+      "id": "yang-hui-binomial",
+      "classes": [
+        "01",
+        "05"
+      ],
+      "reason": "Ein historisch überliefertes Koeffizientenschema ordnet binomische Anzahlen."
+    },
+    {
+      "id": "yang-hui-linear",
+      "classes": [
+        "01",
+        "15"
+      ],
+      "reason": "Die historische Rechnung bestimmt Unbekannte eines linearen Gleichungssystems."
+    },
+    {
+      "id": "madhava-pi",
+      "classes": [
+        "01",
+        "40"
+      ],
+      "reason": "Eine historisch überlieferte unendliche Reihe liefert eine Darstellung für ein Viertel der Kreiszahl."
+    },
+    {
+      "id": "kashi-circumference",
+      "classes": [
+        "01",
+        "65"
+      ],
+      "reason": "Die historisch dokumentierte Umfangsrechnung erlaubt einen Vergleich sexagesimaler Näherungswerte."
+    },
+    {
+      "id": "cardano-cubic",
+      "classes": [
+        "01",
+        "12"
+      ],
+      "reason": "Die historische Lösungsmethode behandelt die Nullstellen eines kubischen Polynoms."
+    },
+    {
+      "id": "napier-log",
+      "classes": [
+        "01",
+        "65"
+      ],
+      "reason": "Historische Logarithmentafeln ersetzen Rechenschritte durch tabellierte Funktionswerte."
+    },
+    {
+      "id": "euler-bridges",
+      "classes": [
+        "01",
+        "05"
+      ],
+      "reason": "Ein historisches Wegproblem entscheidet sich an den Knotengraden eines Graphen."
+    },
+    {
+      "id": "fourier-heat",
+      "classes": [
+        "35",
+        "42",
+        "80"
+      ],
+      "reason": "Die Wärmeleitungsgleichung ist eine partielle Differentialgleichung, deren Moden sich durch Fourierentwicklung beschreiben lassen."
+    },
+    {
+      "id": "hamilton-quaternions",
+      "classes": [
+        "16"
+      ],
+      "reason": "Quaternionen bilden eine assoziative, im Allgemeinen nichtkommutative reelle Algebra."
+    },
+    {
+      "id": "cantor-uncountable",
+      "classes": [
+        "03"
+      ],
+      "reason": "Die Überabzählbarkeit betrifft die Mächtigkeit von Mengen und die Grundlagen der Mengenlehre."
+    },
+    {
+      "id": "noether-symmetry",
+      "classes": [
+        "49",
+        "70"
+      ],
+      "reason": "Noethers Satz verknüpft Symmetrien eines Variationsproblems mit Erhaltungsgrößen mechanischer Modelle."
+    },
+    {
+      "id": "shannon-entropy",
+      "classes": [
+        "94"
+      ],
+      "reason": "Die Entropie quantifiziert die mittlere Information einer endlichen Nachrichtenquelle."
+    },
+    {
+      "id": "dijkstra-path",
+      "classes": [
+        "05",
+        "68"
+      ],
+      "reason": "Kürzeste Wege verbinden Graphenstruktur mit der Korrektheit eines Algorithmus."
+    },
+    {
+      "id": "cooley-tukey",
+      "classes": [
+        "42",
+        "65",
+        "68"
+      ],
+      "reason": "Die schnelle Fouriertransformation zerlegt eine diskrete Frequenztransformation in kleinere numerische Rechenschritte."
+    },
+    {
+      "id": "euler-powers-fifth",
+      "classes": [
+        "11"
+      ],
+      "reason": "Eine explizite ganzzahlige Identität entscheidet einen Spezialfall einer Vermutung über Potenzsummen."
+    },
+    {
+      "id": "tsp-germany-15112",
+      "classes": [
+        "05",
+        "90"
+      ],
+      "reason": "Die kürzeste Rundreise ist ein diskretes Optimierungsproblem auf einem gewichteten Graphen."
+    },
+    {
+      "id": "kepler-packing",
+      "classes": [
+        "52",
+        "68"
+      ],
+      "reason": "Die Dichte kongruenter Kugeln ist ein Problem diskreter Geometrie, dessen Beweis formal geprüft wurde."
+    },
+    {
+      "id": "riemann",
+      "classes": [
+        "11",
+        "30"
+      ],
+      "reason": "Die Verteilung der nichttrivialen Nullstellen einer komplexen Funktion verbindet komplexe Analysis und Primzahltheorie."
+    },
+    {
+      "id": "poincare",
+      "classes": [
+        "57"
+      ],
+      "reason": "Die Aussage klassifiziert geschlossene einfach zusammenhängende dreidimensionale Mannigfaltigkeiten."
+    },
+    {
+      "id": "metropolis",
+      "classes": [
+        "60",
+        "82"
+      ],
+      "reason": "Eine Markow-Kette dient der Stichprobenerzeugung für ein Modell der statistischen Mechanik."
+    },
+    {
+      "id": "lateinische-quadrate",
+      "classes": [
+        "05"
+      ],
+      "reason": "Orthogonale lateinische Quadrate sind endliche kombinatorische Anordnungen."
+    },
+    {
+      "id": "kontinuumshypothese",
+      "classes": [
+        "03"
+      ],
+      "reason": "Die Kontinuumshypothese verbindet Kardinalzahlen mit der Beweisbarkeit in einem festgelegten Axiomensystem."
+    },
+    {
+      "id": "ungerade-gruppenordnung",
+      "classes": [
+        "20"
+      ],
+      "reason": "Der Satz macht eine Strukturaussage über endliche Gruppen ungerader Ordnung."
+    },
+    {
+      "id": "euler-potenzsummen",
+      "classes": [
+        "11"
+      ],
+      "reason": "Die Vermutung und ihre Gegenbeispiele betreffen arithmetische Gleichungen zwischen Summen von Potenzen."
+    },
+    {
+      "id": "einsamer-laeufer",
+      "classes": [
+        "11"
+      ],
+      "reason": "Die gleichzeitige Verteilung von Vielfachen modulo eins führt zur diophantischen Approximation."
+    },
+    {
+      "id": "p-vs-np",
+      "classes": [
+        "68"
+      ],
+      "reason": "Die Frage vergleicht zwei Klassen von Entscheidungsproblemen nach algorithmischer Laufzeit."
+    },
+    {
+      "id": "lin-kernighan",
+      "classes": [
+        "68",
+        "90"
+      ],
+      "reason": "Das Verfahren sucht durch lokale Änderungen eine kürzere Rundreise in einem kombinatorischen Optimierungsproblem."
+    },
+    {
+      "id": "projektierte-zustandsschaetzung",
+      "classes": [
+        "62",
+        "93"
+      ],
+      "reason": "Eine Schätzung aus verrauschten Messungen verfolgt einen verborgenen Zustand im dynamischen System."
+    },
+    {
+      "id": "goodstein",
+      "classes": [
+        "03",
+        "11"
+      ],
+      "reason": "Die Zahlfolgen haben eine beweistheoretisch bemerkenswerte Terminierungseigenschaft relativ zur Peano-Arithmetik."
+    },
+    {
+      "id": "bsd-rang",
+      "classes": [
+        "11",
+        "14"
+      ],
+      "reason": "Die Vermutung verknüpft rationale Punkte elliptischer Kurven und arithmetische L-Funktionen."
+    },
+    {
+      "id": "dreikoerper-acht",
+      "classes": [
+        "37",
+        "70"
+      ],
+      "reason": "Die periodische Acht ist eine spezielle Bahn im gravitativen Dreikörpersystem."
+    },
+    {
+      "id": "hodge",
+      "classes": [
+        "14",
+        "55"
+      ],
+      "reason": "Die Vermutung fragt, welche rationalen Kohomologieklassen durch algebraische Zyklen erzeugt werden."
+    },
+    {
+      "id": "navier-stokes-3d",
+      "classes": [
+        "35",
+        "76"
+      ],
+      "reason": "Für eine Bewegungsgleichung viskoser Flüssigkeiten werden globale glatte Lösungen untersucht."
+    },
+    {
+      "id": "yang-mills",
+      "classes": [
+        "81"
+      ],
+      "reason": "Die Existenz und Massenlücke einer Quantenfeldtheorie bilden den Gegenstand der Karte."
+    },
+    {
+      "id": "kepler-packung",
+      "classes": [
+        "52"
+      ],
+      "reason": "Die Karte bestimmt die maximal mögliche Packungsdichte gleich großer Kugeln im dreidimensionalen Raum."
+    },
+    {
+      "id": "persistente-homologie",
+      "classes": [
+        "55",
+        "68"
+      ],
+      "reason": "Die anhaltenden Homologieklassen einer Filtration lassen sich als topologische Strukturmerkmale berechnen."
+    },
+    {
+      "id": "kugelpackung-e8",
+      "classes": [
+        "52"
+      ],
+      "reason": "Eine Gitterpackung löst ein diskretes Dichteproblem im achtdimensionalen euklidischen Raum."
+    },
+    {
+      "id": "kugelpackung-leech",
+      "classes": [
+        "52"
+      ],
+      "reason": "Das Leech-Gitter erreicht in Dimension 24 die höchste Dichte einer Kugelpackung gleicher Kugeln."
+    },
+    {
+      "id": "ebene-einheitsabstand",
+      "classes": [
+        "05",
+        "52"
+      ],
+      "reason": "Punktabstände definieren einen geometrischen Graphen, für den eine Färbung gesucht wird."
+    },
+    {
+      "id": "collatz",
+      "classes": [
+        "11",
+        "37"
+      ],
+      "reason": "Die Iteration einer arithmetisch definierten Abbildung erzeugt diskrete Bahnen positiver ganzer Zahlen."
+    },
+    {
+      "id": "conway-knoten",
+      "classes": [
+        "57"
+      ],
+      "reason": "Die Karte fragt, ob ein vorgegebener Knoten eine glatte Scheibe im vierdimensionalen Ball berandet."
+    },
+    {
+      "id": "eingeschriebenes-rechteck",
+      "classes": [
+        "51",
+        "53"
+      ],
+      "reason": "Eingeschriebene Rechtecke auf glatten ebenen Kurven werden mit symplektischen Methoden untersucht."
+    },
+    {
+      "id": "frankl",
+      "classes": [
+        "05"
+      ],
+      "reason": "Die Verteilung von Elementen in endlichen Mengenfamilien ist ein extremales Zählproblem."
+    },
+    {
+      "id": "busy-beaver-fuenf",
+      "classes": [
+        "03",
+        "68"
+      ],
+      "reason": "Die maximale Laufzeit haltender Maschinen verbindet Berechenbarkeit und formale Programmzustände."
+    },
+    {
+      "id": "mersenne-m136279841",
+      "classes": [
+        "11",
+        "68"
+      ],
+      "reason": "Der Primzahltest verifiziert die arithmetische Eigenschaft einer konkret angegebenen Mersenne-Zahl."
+    },
+    {
+      "id": "ml-kem",
+      "classes": [
+        "11",
+        "94"
+      ],
+      "reason": "Die Karte behandelt ein gitterbasiertes Verfahren zur Schlüsselvereinbarung und seine mathematische Härteannahme."
+    },
+    {
+      "id": "perfekter-quader",
+      "classes": [
+        "11",
+        "51"
+      ],
+      "reason": "Ganzzahlige Kanten und Diagonalen eines räumlichen Körpers führen auf diophantische Gleichungen."
+    },
+    {
+      "id": "labor-bezout",
+      "classes": [
+        "11",
+        "68"
+      ],
+      "reason": "Ganzzahlige Linearkombinationen und ihre Schleifeninvariante zertifizieren den größten gemeinsamen Teiler."
+    },
+    {
+      "id": "labor-crt",
+      "classes": [
+        "11"
+      ],
+      "reason": "Die Nachrechnung rekonstruiert Restklassen aus paarweise teilerfremden Moduln."
+    },
+    {
+      "id": "labor-fermat",
+      "classes": [
+        "11"
+      ],
+      "reason": "Ein echter Primteiler eines expliziten Folgenglieds widerlegt die allgemeine Primzahlbehauptung."
+    },
+    {
+      "id": "labor-pascal",
+      "classes": [
+        "05"
+      ],
+      "reason": "Die Rekursion von Binomialkoeffizienten zerlegt eine endliche Zählaufgabe."
+    },
+    {
+      "id": "labor-burnside",
+      "classes": [
+        "05",
+        "20"
+      ],
+      "reason": "Die Wirkung einer endlichen Gruppe auf Wörtern liefert Rotationsklassen und Fixpunktzahlen."
+    },
+    {
+      "id": "labor-catalan",
+      "classes": [
+        "05",
+        "68"
+      ],
+      "reason": "Catalan-Zahlen zählen genau die Wörter, die die Präfixbedingungen eines Klammerparsers erfüllen."
+    },
+    {
+      "id": "labor-cayley",
+      "classes": [
+        "15"
+      ],
+      "reason": "Die Matrixrechnung wertet das charakteristische Polynom an der Matrix selbst aus."
+    },
+    {
+      "id": "labor-trees",
+      "classes": [
+        "05",
+        "15"
+      ],
+      "reason": "Das Labor vergleicht Spannbäume eines Graphen mit einem Kofaktor seiner Laplacematrix."
+    },
+    {
+      "id": "labor-paths",
+      "classes": [
+        "05",
+        "68"
+      ],
+      "reason": "Vollständig aufgezählte kleine Graphen erlauben eine unabhängige Prüfung eines Kürzeste-Wege-Algorithmus."
+    },
+    {
+      "id": "labor-lagrange",
+      "classes": [
+        "41",
+        "65"
+      ],
+      "reason": "Rationale Polynominterpolation rekonstruiert Stützwerte und liefert überprüfbare Auswertungen dazwischen."
+    },
+    {
+      "id": "labor-simpson",
+      "classes": [
+        "65"
+      ],
+      "reason": "Exakte rationale Residuen bestimmen den Polynomgrad, bis zu dem eine Quadraturregel auf dem Testintervall exakt ist."
+    },
+    {
+      "id": "labor-bayes",
+      "classes": [
+        "60"
+      ],
+      "reason": "Das Labor berechnet eine bedingte Wahrscheinlichkeit auf einem expliziten endlichen Wahrscheinlichkeitsraum."
+    },
+    {
+      "id": "labor-markov",
+      "classes": [
+        "60"
+      ],
+      "reason": "Eine endliche stochastische Matrix besitzt ein direkt nachgerechnetes stationäres Wahrscheinlichkeitsmaß."
+    },
+    {
+      "id": "labor-hamming",
+      "classes": [
+        "94"
+      ],
+      "reason": "Syndrome eines linearen Codes lokalisieren einen einzelnen Bitfehler."
+    },
+    {
+      "id": "labor-lower-bound",
+      "classes": [
+        "68"
+      ],
+      "reason": "Eine getestete Schleifeninvariante begründet die korrekte Einfügeposition bei binärer Suche."
+    },
+    {
+      "id": "labor-mobius",
+      "classes": [
+        "11"
+      ],
+      "reason": "Die Möbiusfunktion invertiert eine Summe über positive Teiler einer ganzen Zahl."
+    },
+    {
+      "id": "labor-inclusion",
+      "classes": [
+        "05"
+      ],
+      "reason": "Inklusion und Exklusion korrigieren überlappende Anzahlen endlicher Mengen."
+    },
+    {
+      "id": "labor-simplex",
+      "classes": [
+        "52",
+        "55"
+      ],
+      "reason": "Die kombinatorischen Randflächen eines Simplex liefern die Euler-Charakteristik seines Randes."
+    },
+    {
+      "id": "labor-goldbach",
+      "classes": [
+        "11"
+      ],
+      "reason": "Eine endliche Primzahlsuche liefert Zeugen additiver Darstellungen im geprüften Zahlenbereich."
+    },
+    {
+      "id": "labor-collatz",
+      "classes": [
+        "11",
+        "37"
+      ],
+      "reason": "Die Nachrechnung misst endliche Bahnen einer diskreten arithmetischen Iteration."
+    },
+    {
+      "id": "halveth-frageplan",
+      "classes": [
+        "68",
+        "90"
+      ],
+      "reason": "Ein Entscheidungsplan über endlichen Wahrheitstabellen optimiert einen explizit gewichteten Abfrageaufwand."
+    },
+    {
+      "id": "hanoi-drei-staebe",
+      "classes": [
+        "00"
+      ],
+      "reason": "Ein vollständig definiertes Rätsel verbindet eine explizite Strategie mit dem Beweis ihrer Minimalität."
+    },
+    {
+      "id": "potenzmenge-verband",
+      "classes": [
+        "06"
+      ],
+      "reason": "Die Karte bestimmt das Infimum und Supremum aus der Ordnungsrelation."
+    },
+    {
+      "id": "quotient-kongruenz",
+      "classes": [
+        "08"
+      ],
+      "reason": "Repräsentantenunabhängigkeit charakterisiert die Operationen der Quotientenalgebra."
+    },
+    {
+      "id": "primideal-quotient",
+      "classes": [
+        "13"
+      ],
+      "reason": "Ein Kriterium für Primideale wird an einem kommutativen Quotientenring angewendet."
+    },
+    {
+      "id": "jordan-matrixprodukt",
+      "classes": [
+        "17"
+      ],
+      "reason": "Das symmetrisierte Produkt ist ein konkretes Beispiel einer nichtassoziativen Algebra."
+    },
+    {
+      "id": "terminales-objekt",
+      "classes": [
+        "18"
+      ],
+      "reason": "Die Charakterisierung benutzt ausschließlich Morphismen und deren Komposition."
+    },
+    {
+      "id": "k-null-koerper",
+      "classes": [
+        "19"
+      ],
+      "reason": "Die Grothendieck-Gruppe wird für einen konkreten Typ von Grundring berechnet."
+    },
+    {
+      "id": "kreisgruppe-stetig",
+      "classes": [
+        "22"
+      ],
+      "reason": "Die Stetigkeit der beiden Gruppenoperationen wird mit der Teilraumtopologie des Kreises nachgewiesen."
+    },
+    {
+      "id": "zwischenwert-nullstelle",
+      "classes": [
+        "26"
+      ],
+      "reason": "Stetigkeit einer reellen Funktion erzwingt die Annahme eines Zwischenwertes."
+    },
+    {
+      "id": "caratheodory-aussenmass",
+      "classes": [
+        "28"
+      ],
+      "reason": "Das Kriterium konstruiert messbare Mengen und das zugehörige Maß aus einem äußeren Maß."
+    },
+    {
+      "id": "harmonischer-kreismittelwert",
+      "classes": [
+        "31"
+      ],
+      "reason": "Die Mittelwerteigenschaft ist ein Kennzeichen harmonischer Potentiale."
+    },
+    {
+      "id": "hartogs-punktluecke",
+      "classes": [
+        "32"
+      ],
+      "reason": "Die Entfernbarkeit einer isolierten Singularität nutzt die komplexe Dimension n ≥ 2."
+    },
+    {
+      "id": "gamma-rekursion",
+      "classes": [
+        "33"
+      ],
+      "reason": "Eine spezielle Funktion wird durch Integral und Funktionalgleichung konkret ausgewertet."
+    },
+    {
+      "id": "oszillator-erstes-integral",
+      "classes": [
+        "34"
+      ],
+      "reason": "Das erste Integral beschreibt ganze Lösungskurven einer gewöhnlichen Differentialgleichung."
+    },
+    {
+      "id": "haar-endliche-gruppe",
+      "classes": [
+        "43"
+      ],
+      "reason": "Ein normiertes Haar-Integral wird durch Gruppeninvarianz bestimmt."
+    },
+    {
+      "id": "laplace-ableitungsregel",
+      "classes": [
+        "44"
+      ],
+      "reason": "Die einseitige Transformation übersetzt eine Ableitung in Bildfunktion und Anfangswert."
+    },
+    {
+      "id": "fredholm-konstanter-kern",
+      "classes": [
+        "45"
+      ],
+      "reason": "Der Rang-eins-Kern reduziert die Integralgleichung zweiter Art auf eine skalare Verträglichkeitsbedingung."
+    },
+    {
+      "id": "hilbertraum-projektion",
+      "classes": [
+        "46"
+      ],
+      "reason": "Der Projektionssatz verwendet die vollständige Hilbertraumstruktur und die Abgeschlossenheit des Unterraums."
+    },
+    {
+      "id": "adjungierte-matrix",
+      "classes": [
+        "47"
+      ],
+      "reason": "Die Karte leitet den Operator aus der Gleichheit zweier Skalarprodukte ab."
+    },
+    {
+      "id": "topologie-zweipunktraum",
+      "classes": [
+        "54"
+      ],
+      "reason": "Stetigkeit wird über Urbilder offener Mengen auf einem ausdrücklich angegebenen topologischen Raum geprüft."
+    },
+    {
+      "id": "stokes-formen",
+      "classes": [
+        "58"
+      ],
+      "reason": "Eine globale Integrationsformel für orientierte Mannigfaltigkeiten wird auf der Kreisscheibe ausgewertet."
+    },
+    {
+      "id": "uniaxiale-dehnung",
+      "classes": [
+        "74"
+      ],
+      "reason": "Die eindimensionale Stoffgleichung verbindet Last, Material und Verformung eines Festkörpers."
+    },
+    {
+      "id": "snellius-brechung",
+      "classes": [
+        "78"
+      ],
+      "reason": "Die Strahlrichtung folgt aus einem stationären optischen Weg zwischen den Medien."
+    },
+    {
+      "id": "lorentz-intervall",
+      "classes": [
+        "83"
+      ],
+      "reason": "Ein Wechsel inertialer Bezugssysteme erhält die Minkowski-Quadratform."
+    },
+    {
+      "id": "doppelstern-gesamtmasse",
+      "classes": [
+        "85"
+      ],
+      "reason": "Das Zweikörpermodell liefert aus astronomischen Bahnbeobachtungen eine Massenschätzung."
+    },
+    {
+      "id": "gezeiten-abstandsgradient",
+      "classes": [
+        "86"
+      ],
+      "reason": "Der räumliche Gradient der gravitativen Anziehung erklärt die Abstandsskalierung der Gezeitenanregung."
+    },
+    {
+      "id": "minimax-muenzspiel",
+      "classes": [
+        "91"
+      ],
+      "reason": "Das Beispiel berechnet den garantierten Wert eines endlichen Spiels aus den Strategiemengen."
+    },
+    {
+      "id": "steigung-diagnose",
+      "classes": [
+        "97"
+      ],
+      "reason": "Die Aufgabe prüft mit getrennten Antwortkriterien Grapheninterpretation und mathematische Begründung."
+    },
+    {
+      "id": "solidity-anteile",
+      "classes": ["68", "11"],
+      "reason": "Division mit Rest gibt eine exakte ganzzahlige Spezifikation und eine Überlaufgarantie für Programmcode mit fester Wortbreite."
+    }
+  ]
+}

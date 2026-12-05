@@ -1,0 +1,27 @@
+{
+  "feature_names": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "labels": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+  ],
+  "target_rule": "B falls C und D beide eins sind, sonst A. A ist Bit 0, D ist Bit 3."
+}

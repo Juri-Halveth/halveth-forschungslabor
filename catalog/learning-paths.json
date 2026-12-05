@@ -4,6 +4,7 @@
   "project": "HALVETH",
   "scope": "Current repository module and research entry points, not an audit of other repositories",
   "entries": [
+    {"id": "mathematikraum", "title": "Mathematikraum · Beweise und Prototypen vergleichen", "description": "Zwei Aussagen mit ihren Voraussetzungen öffnen, eine Gegenprobe ausführen und den Beleg mit beiden Quellen herunterladen.", "source": "mathematikraum/vergleich/models.js", "docs": "mathematikraum/README.md", "tests": ["mathematikraum/test_web.py", "mathematikraum/vergleich/models.test.cjs"], "demo": "mathematikraum/vergleich/"},
     {
       "id": "system-essence-detector",
       "title": "Zwei lokale Verzeichnisbäume vergleichen",

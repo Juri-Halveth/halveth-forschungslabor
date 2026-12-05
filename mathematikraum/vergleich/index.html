@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Vergleichswerkbank · HALVETH Mathematikraum</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../catalog/catalog.js"></script>
+  <script defer src="models.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#werkbank">Zum Kartenvergleich</a>
+  <header>
+    <a id="brand" class="brand" href="#anfang">HALVETH <span>Mathematikraum</span></a>
+    <nav aria-label="Auf dieser Seite"><a href="#werkbank">Karten</a><a href="#experiment">Gegenprobe</a><a href="#resultat">Beleg</a></nav>
+  </header>
+  <main>
+    <section class="intro" id="anfang">
+      <h1>Vergleichswerkbank</h1>
+      <p>Vergleiche zwei Aussagen, ihre Voraussetzungen und Quellen. Im Rechenversuch prüfst du eine ausdrücklich gewählte Regel mit denselben Eingaben für jeden Lauf.</p>
+    </section>
+    <noscript>Für die Auswahl und Rechnung benötigt die Werkbank JavaScript.</noscript>
+    <section aria-labelledby="werkbank">
+      <div class="section-title"><h2 id="werkbank">Kartenpaar</h2><a id="pair-link" hidden>Link zu diesem Paar</a></div>
+      <p id="catalog-note" role="status"></p>
+      <div class="pair"><article id="side-a"></article><article id="side-b"></article></div>
+    </section>
+    <section class="panel" aria-labelledby="experiment">
+      <h2 id="experiment">Gegenprobe</h2>
+      <p>Die Auswahl oben gibt den Lesekontext an. Das Ergebnis gilt für die hier eingestellte Regel und ihre Eingaben. Ein Bezug zu einer Karte braucht eine eigene mathematische Begründung.</p>
+      <form id="probe">
+        <label for="model">Rechenversuch</label><select id="model"></select>
+        <p id="rule" class="rule"></p><p id="question"></p>
+        <div id="parameters" class="parameters"></div>
+        <div id="affine-binding" hidden>
+          <label><input id="bind-affine" type="checkbox"> Regel 1 der Seite A und Regel 2 der Seite B zuordnen</label>
+          <p class="hint">Damit deklarierst du, wie die beiden Karten in diesem Versuch modelliert werden. Der Beleg hält diese eigene Zuordnung fest.</p>
+        </div>
+        <button type="submit">Gegenprobe ausführen</button>
+      </form>
+    </section>
+    <section class="panel result" aria-labelledby="resultat">
+      <div class="section-title"><h2 id="resultat">Laufbeleg</h2><button id="download" type="button" disabled>JSON herunterladen</button></div>
+      <p id="run-status" role="status" aria-live="polite"></p>
+      <div id="output"></div>
+    </section>
+  </main>
+  <footer><span>HALVETH Mathematikraum</span>
+    <nav aria-label="Mathematikraum und Quellnachweise">
+      <a id="offline" href="../archiv/README.md">Offline-Archiv</a>
+      <a id="connections" href="../anbindungen/README.md">Fünf Anschlüsse</a>
+      <a id="rights" href="https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/mathematikraum/archiv/QUELLEN.md">Quellen und Rechte · einschließlich MSC 2020</a>
+    </nav>
+    <span id="version"></span>
+  </footer>
+</body>
+</html>

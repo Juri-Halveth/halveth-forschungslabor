@@ -10,7 +10,8 @@ Repository.
 
 Die Beitragenden erteilen diese Freigabe im Umfang ihrer Verfügungsbefugnis.
 Verlinkte Quellen, Zitate und fremde Werke behalten ihre jeweiligen
-Bedingungen. Das Repository bündelt keine fremden Originaldateien.
+Bedingungen. Die mitgelieferten Originaldateien im Mathematikraum sind im
+[Quellenverzeichnis](https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/mathematikraum/archiv/QUELLEN.md) einzeln zugeordnet.
 
 **Erläuterung:** Diese Dateizuordnung ist kein abschließendes Rechteinventar.
 Die [Rechteklarstellung](RIGHTS-RESERVATION.md) erläutert weitere bestehende

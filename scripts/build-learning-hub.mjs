@@ -10,7 +10,7 @@ const hash=bytes=>createHash("sha256").update(bytes).digest("hex");
 const escape=text=>String(text).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 const github="https://github.com/Juri-Halveth/halveth-forschungslabor/";
 export function safeSourcePath(value){
-  if(value==="README.md")return value;
+  if (["README.md", "mathematikraum/README.md", "mathematikraum/test_web.py", "mathematikraum/vergleich/models.js", "mathematikraum/vergleich/models.test.cjs"].includes(value)) return value;
   if(typeof value!=="string"||!value||value.startsWith("/")||value.includes("\\")||value.split("/").some(p=>!p||p===".."||p==="."||p.startsWith("."))||! /^(branches|research|scripts)\//.test(value))throw Error("Invalid public source path");
   return value;
 }
@@ -20,7 +20,7 @@ export async function learningArtifacts(repoRoot=root){
   const bindings=[];
   for(const entry of registry.entries){
     if(!/^[a-z0-9-]+$/.test(entry.id)||typeof entry.title!=="string"||typeof entry.description!=="string"||!Array.isArray(entry.tests)||!entry.tests.length)throw Error("Invalid learning entry");
-    if(entry.demo!==null&&!/^(?:endeck\/|lifecycle\/|sicherheitslabor\/|security\/|faltgrenze\/|netzbild\/|branches\/1001-doors\/|index.html#experiment|signals.html#signal-experiment)$/.test(entry.demo))throw Error("Unapproved demonstration route");
+    if(entry.demo!==null&&!/^(?:endeck\/|lifecycle\/|sicherheitslabor\/|security\/|mathematikraum\/vergleich\/|faltgrenze\/|netzbild\/|branches\/1001-doors\/|index.html#experiment|signals.html#signal-experiment)$/.test(entry.demo))throw Error("Unapproved demonstration route");
     if(entry.assets!==undefined&&!Array.isArray(entry.assets))throw Error("Invalid learning assets");
     const files=[];
     for(const sourcePath of [...new Set([entry.source,entry.docs,...entry.tests,...(entry.assets??[])])]){

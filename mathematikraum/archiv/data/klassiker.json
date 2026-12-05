@@ -1,0 +1,1601 @@
+{
+  "checked": "2026-12-05",
+  "corpus_commit": "3f271aac00841cabae13940d753ef96671bc7c48",
+  "sources": {
+    "wiedijk": {
+      "url": "https://www.cs.ru.nl/~freek/100/",
+      "sha256": "4108b94a132373d4f9db068b4d3e6b933239445c0097ea89b928352093c868ce"
+    },
+    "metamath": {
+      "url": "https://us.metamath.org/mm_100.html",
+      "sha256": "8f4f379f15331c43877ccaf14c7d07bc1f99d5e2fcf52b513a15770556bb81b1"
+    },
+    "lean": {
+      "url": "https://leanprover-community.github.io/100.html",
+      "sha256": "d03365403f60b801272345f196c9a7ed18f2f614a087d965af9c9a9b19b8cdca"
+    }
+  },
+  "theorems": [
+    {
+      "number": 1,
+      "title": "Irrationalität der Quadratwurzel aus zwei",
+      "lean": "https://leanprover-community.github.io/100.html#1",
+      "labels": [
+        {
+          "book": "set",
+          "label": "sqrt2irr",
+          "role": "listenfassung",
+          "register": true,
+          "marker": false
+        },
+        {
+          "book": "iset",
+          "label": "sqrt2irrap",
+          "role": "variante",
+          "register": true,
+          "marker": false
+        },
+        {
+          "book": "set",
+          "label": "sqrt2irrlem",
+          "role": "hilfslemma",
+          "register": false,
+          "marker": true
+        }
+      ],
+      "scope": "Das klassische Hauptlabel beweist die Irrationalität. Ein gesondertes Lemma führt den Abstieg, die intuitionistische Fassung benutzt Apartheit."
+    },
+    {
+      "number": 2,
+      "title": "Fundamentalsatz der Algebra",
+      "lean": "https://leanprover-community.github.io/100.html#2",
+      "labels": [
+        {
+          "book": "set",
+          "label": "fta",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Abzählbarkeit der rationalen Zahlen",
+      "lean": "https://leanprover-community.github.io/100.html#3",
+      "labels": [
+        {
+          "book": "set",
+          "label": "qnnen",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "qnnen",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Satz des Pythagoras",
+      "lean": "https://leanprover-community.github.io/100.html#4",
+      "labels": [
+        {
+          "book": "set",
+          "label": "cphpyth",
+          "role": "variante",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "Die lokale Fassung formuliert Pythagoras für orthogonale Vektoren in einem Prä-Hilbertraum."
+    },
+    {
+      "number": 5,
+      "title": "Primzahlsatz",
+      "lean": "https://leanprover-community.github.io/100.html#5",
+      "labels": [
+        {
+          "book": "set",
+          "label": "pnt",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "pnt2",
+          "role": "variante",
+          "register": true,
+          "marker": false
+        },
+        {
+          "book": "set",
+          "label": "pnt3",
+          "role": "variante",
+          "register": true,
+          "marker": false
+        }
+      ],
+      "scope": "pnt betrifft die Primzahlzählfunktion. pnt2 und pnt3 formulieren asymptotische Aussagen für die beiden Tschebyschow-Funktionen."
+    },
+    {
+      "number": 6,
+      "title": "Gödelscher Unvollständigkeitssatz",
+      "lean": "https://leanprover-community.github.io/100.html#6",
+      "labels": []
+    },
+    {
+      "number": 7,
+      "title": "Quadratisches Reziprozitätsgesetz",
+      "lean": "https://leanprover-community.github.io/100.html#7",
+      "labels": [
+        {
+          "book": "set",
+          "label": "lgsquad",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "lgsquad",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Unmöglichkeit der allgemeinen Winkeldreiteilung und Würfelverdopplung",
+      "lean": "https://leanprover-community.github.io/100.html#8",
+      "labels": [
+        {
+          "book": "set",
+          "label": "trisecnconstr",
+          "role": "teilaussage",
+          "register": true,
+          "marker": false
+        },
+        {
+          "book": "set",
+          "label": "2sqr3nconstr",
+          "role": "teilaussage",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "cos9thpinconstr",
+          "role": "teilaussage",
+          "register": false,
+          "marker": true
+        }
+      ],
+      "scope": "Die beiden Unmöglichkeitsaussagen haben eigene Labels. trisecnconstr verneint die Dreiteilbarkeit aller Winkel, 2sqr3nconstr die Konstruierbarkeit der Kubikwurzel aus 2."
+    },
+    {
+      "number": 9,
+      "title": "Flächeninhalt eines Kreises",
+      "lean": "https://leanprover-community.github.io/100.html#9",
+      "labels": [
+        {
+          "book": "set",
+          "label": "areacirc",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Eulers Verallgemeinerung des kleinen Satzes von Fermat",
+      "lean": "https://leanprover-community.github.io/100.html#10",
+      "labels": [
+        {
+          "book": "set",
+          "label": "eulerth",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "eulerth",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Unendlichkeit der Primzahlmenge",
+      "lean": "https://leanprover-community.github.io/100.html#11",
+      "labels": [
+        {
+          "book": "set",
+          "label": "infpn2",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "infpn2",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Unabhängigkeit des Parallelenpostulats",
+      "lean": "https://leanprover-community.github.io/100.html#12",
+      "labels": []
+    },
+    {
+      "number": 13,
+      "title": "Eulers Polyederformel",
+      "lean": "https://leanprover-community.github.io/100.html#13",
+      "labels": []
+    },
+    {
+      "number": 14,
+      "title": "Basler Problem und die Summe der reziproken Quadrate",
+      "lean": "https://leanprover-community.github.io/100.html#14",
+      "labels": [
+        {
+          "book": "set",
+          "label": "basel",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "title": "Hauptsatz der Differential- und Integralrechnung",
+      "lean": "https://leanprover-community.github.io/100.html#15",
+      "labels": [
+        {
+          "book": "set",
+          "label": "ftc1",
+          "role": "teilaussage",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "ftc2",
+          "role": "teilaussage",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "Der erste und zweite Teil des Hauptsatzes sind als getrennte Sätze mit eigenen Voraussetzungen formalisiert."
+    },
+    {
+      "number": 16,
+      "title": "Unlösbarkeit der allgemeinen Gleichung höheren Grades durch Radikale",
+      "lean": "https://leanprover-community.github.io/100.html#16",
+      "labels": []
+    },
+    {
+      "number": 17,
+      "title": "Formel von de Moivre",
+      "lean": "https://leanprover-community.github.io/100.html#17",
+      "labels": [
+        {
+          "book": "set",
+          "label": "demoivreALT",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "demoivre",
+          "role": "variante",
+          "register": true,
+          "marker": false
+        },
+        {
+          "book": "iset",
+          "label": "demoivreALT",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "demoivre",
+          "role": "variante",
+          "register": true,
+          "marker": false
+        }
+      ],
+      "scope": "demoivreALT und demoivre verwenden unterschiedliche Beweiswege. Der Quelltext des jeweiligen Labels gibt den Exponentenbereich an."
+    },
+    {
+      "number": 18,
+      "title": "Liouvilles Approximationssatz und die Konstruktion transzendenter Zahlen",
+      "lean": "https://leanprover-community.github.io/100.html#18",
+      "labels": [
+        {
+          "book": "set",
+          "label": "aaliou",
+          "role": "teilaussage",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "aaliou beweist eine Grenze der rationalen Approximation algebraischer Zahlen. Das Label formuliert selbst keine konkrete transzendente Zahl."
+    },
+    {
+      "number": 19,
+      "title": "Vierquadratesatz",
+      "lean": "https://leanprover-community.github.io/100.html#19",
+      "labels": [
+        {
+          "book": "set",
+          "label": "4sq",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "4sq",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Darstellung von Primzahlen der Form 4k+1 als Summe zweier Quadrate",
+      "lean": "https://leanprover-community.github.io/100.html#20",
+      "labels": [
+        {
+          "book": "set",
+          "label": "2sq",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "title": "Integralsatz von Green",
+      "lean": "https://leanprover-community.github.io/100.html#21",
+      "labels": []
+    },
+    {
+      "number": 22,
+      "title": "Überabzählbarkeit der reellen Zahlen",
+      "lean": "https://leanprover-community.github.io/100.html#22",
+      "labels": [
+        {
+          "book": "set",
+          "label": "ruc",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "title": "Parametrisierung pythagoreischer Tripel",
+      "lean": "https://leanprover-community.github.io/100.html#23",
+      "labels": [
+        {
+          "book": "set",
+          "label": "pythagtrip",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "pythagtrip",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "title": "Unabhängigkeit der Kontinuumshypothese",
+      "lean": "https://leanprover-community.github.io/100.html#24",
+      "labels": [],
+      "scope": "Die Paketzuordnung folgt den zertifizierten Listentreffern. Unabhängigkeit ist hier relativ zum betrachteten Axiomensystem zu lesen."
+    },
+    {
+      "number": 25,
+      "title": "Satz von Cantor–Schröder–Bernstein",
+      "lean": "https://leanprover-community.github.io/100.html#25",
+      "labels": [
+        {
+          "book": "set",
+          "label": "sbth",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "exmidsbth",
+          "role": "logikvergleich",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "Das klassische sbth und die intuitionistische Äquivalenz zum ausgeschlossenen Dritten haben verschiedene Aussagen."
+    },
+    {
+      "number": 26,
+      "title": "Leibniz-Reihe für π",
+      "lean": "https://leanprover-community.github.io/100.html#26",
+      "labels": [
+        {
+          "book": "set",
+          "label": "leibpi",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "title": "Winkelsumme im euklidischen Dreieck",
+      "lean": "https://leanprover-community.github.io/100.html#27",
+      "labels": [
+        {
+          "book": "set",
+          "label": "ang180",
+          "role": "variante",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "Das lokale Label arbeitet mit orientierten Winkeln und lässt die Summe π oder −π zu."
+    },
+    {
+      "number": 28,
+      "title": "Pascals Sechsecksatz",
+      "lean": "https://leanprover-community.github.io/100.html#28",
+      "labels": []
+    },
+    {
+      "number": 29,
+      "title": "Satz von Feuerbach",
+      "lean": "https://leanprover-community.github.io/100.html#29",
+      "labels": []
+    },
+    {
+      "number": 30,
+      "title": "Bertrands Auszählungsproblem",
+      "lean": "https://leanprover-community.github.io/100.html#30",
+      "labels": [
+        {
+          "book": "set",
+          "label": "ballotth",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "ballotfi",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "title": "Satz von Ramsey",
+      "lean": "https://leanprover-community.github.io/100.html#31",
+      "labels": [
+        {
+          "book": "set",
+          "label": "ramsey",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "Das lokale Label ist eine endliche Färbungsaussage. Der Graphenfall entsteht für zweielementige Teilmengen."
+    },
+    {
+      "number": 32,
+      "title": "Vierfarbensatz",
+      "lean": "https://leanprover-community.github.io/100.html#32",
+      "labels": []
+    },
+    {
+      "number": 33,
+      "title": "Großer Satz von Fermat",
+      "lean": "https://leanprover-community.github.io/100.html#33",
+      "labels": [],
+      "scope": "Das externe Lean-Register verweist für den Beweis auf ein eigenes Projekt. Eine Definition der Aussage in mathlib ist noch kein Beweis."
+    },
+    {
+      "number": 34,
+      "title": "Divergenz der harmonischen Reihe",
+      "lean": "https://leanprover-community.github.io/100.html#34",
+      "labels": [
+        {
+          "book": "set",
+          "label": "harmonic",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "title": "Satz von Taylor",
+      "lean": "https://leanprover-community.github.io/100.html#35",
+      "labels": [
+        {
+          "book": "set",
+          "label": "taylth",
+          "role": "variante",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "Die lokale Taylor-Fassung beschreibt den asymptotischen Rest. Andere Formen geben zum Beispiel einen Lagrange-Rest an."
+    },
+    {
+      "number": 36,
+      "title": "Brouwerscher Fixpunktsatz",
+      "lean": "https://leanprover-community.github.io/100.html#36",
+      "labels": []
+    },
+    {
+      "number": 37,
+      "title": "Lösungsformel für kubische Gleichungen",
+      "lean": "https://leanprover-community.github.io/100.html#37",
+      "labels": [
+        {
+          "book": "set",
+          "label": "cubic",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "title": "Ungleichung vom arithmetischen und geometrischen Mittel",
+      "lean": "https://leanprover-community.github.io/100.html#38",
+      "labels": [
+        {
+          "book": "set",
+          "label": "amgm",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "title": "Lösungen der Pellschen Gleichung",
+      "lean": "https://leanprover-community.github.io/100.html#39",
+      "labels": [
+        {
+          "book": "set",
+          "label": "rmxycomplete",
+          "role": "variante",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "Das Label parametrisiert Lösungen der dort angegebenen Pell-Gleichung in der rechten Halbebene. Die formalen Voraussetzungen stehen in der Beweiskarte."
+    },
+    {
+      "number": 40,
+      "title": "Minkowskis Gitterpunktsatz",
+      "lean": "https://leanprover-community.github.io/100.html#40",
+      "labels": []
+    },
+    {
+      "number": 41,
+      "title": "Satz von Puiseux",
+      "lean": "https://leanprover-community.github.io/100.html#41",
+      "labels": []
+    },
+    {
+      "number": 42,
+      "title": "Summe der Kehrwerte der Dreieckszahlen",
+      "lean": "https://leanprover-community.github.io/100.html#42",
+      "labels": [
+        {
+          "book": "set",
+          "label": "trirecip",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "trirecip",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "title": "Isoperimetrischer Satz",
+      "lean": "https://leanprover-community.github.io/100.html#43",
+      "labels": []
+    },
+    {
+      "number": 44,
+      "title": "Binomischer Lehrsatz",
+      "lean": "https://leanprover-community.github.io/100.html#44",
+      "labels": [
+        {
+          "book": "set",
+          "label": "binom",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "binom",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "title": "Eulers Partitionssatz für ungerade und verschiedene Teile",
+      "lean": "https://leanprover-community.github.io/100.html#45",
+      "labels": [
+        {
+          "book": "set",
+          "label": "eulerpart",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "title": "Lösungsformel für Gleichungen vierten Grades",
+      "lean": "https://leanprover-community.github.io/100.html#46",
+      "labels": [
+        {
+          "book": "set",
+          "label": "quart",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "title": "Zentraler Grenzwertsatz",
+      "lean": "https://leanprover-community.github.io/100.html#47",
+      "labels": []
+    },
+    {
+      "number": 48,
+      "title": "Dirichlets Satz über Primzahlen in arithmetischen Progressionen",
+      "lean": "https://leanprover-community.github.io/100.html#48",
+      "labels": [
+        {
+          "book": "set",
+          "label": "dirith",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "title": "Satz von Cayley–Hamilton",
+      "lean": "https://leanprover-community.github.io/100.html#49",
+      "labels": [
+        {
+          "book": "set",
+          "label": "cayleyhamilton",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "title": "Anzahl der platonischen Körper",
+      "lean": "https://leanprover-community.github.io/100.html#50",
+      "labels": []
+    },
+    {
+      "number": 51,
+      "title": "Satz von Wilson",
+      "lean": "https://leanprover-community.github.io/100.html#51",
+      "labels": [
+        {
+          "book": "set",
+          "label": "wilth",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "title": "Mächtigkeit der Potenzmenge",
+      "lean": "https://leanprover-community.github.io/100.html#52",
+      "labels": [
+        {
+          "book": "set",
+          "label": "pw2en",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "exmidpw2en",
+          "role": "logikvergleich",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "pw2en setzt Potenzmengen mit Funktionen in die zweielementige Menge in Bijektion. exmidpw2en untersucht, unter welcher intuitionistischen Zusatzannahme diese Aussage folgt."
+    },
+    {
+      "number": 53,
+      "title": "Transzendenz von π",
+      "lean": "https://leanprover-community.github.io/100.html#53",
+      "labels": []
+    },
+    {
+      "number": 54,
+      "title": "Königsberger Brückenproblem",
+      "lean": "https://leanprover-community.github.io/100.html#54",
+      "labels": [
+        {
+          "book": "set",
+          "label": "konigsberg",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "konigsberg",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "title": "Sehnensatz",
+      "lean": "https://leanprover-community.github.io/100.html#55",
+      "labels": [
+        {
+          "book": "set",
+          "label": "chordthm",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "title": "Transzendenzsatz von Hermite–Lindemann",
+      "lean": "https://leanprover-community.github.io/100.html#56",
+      "labels": []
+    },
+    {
+      "number": 57,
+      "title": "Herons Flächenformel",
+      "lean": "https://leanprover-community.github.io/100.html#57",
+      "labels": [
+        {
+          "book": "set",
+          "label": "heron",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "title": "Anzahl der k-elementigen Teilmengen",
+      "lean": "https://leanprover-community.github.io/100.html#58",
+      "labels": [
+        {
+          "book": "set",
+          "label": "hashbc",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "hashfibc",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "title": "Gesetze der großen Zahlen",
+      "lean": "https://leanprover-community.github.io/100.html#59",
+      "labels": []
+    },
+    {
+      "number": 60,
+      "title": "Identität von Bézout für den größten gemeinsamen Teiler",
+      "lean": "https://leanprover-community.github.io/100.html#60",
+      "labels": [
+        {
+          "book": "set",
+          "label": "bezout",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "bezout",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "Gemeint ist die ganzzahlige Linearkombination für den ggT. In der algebraischen Geometrie trägt ein anderer Satz denselben Namen."
+    },
+    {
+      "number": 61,
+      "title": "Satz von Ceva",
+      "lean": "https://leanprover-community.github.io/100.html#61",
+      "labels": [
+        {
+          "book": "set",
+          "label": "cevath",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "title": "Faire Spiele und Stoppzeiten",
+      "lean": "https://leanprover-community.github.io/100.html#62",
+      "labels": []
+    },
+    {
+      "number": 63,
+      "title": "Satz von Cantor über Potenzmengen",
+      "lean": "https://leanprover-community.github.io/100.html#63",
+      "labels": [
+        {
+          "book": "set",
+          "label": "canth2",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "title": "Regel von de l’Hôpital",
+      "lean": "https://leanprover-community.github.io/100.html#64",
+      "labels": [
+        {
+          "book": "set",
+          "label": "lhop",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "title": "Basiswinkelsatz für gleichschenklige Dreiecke",
+      "lean": "https://leanprover-community.github.io/100.html#65",
+      "labels": [
+        {
+          "book": "set",
+          "label": "isosctr",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "title": "Summe einer geometrischen Reihe",
+      "lean": "https://leanprover-community.github.io/100.html#66",
+      "labels": [
+        {
+          "book": "set",
+          "label": "geoser",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "geoserap",
+          "role": "variante",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "geoser betrifft eine endliche geometrische Summe. Die intuitionistische Fassung kodiert eine Voraussetzung durch Apartheit."
+    },
+    {
+      "number": 67,
+      "title": "Transzendenz der Eulerschen Zahl e",
+      "lean": "https://leanprover-community.github.io/100.html#67",
+      "labels": [
+        {
+          "book": "set",
+          "label": "etransc",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "title": "Summe einer arithmetischen Folge",
+      "lean": "https://leanprover-community.github.io/100.html#68",
+      "labels": [
+        {
+          "book": "set",
+          "label": "arisum",
+          "role": "spezialfall",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "arisum",
+          "role": "spezialfall",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "Die Metamath-Liste weist auf die eingeschränkte Allgemeinheit hin. arisum summiert die ersten N positiven ganzen Zahlen."
+    },
+    {
+      "number": 69,
+      "title": "Euklidischer Algorithmus",
+      "lean": "https://leanprover-community.github.io/100.html#69",
+      "labels": [
+        {
+          "book": "set",
+          "label": "eucalg",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "eucalg",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 70,
+      "title": "Satz von Euklid–Euler über gerade vollkommene Zahlen",
+      "lean": "https://leanprover-community.github.io/100.html#70",
+      "labels": [
+        {
+          "book": "set",
+          "label": "perfect",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "perfect",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "perfectALTV",
+          "role": "variante",
+          "register": false,
+          "marker": true
+        }
+      ],
+      "scope": "Die Charakterisierung setzt eine gerade vollkommene Zahl voraus. Sie entscheidet nicht die Existenz ungerader vollkommener Zahlen."
+    },
+    {
+      "number": 71,
+      "title": "Untergruppenordnung im Satz von Lagrange",
+      "lean": "https://leanprover-community.github.io/100.html#71",
+      "labels": [
+        {
+          "book": "set",
+          "label": "lagsubg",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "lagsubg2",
+          "role": "variante",
+          "register": true,
+          "marker": false
+        }
+      ]
+    },
+    {
+      "number": 72,
+      "title": "Sylow-Sätze",
+      "lean": "https://leanprover-community.github.io/100.html#72",
+      "labels": [
+        {
+          "book": "set",
+          "label": "sylow1",
+          "role": "teilaussage",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "sylow2",
+          "role": "teilaussage",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "sylow2b",
+          "role": "teilaussage",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "sylow3",
+          "role": "teilaussage",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "Die Existenz-, Konjugations- und Zählaussagen sind über vier Labels verteilt."
+    },
+    {
+      "number": 73,
+      "title": "Satz von Erdős–Szekeres über monotone Teilfolgen",
+      "lean": "https://leanprover-community.github.io/100.html#73",
+      "labels": [
+        {
+          "book": "set",
+          "label": "erdsze",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "erdsze2",
+          "role": "variante",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "erdsze formuliert das Resultat für eine injektive reelle Folge. erdsze2 verallgemeinert die Indizierung."
+    },
+    {
+      "number": 74,
+      "title": "Prinzip der vollständigen Induktion",
+      "lean": "https://leanprover-community.github.io/100.html#74",
+      "labels": [
+        {
+          "book": "set",
+          "label": "finds",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "findes",
+          "role": "variante",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "nnind",
+          "role": "variante",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "finds",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "bj-findes",
+          "role": "variante",
+          "register": true,
+          "marker": false
+        },
+        {
+          "book": "iset",
+          "label": "nnind",
+          "role": "variante",
+          "register": false,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "findes",
+          "role": "variante",
+          "register": false,
+          "marker": true
+        }
+      ],
+      "scope": "Die Bibliothek hat mehrere Induktionsschemata. Explizite Substitution, natürliche Zahlen und konstruktive Grundlagen ergeben unterschiedliche Fassungen."
+    },
+    {
+      "number": 75,
+      "title": "Mittelwertsatz der Differentialrechnung",
+      "lean": "https://leanprover-community.github.io/100.html#75",
+      "labels": [
+        {
+          "book": "set",
+          "label": "mvth",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 76,
+      "title": "Fourierreihen",
+      "lean": "https://leanprover-community.github.io/100.html#76",
+      "labels": [
+        {
+          "book": "set",
+          "label": "fourier",
+          "role": "konkrete_fassung",
+          "register": true,
+          "marker": false
+        }
+      ],
+      "scope": "fourier beweist punktweise Konvergenz für periodische stückweise glatte Funktionen zum Mittel der einseitigen Grenzwerte."
+    },
+    {
+      "number": 77,
+      "title": "Summen k-ter Potenzen",
+      "lean": "https://leanprover-community.github.io/100.html#77",
+      "labels": [
+        {
+          "book": "set",
+          "label": "fsumkthpow",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 78,
+      "title": "Cauchy–Schwarz-Ungleichung",
+      "lean": "https://leanprover-community.github.io/100.html#78",
+      "labels": [
+        {
+          "book": "set",
+          "label": "ipcau",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "title": "Zwischenwertsatz",
+      "lean": "https://leanprover-community.github.io/100.html#79",
+      "labels": [
+        {
+          "book": "set",
+          "label": "ivth",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "ivthinc",
+          "role": "spezialfall",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "ivthdich",
+          "role": "logikvergleich",
+          "register": true,
+          "marker": false
+        }
+      ],
+      "scope": "Das klassische ivth verwendet die aufsteigende Anordnung der Randwerte. iset:ivthinc verlangt strenge Monotonie. iset:ivthdich leitet aus einer uneingeschränkten Version ein konstruktiv stärkeres Prinzip ab."
+    },
+    {
+      "number": 80,
+      "title": "Fundamentalsatz der Arithmetik",
+      "lean": "https://leanprover-community.github.io/100.html#80",
+      "labels": [
+        {
+          "book": "set",
+          "label": "1arith2",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "1arith2",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "title": "Divergenz der Summe der Primzahlkehrwerte",
+      "lean": "https://leanprover-community.github.io/100.html#81",
+      "labels": [
+        {
+          "book": "set",
+          "label": "prmrec",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "title": "Zerlegung eines Würfels in verschieden große Teilwürfel",
+      "lean": "https://leanprover-community.github.io/100.html#82",
+      "labels": []
+    },
+    {
+      "number": 83,
+      "title": "Freundschaftssatz der Graphentheorie",
+      "lean": "https://leanprover-community.github.io/100.html#83",
+      "labels": [
+        {
+          "book": "set",
+          "label": "friendship",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "title": "Dreiteilersatz von Morley",
+      "lean": "https://leanprover-community.github.io/100.html#84",
+      "labels": []
+    },
+    {
+      "number": 85,
+      "title": "Teilbarkeitsregel für drei",
+      "lean": "https://leanprover-community.github.io/100.html#85",
+      "labels": [
+        {
+          "book": "set",
+          "label": "3dvds",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "3dvds",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 86,
+      "title": "Lebesgue-Maß und Lebesgue-Integration",
+      "lean": "https://leanprover-community.github.io/100.html#86",
+      "labels": [
+        {
+          "book": "set",
+          "label": "itgcl",
+          "role": "teilaussage",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "itgcl beweist ausdrücklich, dass das Integral einer integrierbaren Funktion eine komplexe Zahl ist. Der breite Listentitel umfasst eine ganze Theorie."
+    },
+    {
+      "number": 87,
+      "title": "Satz von Desargues",
+      "lean": "https://leanprover-community.github.io/100.html#87",
+      "labels": [
+        {
+          "book": "set",
+          "label": "dath",
+          "role": "konkrete_fassung",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "dath formuliert den projektiven Satz im Rahmen eines Hilbertverbandes."
+    },
+    {
+      "number": 88,
+      "title": "Formel für fixpunktfreie Permutationen",
+      "lean": "https://leanprover-community.github.io/100.html#88",
+      "labels": [
+        {
+          "book": "set",
+          "label": "derangfmla",
+          "role": "teilaussage",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "subfaclim",
+          "role": "teilaussage",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "Die Zählformel und die asymptotische Form für Subfakultäten sind getrennt verlinkt."
+    },
+    {
+      "number": 89,
+      "title": "Faktorsatz und Restsatz für Polynome",
+      "lean": "https://leanprover-community.github.io/100.html#89",
+      "labels": [
+        {
+          "book": "set",
+          "label": "facth",
+          "role": "teilaussage",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "set",
+          "label": "plyrem",
+          "role": "teilaussage",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "facth erfasst Linearfaktoren zu Nullstellen. plyrem gibt den Divisionsrest als Funktionswert an."
+    },
+    {
+      "number": 90,
+      "title": "Stirlingsche Formel",
+      "lean": "https://leanprover-community.github.io/100.html#90",
+      "labels": [
+        {
+          "book": "set",
+          "label": "stirling",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "title": "Dreiecksungleichung",
+      "lean": "https://leanprover-community.github.io/100.html#91",
+      "labels": [
+        {
+          "book": "set",
+          "label": "abstrii",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "abstrii",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "Das aufgeführte Label beweist die Dreiecksungleichung für Beträge."
+    },
+    {
+      "number": 92,
+      "title": "Satz von Pick",
+      "lean": "https://leanprover-community.github.io/100.html#92",
+      "labels": []
+    },
+    {
+      "number": 93,
+      "title": "Geburtstagsproblem",
+      "lean": "https://leanprover-community.github.io/100.html#93",
+      "labels": [
+        {
+          "book": "set",
+          "label": "birthday",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "birthdaylog2",
+          "role": "zusatzhypothese",
+          "register": false,
+          "marker": true
+        }
+      ],
+      "scope": "set:birthday liefert den klassischen Beweis für 23 Personen und 365 gleichwahrscheinliche, unabhängige Geburtstage. iset:birthdaylog2 benötigt eine zusätzliche Konvergenzhypothese."
+    },
+    {
+      "number": 94,
+      "title": "Kosinussatz",
+      "lean": "https://leanprover-community.github.io/100.html#94",
+      "labels": [
+        {
+          "book": "set",
+          "label": "lawcos",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "title": "Satz von Ptolemäus",
+      "lean": "https://leanprover-community.github.io/100.html#95",
+      "labels": [
+        {
+          "book": "set",
+          "label": "ptolemy",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "ptolemy",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ],
+      "scope": "Das lokale Label verwendet eine Darstellung in der komplexen Ebene. Die Voraussetzungen sind an der Formalisierung ablesbar."
+    },
+    {
+      "number": 96,
+      "title": "Prinzip der Inklusion und Exklusion",
+      "lean": "https://leanprover-community.github.io/100.html#96",
+      "labels": [
+        {
+          "book": "set",
+          "label": "incexc",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 97,
+      "title": "Cramersche Regel",
+      "lean": "https://leanprover-community.github.io/100.html#97",
+      "labels": [
+        {
+          "book": "set",
+          "label": "cramer",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 98,
+      "title": "Bertrands Postulat",
+      "lean": "https://leanprover-community.github.io/100.html#98",
+      "labels": [
+        {
+          "book": "set",
+          "label": "bpos",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        },
+        {
+          "book": "iset",
+          "label": "bpos",
+          "role": "listenfassung",
+          "register": true,
+          "marker": true
+        }
+      ]
+    },
+    {
+      "number": 99,
+      "title": "Buffons Nadelproblem",
+      "lean": "https://leanprover-community.github.io/100.html#99",
+      "labels": []
+    },
+    {
+      "number": 100,
+      "title": "Descartes’ Vorzeichenregel",
+      "lean": "https://leanprover-community.github.io/100.html#100",
+      "labels": []
+    }
+  ]
+}
