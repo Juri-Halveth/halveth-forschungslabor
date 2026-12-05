@@ -1,0 +1,99 @@
+{
+  "schema": "halveth.erstfrage-kontrolle.v1",
+  "status": "PASSED",
+  "relative_input": "data/frageplan-tabelle.json",
+  "input_sha256": "6eecb62f2b924d62f922529c58bf68e873f10c36cb0afc09c7407d30e3b2f3b5",
+  "candidate_sha256": "103b17f161645e6e6d2e3226a32725777fa73724af89f43acad550a7850ab42a",
+  "checker_sha256": "64d0895f70031fa9ddb46de31d08440c54df70efcf5416e1a9e85ef11e25beb2",
+  "model": "16 gleichgewichtete Welten. Zielwert aus B falls C und D, sonst A. Deterministische Bündelfragen ohne Wiederholungen.",
+  "method": "Skalarer Bellman-Operator auf Weltpartitionen. Exakte Hüllenverfeinerung durch Eckzeugen. Rationale Polygon-Clips und vertikaler Arrangement-Vergleich. Separate ganzzahlige Erreichbarkeit aller E/Q/R-Tripel ohne Pareto-Pruning.",
+  "covered": "Alle ersten Aktionen im abgeschlossenen Gewichts-Dreieck einschließlich Gleichständen, Punkten und Strecken. Zusätzliche Gegenprobe auf rationalem Raster.",
+  "falsifier": "Ein zulässiger Gewichtsvektor mit abweichender Menge optimaler erster Aktionen, abweichendem Gebiet oder ungleichem exakten Anteil löst einen Fehler aus.",
+  "global_supporting_forms": 6,
+  "global_nondominated_cost_triples": 14,
+  "reachable_root_labeled_cost_triples": 9378,
+  "reported_root_labeled_cost_triples_checked": 43,
+  "conditional_forms": {
+    "A": 4,
+    "A+B": 3,
+    "A+B+C": 2,
+    "A+B+C+D": 1,
+    "A+B+D": 2,
+    "A+C": 3,
+    "A+C+D": 2,
+    "A+D": 3,
+    "B": 5,
+    "B+C": 4,
+    "B+C+D": 2,
+    "B+D": 4,
+    "C": 4,
+    "C+D": 2,
+    "D": 4,
+    "stop": 1
+  },
+  "area_fractions": {
+    "A": "7547/33600",
+    "A+B": "1/56",
+    "A+B+C": "1/35",
+    "A+B+C+D": "7/90",
+    "A+B+D": "1/35",
+    "A+C": "1/56",
+    "A+C+D": "1/35",
+    "A+D": "1/56",
+    "B": "0",
+    "B+C": "0",
+    "B+C+D": "0",
+    "B+D": "0",
+    "C": "1/64",
+    "C+D": "0",
+    "D": "1/64",
+    "stop": "143/225"
+  },
+  "draft_only_weights": [
+    "1",
+    "0",
+    "0"
+  ],
+  "reported_piece_dimension_counts": {
+    "0": 26,
+    "1": 6,
+    "2": 11
+  },
+  "witness_counts": {
+    "vertices": 10,
+    "edge_midpoints": 17,
+    "face_centers": 7,
+    "vertical_decomposition": 71,
+    "grid_denominator_48": 1225,
+    "distinct_total": 1281,
+    "zero_weight": 158
+  },
+  "number_optimal_actions_by_witness": {
+    "1": 1166,
+    "2": 30,
+    "3": 58,
+    "4": 12,
+    "5": 4,
+    "6": 9,
+    "7": 1,
+    "15": 1
+  },
+  "scope": "Endliches deklariertes Tabellenmodell. Flächen sind relative geometrische Maße, keine empirischen Häufigkeiten. Verschiedene Aktionen können gleichzeitig optimal sein.",
+  "negative_controls": [
+    {
+      "injection": "Gebietsfläche geändert",
+      "rejected": true,
+      "reason": "Flächenwiderspruch stop: 143/225 / 16/25"
+    },
+    {
+      "injection": "Reinen Eckgleichstand entfernt",
+      "rejected": true,
+      "reason": "Aktionsdifferenz bei (Fraction(1, 1), Fraction(0, 1)): ['B']"
+    },
+    {
+      "injection": "Unerreichbares Kostentripel bei gleichem Eckscore",
+      "rejected": true,
+      "reason": "Unerreichbares Kostentripel bei B: (0, 999, 44)"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "snapshot_sha256": "607f56852e1b70796348ca75ea96cbccce2c6d3183fd33a31853f3659e8721da",
+  "snapshot": {
+    "schema": 1,
+    "captured": "2026-12-05T10:31:03.412262+00:00",
+    "status": "Eingereichter Preprint / Beweisstatus ungeprüft",
+    "api_documentation": "https://info.arxiv.org/help/api/user-manual.html",
+    "feeds": [
+      {
+        "category": "math.NT",
+        "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=0&max_results=4&sortBy=submittedDate&sortOrder=descending",
+        "retrieved": "2026-12-05T10:30:56.188577+00:00",
+        "atom_sha256": "d316f80a35f7c47cb211d52ff67d68d8ca8c398d9b5f5b639e67c33579abd18d",
+        "atom_bytes": 5758,
+        "entries": [
+          "2612.06257v1",
+          "2612.06222v1",
+          "2612.06113v1",
+          "2612.06070v1"
+        ]
+      },
+      {
+        "category": "math.CO",
+        "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.CO&start=0&max_results=4&sortBy=submittedDate&sortOrder=descending",
+        "retrieved": "2026-12-05T10:30:59.786133+00:00",
+        "atom_sha256": "9491fd6922ff6d35ba79550cc00501002926d5fe36fbf2d58dae8ef03c30b938",
+        "atom_bytes": 6733,
+        "entries": [
+          "2612.06271v1",
+          "2612.06264v1",
+          "2612.06228v1",
+          "2612.06173v1"
+        ]
+      },
+      {
+        "category": "math.FA",
+        "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.FA&start=0&max_results=4&sortBy=submittedDate&sortOrder=descending",
+        "retrieved": "2026-12-05T10:31:03.411982+00:00",
+        "atom_sha256": "b8deaf57bf2e1436fe5ddf818e30b190ba31fa56e55a7cb5b1298a4ed2010674",
+        "atom_bytes": 8319,
+        "entries": [
+          "2612.06249v1",
+          "2612.06218v1",
+          "2612.06038v1",
+          "2612.05982v1"
+        ]
+      }
+    ],
+    "entries": [
+      {
+        "id": "2612.06271v1",
+        "title": "Regularity of intermediate ideals between powers of edge ideals",
+        "submitted": "2026-12-03T18:51:19Z",
+        "version_submitted": "2026-12-03T18:51:19Z",
+        "primary_category": "math.AC",
+        "categories": [
+          "math.AC",
+          "math.CO"
+        ],
+        "source": "https://arxiv.org/abs/2612.06271v1"
+      },
+      {
+        "id": "2612.06264v1",
+        "title": "Lexicographic amplification for directed hypergraphs",
+        "submitted": "2026-12-03T18:48:46Z",
+        "version_submitted": "2026-12-03T18:48:46Z",
+        "primary_category": "math.CO",
+        "categories": [
+          "math.CO"
+        ],
+        "source": "https://arxiv.org/abs/2612.06264v1"
+      },
+      {
+        "id": "2612.06257v1",
+        "title": "The dual pair $\\mathrm{SL}_2^3/μ_2^Δ\\times \\mathrm{Spin}_8$ (1): principal series",
+        "submitted": "2026-12-03T18:45:32Z",
+        "version_submitted": "2026-12-03T18:45:32Z",
+        "primary_category": "math.NT",
+        "categories": [
+          "math.NT",
+          "math.RT"
+        ],
+        "source": "https://arxiv.org/abs/2612.06257v1"
+      },
+      {
+        "id": "2612.06249v1",
+        "title": "Characterization of timelike curvature bounds via optimal transport",
+        "submitted": "2026-12-03T18:42:34Z",
+        "version_submitted": "2026-12-03T18:42:34Z",
+        "primary_category": "math.DG",
+        "categories": [
+          "math.DG",
+          "math.FA",
+          "math.MG"
+        ],
+        "source": "https://arxiv.org/abs/2612.06249v1"
+      },
+      {
+        "id": "2612.06228v1",
+        "title": "On the Ramsey number of the Petersen graph",
+        "submitted": "2026-12-03T18:31:58Z",
+        "version_submitted": "2026-12-03T18:31:58Z",
+        "primary_category": "math.CO",
+        "categories": [
+          "math.CO"
+        ],
+        "source": "https://arxiv.org/abs/2612.06228v1"
+      },
+      {
+        "id": "2612.06222v1",
+        "title": "Perfect powers with bases up to \\(10^4\\) in the Perrin and Padovan sequences",
+        "submitted": "2026-12-03T18:28:48Z",
+        "version_submitted": "2026-12-03T18:28:48Z",
+        "primary_category": "math.NT",
+        "categories": [
+          "math.NT"
+        ],
+        "source": "https://arxiv.org/abs/2612.06222v1"
+      },
+      {
+        "id": "2612.06218v1",
+        "title": "Lattice automorphisms and the weaving of Gaussian Gabor frames: a research announcement",
+        "submitted": "2026-12-03T18:26:37Z",
+        "version_submitted": "2026-12-03T18:26:37Z",
+        "primary_category": "math.FA",
+        "categories": [
+          "math.FA"
+        ],
+        "source": "https://arxiv.org/abs/2612.06218v1"
+      },
+      {
+        "id": "2612.06173v1",
+        "title": "Asymptotically Tight Bound for Traceability Codes of General Strength",
+        "submitted": "2026-12-03T18:01:34Z",
+        "version_submitted": "2026-12-03T18:01:34Z",
+        "primary_category": "math.CO",
+        "categories": [
+          "math.CO"
+        ],
+        "source": "https://arxiv.org/abs/2612.06173v1"
+      },
+      {
+        "id": "2612.06113v1",
+        "title": "On Gabriel's convexity theorem and zeros in the extended Selberg class",
+        "submitted": "2026-12-03T17:26:28Z",
+        "version_submitted": "2026-12-03T17:26:28Z",
+        "primary_category": "math.NT",
+        "categories": [
+          "math.CV",
+          "math.NT"
+        ],
+        "source": "https://arxiv.org/abs/2612.06113v1"
+      },
+      {
+        "id": "2612.06070v1",
+        "title": "Special values of zeta functions, higher Fitting ideals and the Birch--Tate formula for tori",
+        "submitted": "2026-12-03T16:59:25Z",
+        "version_submitted": "2026-12-03T16:59:25Z",
+        "primary_category": "math.NT",
+        "categories": [
+          "math.KT",
+          "math.NT"
+        ],
+        "source": "https://arxiv.org/abs/2612.06070v1"
+      },
+      {
+        "id": "2612.06038v1",
+        "title": "Multi-Step Distributivity in Iterated Logarithmic Operation Hierarchies",
+        "submitted": "2026-12-03T16:40:40Z",
+        "version_submitted": "2026-12-03T16:40:40Z",
+        "primary_category": "math.FA",
+        "categories": [
+          "math.FA"
+        ],
+        "source": "https://arxiv.org/abs/2612.06038v1"
+      },
+      {
+        "id": "2612.05982v1",
+        "title": "Regularized Dirichlet traces: stability of the ball and boundary corrections",
+        "submitted": "2026-12-03T16:02:33Z",
+        "version_submitted": "2026-12-03T16:02:33Z",
+        "primary_category": "math.AP",
+        "categories": [
+          "math.AP",
+          "math.FA"
+        ],
+        "source": "https://arxiv.org/abs/2612.05982v1"
+      }
+    ]
+  }
+}

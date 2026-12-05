@@ -1,0 +1,37 @@
+{
+  "commit": "3f271aac00841cabae13940d753ef96671bc7c48",
+  "license": "CC0-1.0",
+  "archive_sha256": "54134306da50542ff35695a03b102f6276e172522902837aff15574b8c1802bf",
+  "files": {
+    "hol.mm": {
+      "bytes": 96938,
+      "sha256": "9120e8eaf5ec0e85ea727d06c5652cf93b32b11f5a34e7342202793eb8b4d583",
+      "labels": 151,
+      "source": "https://github.com/metamath/set.mm/blob/3f271aac00841cabae13940d753ef96671bc7c48/hol.mm"
+    },
+    "ql.mm": {
+      "bytes": 590766,
+      "sha256": "6382863fd8ad377630da7f746e257befcd2eb7ebbcbdec2854610a79f3097c95",
+      "labels": 1140,
+      "source": "https://github.com/metamath/set.mm/blob/3f271aac00841cabae13940d753ef96671bc7c48/ql.mm"
+    },
+    "nf.mm": {
+      "bytes": 2984373,
+      "sha256": "4e2bf13a036cba979978066732961b4eadbcd5d2031076611deb9640e53d9a6a",
+      "labels": 5976,
+      "source": "https://github.com/metamath/set.mm/blob/3f271aac00841cabae13940d753ef96671bc7c48/nf.mm"
+    },
+    "iset.mm": {
+      "bytes": 12191131,
+      "sha256": "29119c4905708ee4159a689f21d5f4c231b3e3d7c9fbcad4115c2b544cbbf0df",
+      "labels": 16583,
+      "source": "https://github.com/metamath/set.mm/blob/3f271aac00841cabae13940d753ef96671bc7c48/iset.mm"
+    },
+    "set.mm": {
+      "bytes": 52294133,
+      "sha256": "dc5ae229d8c4b6d0b97111d6c527b2a87739222bd5625772b05a5caddf6ed4b0",
+      "labels": 48595,
+      "source": "https://github.com/metamath/set.mm/blob/3f271aac00841cabae13940d753ef96671bc7c48/set.mm"
+    }
+  }
+}

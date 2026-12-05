@@ -1,0 +1,700 @@
+[
+  {
+    "id": "rhind-circle",
+    "title": "Kreisfläche im Papyrus Rhind",
+    "year": -1649,
+    "date_note": "Ungefähr 1650 v. u. Z. als Sortierwert nach der Datierung der Abschrift ins 17. Jahrhundert v. u. Z. in der MAA-Darstellung.",
+    "field": "Geometrie",
+    "kind": "verfahren",
+    "statement": "Die Rechenregel verwendet als Näherung für die Kreisfläche das Quadrat von acht Neunteln des Durchmessers.",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MAA Convergence · The quadrature of curved figures",
+        "url": "https://old.maa.org/press/periodicals/convergence/the-quadrature-of-the-circle-and-hippocrates-lunes-the-quadrature-of-curved-figures"
+      },
+      {
+        "title": "MAA Convergence · Der Papyrus Rhind",
+        "url": "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-the-rhind-and-moscow-mathematical-papyri"
+      }
+    ],
+    "assessment": "Bei Durchmesser 9 ergibt die Regel 64 Flächeneinheiten. Die heutige Kreisformel ergibt 81π/4, also rund 63,62. Der Unterschied lässt sich unmittelbar messen.",
+    "tags": [
+      "Ägypten",
+      "Fläche",
+      "Approximation",
+      "Fehler"
+    ]
+  },
+  {
+    "id": "babylon-sqrt2",
+    "title": "Die Quadratdiagonale auf YBC 7289",
+    "year": -1599,
+    "date_note": "Um 1600 v. u. Z. als grober Sortierwert für die altbabylonische Schülertafel. Die genaue Entstehungszeit ist unbekannt.",
+    "field": "Numerik",
+    "kind": "verfahren",
+    "statement": "Die Diagonale eines Quadrats lässt sich durch Multiplikation der Seitenlänge mit dem sexagesimalen Wert 1;24,51,10 annähern.",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Cuneiform Digital Library Initiative · Katalog und Transkription P255048",
+        "url": "https://cdli.earth/artifacts/255048"
+      },
+      {
+        "title": "University of Auckland · Case study YBC 7289",
+        "url": "https://www.stat.auckland.ac.nz/~paul/ItDT/HTML/node37.html"
+      }
+    ],
+    "assessment": "Die Lesung ergibt 1 + 24/60 + 51/3600 + 10/216000. Der Wert beträgt rund 1,414212963. Die Tafel dokumentiert Zahlen und Zeichnung. Welcher Algorithmus den Faktor hervorbrachte, bleibt offen.",
+    "tags": [
+      "Mesopotamien",
+      "Quadratwurzel",
+      "Stellenwert",
+      "Approximation"
+    ]
+  },
+  {
+    "id": "euclid-gcd",
+    "title": "Größtes gemeinsames Maß bei Euklid",
+    "year": -299,
+    "date_note": "Um 300 v. u. Z., ungefähre Einordnung der Elemente. Buch VII behandelt Zahlen und die Einheit nach antikem Sprachgebrauch.",
+    "field": "Zahlentheorie",
+    "kind": "verfahren",
+    "statement": "Für positive ganze Zahlen a ≥ b bleibt der größte gemeinsame Teiler beim Übergang von (a,b) zu (b,a mod b) erhalten. Der letzte positive Rest ist der ggT.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "David Joyce, Clark University · Elemente VII.2 mit Kommentar",
+        "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookVII/propVII2.html"
+      },
+      {
+        "title": "MacTutor, University of St Andrews · Datierung der Elemente",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"
+      }
+    ],
+    "assessment": "Die gemeinsamen Teiler von a und b teilen auch a − qb und umgekehrt. Die positiven Reste werden kleiner. Im Beispiel der Edition führen 3009 und 884 über 357 und 170 zu 17.",
+    "tags": [
+      "Algorithmen",
+      "Invariante",
+      "Terminierung"
+    ]
+  },
+  {
+    "id": "euclid-primes",
+    "title": "Es gibt unendlich viele Primzahlen",
+    "year": -299,
+    "date_note": "Um 300 v. u. Z. als Einordnung von Buch IX der Elemente.",
+    "field": "Zahlentheorie",
+    "kind": "satz",
+    "statement": "Zu jeder endlichen Menge von Primzahlen gibt es eine Primzahl außerhalb der Menge.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "David Joyce, Clark University · Elemente IX.20 mit Beweis",
+        "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookIX/propIX20.html"
+      },
+      {
+        "title": "MacTutor, University of St Andrews · Datierung der Elemente",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"
+      }
+    ],
+    "assessment": "Jeder Primteiler des Produkts der gegebenen Primzahlen plus eins ist neu. Für 2, 3 und 5 liefert 31 einen solchen Teiler. Im allgemeinen Argument darf das Produkt plus eins auch zusammengesetzt sein.",
+    "tags": [
+      "Primzahlen",
+      "Existenz",
+      "Teilbarkeit"
+    ]
+  },
+  {
+    "id": "archimedes-pi",
+    "title": "Archimedes begrenzt die Kreiszahl",
+    "year": -249,
+    "date_note": "Um 250 v. u. Z. als Sortierwert innerhalb der Lebenszeit des Archimedes. Das Werk hat keine gesicherte Jahresdatierung.",
+    "field": "Geometrie",
+    "kind": "satz",
+    "statement": "Für das Verhältnis von Umfang zu Durchmesser eines euklidischen Kreises gilt 223/71 < π < 22/7.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Archimedes · Measurement of a Circle, Übersetzung nach Heath, Proposition 3",
+        "url": "https://media.bloomsbury.com/rep/files/primary-source-13-archimedes-measurement-of-a-circle.pdf"
+      },
+      {
+        "title": "MacTutor, University of St Andrews · Leben und Werke",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/"
+      }
+    ],
+    "assessment": "Ein- und umbeschriebene regelmäßige Vielecke begrenzen den Kreis. Die Breite des Intervalls ist exakt 1/497. Eine eingesetzte Dezimalzahl für π könnte die geometrische Herleitung allein nicht leisten.",
+    "tags": [
+      "π",
+      "Schranken",
+      "Polygon"
+    ]
+  },
+  {
+    "id": "liu-hui-polygon",
+    "title": "Liu Huis Verdopplung der Vieleckseiten",
+    "year": 263,
+    "date_note": "263 n. u. Z. ist die in einer späteren Quelle überlieferte Datierung des Kommentars. Liu Hui datierte seinen Text laut MacTutor nicht selbst.",
+    "field": "Numerik",
+    "kind": "verfahren",
+    "statement": "Verdoppelt man im Einheitskreis die Seitenzahl eines eingeschriebenen regelmäßigen Vielecks, berechnet sich die neue Seitenlänge aus der alten s als √(2 − √(4 − s²)).",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Kommentar zu den Neun Kapiteln",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Liu_Hui/"
+      }
+    ],
+    "assessment": "Die Halbierung des Mittelpunktswinkels liefert die Rekursion durch zwei rechtwinklige Dreiecke. Vom Sechseck mit s=1 gelangt man zum Zwölfeck. Dessen halber Umfang beträgt rund 3,105829.",
+    "tags": [
+      "China",
+      "π",
+      "Rekursion",
+      "Approximation"
+    ]
+  },
+  {
+    "id": "brahmagupta-area",
+    "title": "Brahmaguptas Fläche eines Sehnenvierecks",
+    "year": 628,
+    "date_note": "628 ist das Jahr des Brāhmasphuṭasiddhānta. Historiker diskutieren, ob die Kreisbedingung in der ursprünglichen Darstellung implizit war.",
+    "field": "Geometrie",
+    "kind": "satz",
+    "statement": "Für ein konvexes Sehnenviereck mit Seiten a,b,c,d und halbem Umfang s gilt A² = (s−a)(s−b)(s−c)(s−d).",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Fläche und Diagonalen eines Sehnenvierecks",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/"
+      }
+    ],
+    "assessment": "Das Rechteck mit Seiten 3,4,3,4 liefert s=7 und A=12. Eine Raute mit vier Seiten der Länge 1 und Innenwinkel 60° zeigt, weshalb allein die Seitenlängen eines beliebigen Vierecks seine Fläche nicht bestimmen.",
+    "tags": [
+      "Indien",
+      "Fläche",
+      "Voraussetzungen"
+    ]
+  },
+  {
+    "id": "khwarizmi-square",
+    "title": "Quadratische Ergänzung in Bagdad",
+    "year": 830,
+    "date_note": "Um 830 als Datierung des Algebra-Traktats im Dictionary of Scientific Biography.",
+    "field": "Algebra",
+    "kind": "verfahren",
+    "statement": "Für x² + 10x = 39 liefert die Ergänzung um 25 die Gleichung (x+5)² = 64 und die positive Lösung 3.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Geometrische Lösung von x² + 10x = 39",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
+      },
+      {
+        "title": "Dictionary of Scientific Biography · Historische Einordnung der Algebra",
+        "url": "https://mathshistory.st-andrews.ac.uk/DSB/Khayyam.pdf"
+      }
+    ],
+    "assessment": "Historisch stellt die Seitenlänge die positive Lösung dar. Über den reellen Zahlen erfüllt zusätzlich −13 die Ausgangsgleichung. Hier entscheidet der gewählte Zahlenbereich, welche Resultate gelten.",
+    "tags": [
+      "Bagdad",
+      "Gleichungen",
+      "Definitionsbereich"
+    ]
+  },
+  {
+    "id": "khayyam-conics",
+    "title": "Khayyāms kubische Gleichungen durch Kegelschnitte",
+    "year": 1070,
+    "date_note": "Um 1070 als Sortierwert für die Werkphase in Samarkand, wohin Khayyām 1070 zog. Der Datensatz umfasst auch ein früheres Beispiel.",
+    "field": "Algebra",
+    "kind": "verfahren",
+    "statement": "Positive Lösungen bestimmter kubischer Gleichungen lassen sich aus Schnittpunkten zweier Kegelschnitte konstruieren.",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Schnitt von Kreis und Hyperbel und Algebra-Traktat",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/"
+      }
+    ],
+    "assessment": "Für x³+200x=20x²+2000 beschreibt die Quelle eine Konstruktion mit Kreis und Hyperbel. Die allgemeine moderne Theorie reeller und komplexer Nullstellen hat einen größeren Definitionsbereich als die behandelten Konstruktionen.",
+    "tags": [
+      "Samarkand",
+      "Kegelschnitte",
+      "Kubik"
+    ]
+  },
+  {
+    "id": "fibonacci-rabbits",
+    "title": "Das Kaninchenmodell im Liber abbaci",
+    "year": 1202,
+    "date_note": "1202 bezeichnet die erste Fassung des Liber abbaci. Der überlieferte Text beruht auf einer späteren Bearbeitung.",
+    "field": "Mathematische Modellierung",
+    "kind": "modell",
+    "statement": "Im idealisierten Monatsmodell ohne Todesfälle ergeben Anfangswerte 1,1 und die Rekursion F(n+2)=F(n+1)+F(n) die Zahl der Paare.",
+    "status": "bedingt",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Liber abbaci und Kaninchenaufgabe",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/"
+      }
+    ],
+    "assessment": "Mit F(1)=F(2)=1 lauten die nächsten Werte 2, 3, 5 und 8. Verzögerte Reife und fest angesetzte Nachkommenzahl erklären den Rechenschritt. Für reale Populationen braucht die Vorhersage biologische Daten.",
+    "tags": [
+      "Rekursion",
+      "Population",
+      "Modellannahmen"
+    ]
+  },
+  {
+    "id": "yang-hui-binomial",
+    "title": "Das arithmetische Dreieck bei Yang Hui",
+    "year": 1261,
+    "date_note": "1261 veröffentlichte Yang Hui eine Darstellung und verwies auf das frühere Werk von Jia Xian.",
+    "field": "Kombinatorik",
+    "kind": "satz",
+    "statement": "Für ganze n≥1 und 1≤k<n gilt C(n,k)=C(n−1,k−1)+C(n−1,k), mit Randwerten C(n,0)=C(n,n)=1.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Arithmetisches Dreieck und Verweis auf Jia Xian",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Yang_Hui/"
+      }
+    ],
+    "assessment": "Man zerlegt die k-elementigen Teilmengen danach, ob sie ein festes Element enthalten. In Zeile 5 steht an Position 2 der Wert 10 aus 4+6. Yang Huis Dreieck und der hier wiedergegebene moderne Zählbeweis haben getrennte Herkunft.",
+    "tags": [
+      "China",
+      "Binomialkoeffizienten",
+      "Rekursion"
+    ]
+  },
+  {
+    "id": "yang-hui-linear",
+    "title": "Jade und Gestein bei Yang Hui",
+    "year": 1261,
+    "date_note": "1261 datiert Yang Huis Ausarbeitung älterer Aufgaben der Neun Kapitel.",
+    "field": "Lineare Algebra",
+    "kind": "verfahren",
+    "statement": "Die Mischung eines Würfels mit Volumen 27, gewichteten Anteilen 7x und 6y und Gesamtgewicht 176 erfüllt x+y=27 und 7x+6y=176.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Aufgabe 16, Kapitel 7, und Yang Huis Lösung",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Yang_Hui/"
+      }
+    ],
+    "assessment": "Subtraktion des Sechsfachen der ersten Gleichung von der zweiten ergibt x=14 und dann y=13. Die Einheit von x und y ist kubisches cun. Die resultierenden Gewichte betragen 98 und 78 liang.",
+    "tags": [
+      "China",
+      "Lineare Gleichungen",
+      "Elimination"
+    ]
+  },
+  {
+    "id": "madhava-pi",
+    "title": "Mādhavas Reihe für π/4",
+    "year": 1400,
+    "date_note": "Um 1400 als Datierung der Arbeiten Mādhavas. Spätere Texte der Kerala-Schule überliefern die Verfahren.",
+    "field": "Analysis",
+    "kind": "satz",
+    "statement": "Die alternierende Reihe 1 − 1/3 + 1/5 − 1/7 + … konvergiert gegen π/4.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Reihen und Überlieferung",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/"
+      },
+      {
+        "title": "MacTutor · Indian mathematics, Reihe für π",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/"
+      }
+    ],
+    "assessment": "Die ersten zwei Partialsummen 1 und 2/3 begrenzen π/4. Die Beträge der Glieder sinken gegen null. Der alternierende Rest ist höchstens so groß wie das erste ausgelassene Glied. Die Identifizierung des Grenzwerts folgt etwa durch Integration der endlichen geometrischen Summen für 1/(1+x²).",
+    "tags": [
+      "Kerala",
+      "Reihen",
+      "Fehlerschranke"
+    ]
+  },
+  {
+    "id": "kashi-circumference",
+    "title": "Al-Kāshīs Rechnung im Sechzigersystem",
+    "year": 1424,
+    "date_note": "Der Traktat über den Kreisumfang entstand im Juli 1424 in Samarkand.",
+    "field": "Numerik",
+    "kind": "verfahren",
+    "statement": "Al-Kāshī berechnete eine Näherung für 2π bis zu neun sexagesimalen Nachkommastellen und übersetzte sie in Dezimalschreibweise.",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Treatise on the Circumference",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Kashi/"
+      }
+    ],
+    "assessment": "Eine Einheit der neunten sexagesimalen Nachkommastelle beträgt 60⁻⁹. Die Stufengröße des Zahlensystems allein garantiert keine Schranke für den Gesamtfehler einer Rechnung.",
+    "tags": [
+      "Samarkand",
+      "π",
+      "Stellenwert"
+    ]
+  },
+  {
+    "id": "cardano-cubic",
+    "title": "Die reduzierte kubische Gleichung",
+    "year": 1545,
+    "date_note": "1545 erschien Cardanos Ars Magna. Die Werkgeschichte umfasst die früheren Methoden von del Ferro und Tartaglia.",
+    "field": "Algebra",
+    "kind": "verfahren",
+    "statement": "Bei x³+px+q=0 und Δ=(q/2)²+(p/3)³≥0 liefert die Summe der reellen Kubikwurzeln von −q/2+√Δ und −q/2−√Δ eine reelle Lösung.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Ars Magna und die Vorgeschichte",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cardan/"
+      }
+    ],
+    "assessment": "Bei x³+3x−4=0 ist x=1 eine Lösung. Setzt man x=u+v, heben sich die linearen Terme auf, sobald 3uv=−p gilt. Der angegebenen reellen Formel genügt der benannte Bereich Δ≥0.",
+    "tags": [
+      "Radikale",
+      "Kubik",
+      "Reelle Zahlen"
+    ]
+  },
+  {
+    "id": "napier-log",
+    "title": "Logarithmentafeln erleichtern das Rechnen",
+    "year": 1614,
+    "date_note": "Napier veröffentlichte 1614 seine Beschreibung und Tafeln. Ihre Normierung unterscheidet sich von den modernen Logarithmen.",
+    "field": "Numerik",
+    "kind": "verfahren",
+    "statement": "In moderner Normierung gilt für a,b>0 und Basis c>0 mit c≠1 die Rechenregel log_c(ab)=log_c(a)+log_c(b).",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Veröffentlichung, Zweck und Normierung der Tafeln",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Napier/"
+      }
+    ],
+    "assessment": "Weil c^u·c^v=c^(u+v), können Tabellen Multiplikation auf Addition und Rückübersetzung abbilden. Für Basis 2 entsprechen 8·4=32 die Exponenten 3+2=5. Historische Tafelwerte benötigen die damalige Skalierung.",
+    "tags": [
+      "Schottland",
+      "Logarithmen",
+      "Rechenhilfen"
+    ]
+  },
+  {
+    "id": "euler-bridges",
+    "title": "Die sieben Königsberger Brücken",
+    "year": 1741,
+    "date_note": "Druckjahr laut Euler Archive E053. Dort ist als Jahr der Niederschrift 1735 angegeben.",
+    "field": "Graphentheorie",
+    "kind": "satz",
+    "statement": "Im historischen Brückengraphen gibt es keinen Weg, der jede der sieben Kanten genau einmal durchläuft.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Euler Archive · E053, Original, Übersetzung und Datierung",
+        "url": "https://scholarlycommons.pacific.edu/euler-works/53/"
+      }
+    ],
+    "assessment": "Die vier Landgebiete haben ungeraden Grad. Ein einziger Kantenzug kann nur an seinen beiden Enden ungerade Grade hinterlassen, denn jeder Zwischenbesuch verbraucht eine Ankunft und einen Aufbruch.",
+    "tags": [
+      "Parität",
+      "Graphen",
+      "Unmöglichkeit"
+    ]
+  },
+  {
+    "id": "fourier-heat",
+    "title": "Fouriermoden der Wärmeleitung",
+    "year": 1822,
+    "date_note": "1822 erschien die Théorie analytique de la chaleur. Frühere Fassungen gingen voraus.",
+    "field": "Differentialgleichungen",
+    "kind": "modell",
+    "statement": "Auf [0,L] bei Randtemperatur null löst u(x,t)=sin(nπx/L)·exp(−κ(nπ/L)²t) die Gleichung ∂u/∂t=κ·∂²u/∂x² für κ,L>0 und ganze n≥1.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Entstehung und Druck der Wärmetheorie",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fourier/"
+      }
+    ],
+    "assessment": "Zweimaliges Ableiten der Sinusfunktion bringt den Faktor −(nπ/L)². Die Zeitableitung liefert denselben Faktor mit κ. Diese Prüfung gilt für die einzelne Mode. Ob das Wärmeleitmodell einen konkreten Stoff beschreibt, erfordert Messdaten.",
+    "tags": [
+      "Fourier",
+      "Wärme",
+      "Eigenfunktion"
+    ]
+  },
+  {
+    "id": "hamilton-quaternions",
+    "title": "Hamiltons Quaternionen",
+    "year": 1843,
+    "date_note": "Hamilton datierte seinen Durchbruch auf den 16. Oktober 1843.",
+    "field": "Algebra",
+    "kind": "modell",
+    "statement": "Quaternionen bilden über ℝ einen vierdimensionalen Raum mit Basis 1,i,j,k. Für die Multiplikation gilt i²=j²=k²=ijk=−1.",
+    "status": "konstruktiv",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Entdeckung und Multiplikationsregeln",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hamilton/"
+      }
+    ],
+    "assessment": "Aus den Regeln folgen ij=k und ji=−k. Vier reelle Koordinaten beschreiben das Element auch dann, wenn seine Multiplikation nicht kommutiert. Die vier Koordinaten eines Archivdatensatzes brauchen keine Quaternionen-Multiplikation.",
+    "tags": [
+      "Quaternionen",
+      "Vier Dimensionen",
+      "Nichtkommutativität"
+    ]
+  },
+  {
+    "id": "cantor-uncountable",
+    "title": "Cantors überabzählbare reelle Zahlen",
+    "year": 1874,
+    "date_note": "Cantor veröffentlichte den 1873 gefundenen Beweis im Jahr 1874. Das später berühmt gewordene Diagonalverfahren stammt aus einer anderen Arbeit.",
+    "field": "Mengenlehre",
+    "kind": "satz",
+    "statement": "Es gibt keine surjektive Abbildung von den natürlichen auf die reellen Zahlen.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "MacTutor, University of St Andrews · Datierung und Überabzählbarkeit",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cantor/"
+      }
+    ],
+    "assessment": "Ein modernes Beweisbild verwendet abgeschlossene geschachtelte Intervalle. Im n-ten Schritt wählt man ein Teilintervall positiver Länge, das die n-te Zahl der angeblichen Liste ausschließt. Die Vollständigkeit von ℝ liefert einen gemeinsamen Punkt, der auf der Liste fehlt.",
+    "tags": [
+      "Unendlichkeit",
+      "Vollständigkeit",
+      "Mengen"
+    ]
+  },
+  {
+    "id": "noether-symmetry",
+    "title": "Noethers Satz über Symmetrien und Erhaltung",
+    "year": 1918,
+    "date_note": "1918 erschien Invariante Variationsprobleme. Die verlinkte englische Übersetzung wurde Jahrzehnte später bereitgestellt.",
+    "field": "Variationsrechnung",
+    "kind": "satz",
+    "statement": "Eine differenzierbare kontinuierliche Einparameter-Symmetrie einer regulären Lagrange-Wirkung führt entlang der Euler-Lagrange-Lösungen zu einer erhaltenen Größe.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Emmy Noether · Invariant Variation Problems, englische Übersetzung",
+        "url": "https://arxiv.org/abs/physics/0503066"
+      },
+      {
+        "title": "MacTutor, University of St Andrews · Emmy Noether und die Variationsrechnung",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/"
+      }
+    ],
+    "assessment": "Beispiel für L(q,q′)=m(q′)²/2 bei konstanter Masse: Ortsverschiebung verändert L nicht. Die Euler-Lagrange-Gleichung ergibt d(mq′)/dt=0. Das Beispiel illustriert eine spezielle Symmetrie des Satzes.",
+    "tags": [
+      "Symmetrie",
+      "Invariante",
+      "Mechanik"
+    ]
+  },
+  {
+    "id": "shannon-entropy",
+    "title": "Shannons Entropie einer endlichen Quelle",
+    "year": 1948,
+    "date_note": "Shannons A Mathematical Theory of Communication erschien 1948 in zwei Teilen.",
+    "field": "Informationstheorie",
+    "kind": "modell",
+    "statement": "Für Wahrscheinlichkeiten pᵢ einer endlichen Verteilung definiert H=−Σpᵢ log₂(pᵢ) die Entropie in Bit mit dem stetig fortgesetzten Wert 0·log₂(0)=0.",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Claude Shannon · A Mathematical Theory of Communication",
+        "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf"
+      },
+      {
+        "title": "Library of Congress · Claude Elwood Shannon Papers",
+        "url": "https://hdl.loc.gov/loc.mss/eadmss.ms003071"
+      }
+    ],
+    "assessment": "Zwei gleich wahrscheinliche Symbole ergeben ein Bit, eine deterministische Quelle null Bit pro Symbol. Der Wert hängt von der Verteilung ab. Semantische Bedeutung ist kein Argument dieser Formel.",
+    "tags": [
+      "Entropie",
+      "Wahrscheinlichkeit",
+      "Codierung"
+    ]
+  },
+  {
+    "id": "dijkstra-path",
+    "title": "Dijkstras kürzeste Wege",
+    "year": 1959,
+    "date_note": "Der Artikel A note on two problems in connexion with graphs erschien 1959 in Numerische Mathematik.",
+    "field": "Graphentheorie",
+    "kind": "verfahren",
+    "statement": "In endlichen Graphen mit nichtnegativen Kantengewichten findet Dijkstras Verfahren die kürzesten Distanzen von einem Startknoten zu allen erreichbaren Knoten.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "belegt",
+    "sources": [
+      {
+        "title": "E. W. Dijkstra · Original im Archiv der University of Texas",
+        "url": "https://repositories.lib.utexas.edu/items/fd56baff-2ec6-4791-88cf-4e6ea9076668/full"
+      },
+      {
+        "title": "NetworkX · Veröffentlichtes dijkstra_path",
+        "url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.shortest_paths.weighted.dijkstra_path.html"
+      }
+    ],
+    "assessment": "Bei Kanten A–B=3, A–C=1, C–B=1 beträgt die kürzeste Distanz A–B zwei. Nichtnegative Gewichte sichern das Fixieren eines Knotens mit kleinster vorläufiger Distanz. Die Nutzungsspur bezeichnet die veröffentlichte NetworkX-Funktion.",
+    "tags": [
+      "Graphen",
+      "Optimierung",
+      "Routing",
+      "Software"
+    ]
+  },
+  {
+    "id": "cooley-tukey",
+    "title": "Schnelle diskrete Fouriertransformation",
+    "year": 1965,
+    "date_note": "Der Aufsatz von Cooley und Tukey erschien 1965. Die Datierung bezeichnet diese Veröffentlichung.",
+    "field": "Numerik",
+    "kind": "verfahren",
+    "statement": "Bei N=2^m kann die diskrete Fouriertransformation durch rekursive Zerlegung in gerade und ungerade Indizes mit O(N·log N) arithmetischen Operationen berechnet werden.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "belegt",
+    "sources": [
+      {
+        "title": "J. W. Cooley und J. W. Tukey · An Algorithm for the Machine Calculation of Complex Fourier Series",
+        "url": "https://doi.org/10.1090/S0025-5718-1965-0178586-1"
+      },
+      {
+        "title": "NumPy · Diskrete Fouriertransformation und praktische FFT-Funktionen",
+        "url": "https://numpy.org/doc/stable/reference/routines.fft.html"
+      }
+    ],
+    "assessment": "Die Laufzeitrekurrenz lautet T(N)=2T(N/2)+O(N). Ein Einheitsimpuls (1,0,0,0) liefert im üblichen unnormierten Vorwärtsformat (1,1,1,1). NumPy dokumentiert eine ausgelieferte FFT-Schnittstelle. Der Datensatz identifiziert keinen konkreten Backend-Codepfad.",
+    "tags": [
+      "FFT",
+      "Rekursion",
+      "Signalverarbeitung",
+      "Komplexität"
+    ]
+  },
+  {
+    "id": "euler-powers-fifth",
+    "title": "Eulers Vermutung über Summen fünfter Potenzen",
+    "year": 1966,
+    "date_note": "1966 veröffentlichten Lander und Parkin das Gegenbeispiel. Das Sortierjahr bezeichnet die Widerlegung.",
+    "field": "Zahlentheorie",
+    "kind": "vermutung",
+    "statement": "Behauptung für den Exponenten 5: Eine positive fünfte Potenz lässt sich nicht als Summe von vier positiven fünften Potenzen darstellen.",
+    "status": "widerlegt",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "L. J. Lander und T. R. Parkin · Counterexample to Euler's conjecture on sums of like powers",
+        "url": "https://www.ams.org/bull/1966-72-06/S0002-9904-1966-11654-3/S0002-9904-1966-11654-3.pdf"
+      }
+    ],
+    "assessment": "27⁵+84⁵+110⁵+133⁵=144⁵. Vier strikt positive Summanden genügen. Ein einziges exakt nachrechenbares Gegenbeispiel entscheidet die universelle Aussage.",
+    "tags": [
+      "Gegenbeispiel",
+      "Diophantische Gleichungen",
+      "Potenzen"
+    ]
+  },
+  {
+    "id": "tsp-germany-15112",
+    "title": "Eine optimale Deutschlandtour für 15.112 Städte",
+    "year": 2001,
+    "date_note": "Die Projektgruppe veröffentlichte das Ergebnis für die konkrete TSPLIB-Instanz am 20. April 2001.",
+    "field": "Kombinatorische Optimierung",
+    "kind": "satz",
+    "statement": "Für die 15.112-Städte-Instanz d15112 beträgt die Länge einer kürzesten Rundreise 1.573.084 in den Einheiten der Instanz.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Applegate, Bixby, Chvátal und Cook · University of Waterloo, d15112",
+        "url": "https://www.math.uwaterloo.ca/tsp/d15sol/"
+      }
+    ],
+    "assessment": "Die Rundreise besucht jeden Knoten einmal und kehrt zum Start zurück. Der veröffentlichte Rechenlauf betrifft die Distanzdefinition dieses Datensatzes. Das Ergebnis löst dieses Exemplar, während die Laufzeitklasse des allgemeinen Problems eine andere Frage ist.",
+    "tags": [
+      "Optimierung",
+      "Instanz",
+      "TSP",
+      "Rechennachweis"
+    ]
+  },
+  {
+    "id": "kepler-packing",
+    "title": "Keplers Kugelpackung und Flyspeck",
+    "year": 2015,
+    "date_note": "2015 bezeichnet den arXiv-Bericht über den abgeschlossenen formalen Beweis. Erster menschlich und rechnerisch geführter Beweis und spätere Zeitschriftenpublikation haben eigene Daten.",
+    "field": "Diskrete Geometrie",
+    "kind": "satz",
+    "statement": "Keine Packung gleich großer Kugeln im dreidimensionalen euklidischen Raum hat eine obere Packungsdichte größer als π/√18. Die kubisch flächenzentrierte Packung erreicht diesen Wert.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Hales et al. · A formal proof of the Kepler conjecture",
+        "url": "https://arxiv.org/abs/1501.02155"
+      }
+    ],
+    "assessment": "Der Projektbericht dokumentiert einen formalen Beweis mit HOL Light und Isabelle. In einer kubisch flächenzentrierten Zelle liegen anteilig vier Kugeln. Ihr Volumenanteil ergibt π/√18. Diese Rechnung zeigt die erreichbare Dichte, der Beweis der Optimalität erfordert das umfassendere Argument.",
+    "tags": [
+      "Flyspeck",
+      "Packung",
+      "Formaler Beweis"
+    ]
+  }
+]

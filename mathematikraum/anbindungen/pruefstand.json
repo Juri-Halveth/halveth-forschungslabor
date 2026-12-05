@@ -1,0 +1,204 @@
+{
+  "schema": "halveth.math.anbindungspruefung.v1",
+  "date": "2026-12-05",
+  "scope": "Lokal ausgeführte Anschlüsse mit temporären NOVA- und Garden-Daten. Modellwerte beziehen sich nur auf die angegebenen endlichen Eingaben.",
+  "sources": {
+    "nova": {
+      "repository": "Juri-Halveth/lucinet-seedspace",
+      "commit": "64f26c10343f0a92405760abbbff2ded37c499c5",
+      "path": "nova/src/halveth_nova/engine.py"
+    },
+    "sync": {
+      "repository": "Juri-Halveth/sync-paarwege",
+      "commit": "5dbe6d5642cf214ced4ad4d48501634724096f58",
+      "path": "paarzeugen.py"
+    },
+    "halveth-ai": {
+      "entrypoint": "halveth ai katalog suchen",
+      "implementation": "katalog.py",
+      "verification": "Lokaler CLI-Code und öffentliche Komponentenauswahl; der private Gesamtkatalog bleibt am Quellort."
+    },
+    "garden": {
+      "repository": "Juri-Halveth/console-only",
+      "commit": "71a20a3e3816501aa28eeeb07ffec7c16bbb81e2",
+      "path": "src/garden_live.py"
+    },
+    "lucineta": {
+      "repository": "Juri-Halveth/Juri-Halveth.github.io",
+      "commit": "250148c1ff3518e89fb302557f586b5170201d4c",
+      "path": "universum/lucineta/tminus-tplus.mjs"
+    }
+  },
+  "runs": [
+    {
+      "schema": "halveth.math.anbindung.v1",
+      "system": "nova",
+      "measurement": {
+        "receipt": {
+          "schema": "halveth.math.context-receipt.v1",
+          "context_sha256": "84b59fde388f49c11c3bb11c86ffeeb014135ae54ef1426b2520347137561bff",
+          "catalogue_sha256": "3f93cf544fb38f9e5b69d84ad0b209760fbe3770c43bdee184097e406bee397e",
+          "total": 1,
+          "returned": 1,
+          "first_card": "labor-hamming"
+        },
+        "sourceSha256": "bf6135e135c520549afad963e8bb98d5b3f1ad23d99970e34ff7347bf66923f3",
+        "foundAndVerified": true
+      }
+    },
+    {
+      "schema": "halveth.math.anbindung.v1",
+      "system": "sync",
+      "measurement": {
+        "target": "Vier Buchstaben setzen alle vier Startzustände auf einen Zustand zurück.",
+        "transitions": [
+          [
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            3,
+            0,
+            2
+          ]
+        ],
+        "planner": {
+          "labelsByWorld": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "worlds": 16,
+          "errorsAfterAction": {
+            "stop": 4,
+            "A": 4,
+            "B": 4,
+            "C": 4,
+            "D": 4,
+            "A+B": 4,
+            "A+C": 4,
+            "A+D": 4,
+            "B+C": 4,
+            "B+D": 4,
+            "C+D": 4
+          },
+          "roomReceipt": {
+            "schema": "halveth.math.context-receipt.v1",
+            "context_sha256": "b316502b5f8beb84e46133e31afe4aa693415d9190562f4d2c6559bf6243bdce",
+            "catalogue_sha256": "3f93cf544fb38f9e5b69d84ad0b209760fbe3770c43bdee184097e406bee397e",
+            "total": 1,
+            "returned": 1,
+            "first_card": "halveth-frageplan"
+          }
+        },
+        "sourceSha256": "ed097179ec4b1bad0544c1961d945ad0355c541467103a1ec691272e39f77b3a"
+      }
+    },
+    {
+      "schema": "halveth.math.anbindung.v1",
+      "system": "halveth-ai",
+      "measurement": {
+        "receipt": {
+          "schema": "halveth.math.context-receipt.v1",
+          "context_sha256": "84b59fde388f49c11c3bb11c86ffeeb014135ae54ef1426b2520347137561bff",
+          "catalogue_sha256": "3f93cf544fb38f9e5b69d84ad0b209760fbe3770c43bdee184097e406bee397e",
+          "total": 1,
+          "returned": 1,
+          "first_card": "labor-hamming"
+        },
+        "componentId": "github:repo:1426932134",
+        "relation": "component_resolved_then_room_queried",
+        "katalogScriptSha256": "31ba3ba73da687e8a2d8a9d0c5ea8c478b38b9fb4adbb23cc1bb56e604fa117e"
+      }
+    },
+    {
+      "schema": "halveth.math.anbindung.v1",
+      "system": "garden",
+      "measurement": {
+        "receipt": {
+          "catalogue_sha256": "3f93cf544fb38f9e5b69d84ad0b209760fbe3770c43bdee184097e406bee397e",
+          "context_sha256": "84b59fde388f49c11c3bb11c86ffeeb014135ae54ef1426b2520347137561bff",
+          "first_card": "labor-hamming",
+          "returned": 1,
+          "schema": "halveth.math.context-receipt.v1",
+          "total": 1
+        },
+        "verifiedRunEvents": 2,
+        "exitCode": 0
+      }
+    },
+    {
+      "schema": "halveth.math.anbindung.v1",
+      "system": "lucineta",
+      "measurement": {
+        "modelId": "lucineta-3x3-b3s23-dead-v1",
+        "freeCellIndices": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "target": "Zelle 1 nach zwei Schritten, alle fünf übrigen Startzellen sind tot.",
+        "planner": {
+          "labelsByWorld": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "worlds": 16,
+          "errorsAfterAction": {
+            "stop": 5,
+            "A": 5,
+            "B": 5,
+            "C": 5,
+            "D": 5,
+            "A+B": 3,
+            "A+C": 3,
+            "A+D": 3,
+            "B+C": 3,
+            "B+D": 3,
+            "C+D": 3
+          },
+          "roomReceipt": {
+            "schema": "halveth.math.context-receipt.v1",
+            "context_sha256": "b316502b5f8beb84e46133e31afe4aa693415d9190562f4d2c6559bf6243bdce",
+            "catalogue_sha256": "3f93cf544fb38f9e5b69d84ad0b209760fbe3770c43bdee184097e406bee397e",
+            "total": 1,
+            "returned": 1,
+            "first_card": "halveth-frageplan"
+          }
+        },
+        "sourceSha256": "e92fca67dff45b56c1148a020ad18345ef8692080128826b0881a6b0498da347"
+      }
+    }
+  ]
+}

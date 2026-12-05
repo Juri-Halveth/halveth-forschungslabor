@@ -1,0 +1,11 @@
+{
+  "euclid-primes": ["set", "infpn", "Äquivalente Aussage", "Zu jeder natürlichen Schranke gibt es eine größere Primzahl. Jede nichtleere endliche Primzahlmenge hat ein Maximum."],
+  "euclid-gcd": ["set", "gcdmodi", "Rechenschritt", "Das Label rechtfertigt den modularen ggT-Schritt. Für die Terminierung des Algorithmus benötigt man zusätzlich die streng fallenden positiven Reste."],
+  "labor-bezout": ["set", "bezout", "Existenzsatz", "Das Label beweist die Existenz ganzzahliger Koeffizienten. Ob eine konkrete Implementierung passende Koeffizienten ausgibt, prüft die Werkstatt."],
+  "labor-crt": ["set", "crth", "Zwei-Modul-Fall", "Das formale Paket behandelt zwei teilerfremde Moduln. Die Laborformulierung für eine endliche Familie benötigt zusätzlich die wiederholte Zwei-Modul-Konstruktion."],
+  "yang-hui-binomial": ["set", "bcpascm1", "Rekurrenz", "Der formale Satz deckt die Rekurrenz im Inneren des Dreiecks ab. Die Randwerte sind eigene Aussagen."],
+  "labor-pascal": ["set", "binom", "Allgemeinerer Satz", "Der formale Binomialsatz über komplexen Zahlen gilt nach Einschränkung auf ganzzahlige Basen für die Lehrkarte."],
+  "labor-bayes": ["set", "bayesth", "Formale Fassung", "Das Label nennt den Wahrscheinlichkeitsraum, die Ereignisdomäne sowie die beiden notwendigen Nichtnullbedingungen."],
+  "cantor-uncountable": ["set", "ruc", "Kardinalitätsfassung", "Die positiven ganzen Zahlen haben eine strikt kleinere Mächtigkeit als die reellen Zahlen. Die Wahl des ersten natürlichen Index ändert die Mächtigkeit nicht."],
+  "labor-inclusion": ["set", "incexc", "Allgemeinerer Satz", "Das formale Paket zählt die Vereinigung einer endlichen Familie endlicher Mengen über ihre Schnitte."]
+}

@@ -1,0 +1,13 @@
+{
+  "book": "set",
+  "source_sha256": "dc5ae229d8c4b6d0b97111d6c527b2a87739222bd5625772b05a5caddf6ed4b0",
+  "verifier_sha256": "a1586636b9f3b8378932e129a1a8299dab8ad39098eca22480583947d1f644b8",
+  "corpus_commit": "3f271aac00841cabae13940d753ef96671bc7c48",
+  "verifier_commit": "63a2aa3815cd5bf67892dbfc7f2048cbb177524c",
+  "python": "3.14.6",
+  "checked": 48595,
+  "run_seconds": 24.493,
+  "negative_control": "rejected",
+  "completed": "2026-12-05T10:02:04.748718+00:00",
+  "result": "passed"
+}

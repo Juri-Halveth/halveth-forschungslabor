@@ -1,0 +1,54 @@
+{
+  "schema": "halveth.anteile.pruefung.v1",
+  "status": "PASSED",
+  "scope": "Kompilierte interne Bibliotheksfunktion, eingebettet in zwei eigene Testverträge und lokal in der Forge-EVM ausgeführt.",
+  "toolchain": {
+    "forge": [
+      "forge Version: 1.7.1",
+      "Commit SHA: 4072e48705af9d93e3c0f6e29e93b5e9a40caed8",
+      "Build Timestamp: 2026-05-08T07:54:39.315067700Z (1778226879)",
+      "Build Profile: dist"
+    ],
+    "solc": "0.8.28+commit.7893614a",
+    "evm_version": "cancun"
+  },
+  "offline": true,
+  "seed": "0x48414c56455448",
+  "valid_fuzz_runs": 1024,
+  "directed_bitwise_vectors": 63,
+  "python_bigint_vectors": 70,
+  "invalid_rate_vectors": 3,
+  "inputs_sha256": {
+    "src/Anteile.sol": "531643fcc20cf08ca104e883fb78e2eb00e2d6f08cd50e992f979520b7ca383f",
+    "test/Anteile.t.sol": "bb157920ed1bbb287e5f68696525bcb05e96ce489e3e447ab0c5e6a73a3e703b",
+    "foundry.toml": "d952bb779108ce19142ead61677cc49746b917c3d74ee794e714f031709af461",
+    "pruefen.py": "c40087ff2895781d9e3c8f981fcf6cfc25f26dee01ca922ece7e19c6a407fb7e"
+  },
+  "generated_test_sha256": "71f5a6df6ec8aabbc44df671721f8942675afcb8ab81163c4e1e174c1ddef933",
+  "library_keccak256_in_compiler_metadata": "0x75b71edefacfd232f7b7e0f2a5d97a1a0282cce9879b361ed476a2682853b4c8",
+  "test_runtime_bytecode": {
+    "Anteile.t.sol/AnteileTest.json": {
+      "size": 2466,
+      "sha256": "b82458f2539e97d8716145dceb9ca076c40bd4dc87d14be9537a492997588404"
+    },
+    "PythonVectors.t.sol/PythonVectorsTest.json": {
+      "size": 4475,
+      "sha256": "3f54062f002ce60e475dedad3cecaa1e3e1eb744683ba603e9f4393a9993acb5"
+    }
+  },
+  "tests": {
+    "test/Anteile.t.sol:AnteileTest/testFuzz_split(uint256,uint16)": "Success",
+    "test/Anteile.t.sol:AnteileTest/test_invalid_basis_points()": "Success",
+    "test/Anteile.t.sol:AnteileTest/test_limits()": "Success",
+    "test/PythonVectors.t.sol:PythonVectorsTest/test_python_exact_vectors()": "Success"
+  },
+  "falsifier": "Ein gültiges Paar mit Revert, abweichendem Rundungswert, fehlerhafter Restbildung oder falschem Summentest. Ungültige Basispunkte mit anderem Ergebnis oder fehlendem benutzerdefiniertem Fehler.",
+  "whole_domain_certificate": {
+    "status": "PASSED",
+    "residue_rate_pairs": 100010000,
+    "amounts_per_rate": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "valid_rates": 10001,
+    "numeric_scope": "Python-Ganzzahlarithmetik. Jede Restklasse und jeder gültige Satz, je die Randquotienten 0 und floor((2^256-1-r)/10000).",
+    "extension": "Für feste r und bps sind Blockprodukt, Anteil, Restbetrag und Rundungsidentität affin im Quotienten. Die geprüften Ränder schließen das gesamte ganzzahlige Intervall ein."
+  }
+}

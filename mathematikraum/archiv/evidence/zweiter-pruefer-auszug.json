@@ -1,0 +1,86 @@
+{
+  "schema": "halveth.math.public-kernel-summary.v1",
+  "source_record_sha256": "2d589f887eb64308d0d311a414c776298c4df2198c6f0de1432b6adaf6a237e5",
+  "completed_utc": "2026-12-05T10:25:01.580770+00:00",
+  "corpus": {
+    "repository": "https://github.com/metamath/set.mm",
+    "bound_commit": "3f271aac00841cabae13940d753ef96671bc7c48",
+    "binding": "Die fünf festgelegten Paketdigests wurden bei diesem C-Lauf jeweils vor und nach der Prüfung mit den Quelldateien verglichen."
+  },
+  "kernel_source": {
+    "repository": "https://github.com/metamath/metamath-exe",
+    "commit": "580b4bd5ae6f2a0d746398b0033cddccba1b418b",
+    "src_tree_git": "4db9fd8ae0c8f0217770abe9bebf685c9d5c5e1c"
+  },
+  "books": [
+    {
+      "file": "hol.mm",
+      "bytes": 96938,
+      "sha256": "9120e8eaf5ec0e85ea727d06c5652cf93b32b11f5a34e7342202793eb8b4d583",
+      "statements": 948,
+      "theorems": 151,
+      "axioms": 71,
+      "diagnostic": false,
+      "kernel_summary": "All proofs in the database were verified in 0.00 s."
+    },
+    {
+      "file": "ql.mm",
+      "bytes": 590766,
+      "sha256": "6382863fd8ad377630da7f746e257befcd2eb7ebbcbdec2854610a79f3097c95",
+      "statements": 2773,
+      "theorems": 1140,
+      "axioms": 77,
+      "diagnostic": false,
+      "kernel_summary": "All proofs in the database were verified in 0.03 s."
+    },
+    {
+      "file": "nf.mm",
+      "bytes": 2984373,
+      "sha256": "4e2bf13a036cba979978066732961b4eadbcd5d2031076611deb9640e53d9a6a",
+      "statements": 24358,
+      "theorems": 5976,
+      "axioms": 363,
+      "diagnostic": false,
+      "kernel_summary": "All proofs in the database were verified in 0.12 s."
+    },
+    {
+      "file": "iset.mm",
+      "bytes": 12191131,
+      "sha256": "29119c4905708ee4159a689f21d5f4c231b3e3d7c9fbcad4115c2b544cbbf0df",
+      "statements": 69345,
+      "theorems": 16583,
+      "axioms": 925,
+      "diagnostic": false,
+      "kernel_summary": "All proofs in the database were verified in 0.79 s."
+    },
+    {
+      "file": "set.mm",
+      "bytes": 52294133,
+      "sha256": "dc5ae229d8c4b6d0b97111d6c527b2a87739222bd5625772b05a5caddf6ed4b0",
+      "statements": 257465,
+      "theorems": 48595,
+      "axioms": 3094,
+      "diagnostic": false,
+      "kernel_summary": "All proofs in the database were verified in 4.29 s."
+    }
+  ],
+  "controls": [
+    {
+      "control": "positive",
+      "expected_diagnostic": null,
+      "observed": "accepted"
+    },
+    {
+      "control": "disjoint",
+      "expected_diagnostic": "disjoint variable ($d) violation",
+      "observed": "rejected"
+    },
+    {
+      "control": "conclusion",
+      "expected_diagnostic": "does not match the statement being proved",
+      "observed": "rejected"
+    }
+  ],
+  "total_theorem_occurrences": 72445,
+  "scope": "Formal ableitbar im jeweiligen Axiomen- und Variablenkontext. Die Summe zählt Theoremvorkommen in fünf Datenbanken, auch wenn Inhalte einander überlappen."
+}

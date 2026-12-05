@@ -1,0 +1,38 @@
+[
+  {
+    "id": "halveth-frageplan",
+    "title": "HALVETH · Abfragebündel auf vollständigen Wahrheitstabellen",
+    "year": 2026,
+    "date_note": "Öffentliches Lehrmodell vom 5. Dezember 2026.",
+    "field": "Kombinatorische Optimierung",
+    "kind": "verfahren",
+    "status": "konstruktiv",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "statement": "Bei einer vollständig angegebenen binären Zieltabelle mit gleich gewichteten Zeilen kann man die Kosten eines Entscheidungsbaums aus den Kosten seiner Teilbäume berechnen. Für feste nichtnegative Prioritäten gilt diese Zerlegung auch für den minimalen gewichteten Gesamtwert.",
+    "assessment": "Das Beispiel unterscheidet Fehler, einzelne Bitabfragen und Abfragerunden. Die Referenz bildet erreichbare Kostentripel für vier Bits. Eine getrennte Rechnung optimiert auf den Partitionen der 16 möglichen Eingaben.",
+    "tags": [
+      "dynamische Programmierung",
+      "Invariante",
+      "Pareto",
+      "HALVETH",
+      "defensive Codeprüfung",
+      "Korrektheit"
+    ],
+    "sources": [
+      {
+        "title": "Beispiel und Herleitung",
+        "url": "ERSTE-FRAGE.md"
+      },
+      {
+        "title": "Referenzrechnung mit endlicher Tabelle",
+        "url": "erste_frage.py"
+      },
+      {
+        "title": "Vier Bits und 16 Zielwerte",
+        "url": "data/frageplan-tabelle.json"
+      }
+    ],
+    "check": "frageplan"
+  }
+]

@@ -1,0 +1,618 @@
+[
+  {
+    "event_id": "kepler-frage",
+    "card_ids": [
+      "kepler-packing",
+      "kepler-packung"
+    ],
+    "related_card_ids": [],
+    "date": "1611",
+    "event_type": "formulierung",
+    "status_at_event": "vermutet",
+    "description": "Kepler beschreibt die vermutete maximale Dichte der gewöhnlichen Stapelung gleich großer Kugeln im dreidimensionalen Raum.",
+    "sources": [
+      {
+        "title": "Thomas Hales – The Formal Proof of the Kepler Conjecture: a critical retrospective",
+        "url": "https://arxiv.org/abs/2402.08032"
+      }
+    ]
+  },
+  {
+    "event_id": "kepler-ankuendigung",
+    "card_ids": [
+      "kepler-packing",
+      "kepler-packung"
+    ],
+    "related_card_ids": [],
+    "date": "1998",
+    "event_type": "ankuendigung",
+    "status_at_event": "Beweis angekündigt",
+    "description": "Hales und Ferguson geben einen rechnergestützten Beweis bekannt. Die Ankündigung und die spätere Fachpublikation haben eigene Zeitanker.",
+    "sources": [
+      {
+        "title": "Thomas Hales – The Formal Proof of the Kepler Conjecture: a critical retrospective",
+        "url": "https://arxiv.org/abs/2402.08032"
+      }
+    ]
+  },
+  {
+    "event_id": "kepler-annals",
+    "card_ids": [
+      "kepler-packing",
+      "kepler-packung"
+    ],
+    "related_card_ids": [],
+    "date": "2005",
+    "event_type": "beweispublikation",
+    "status_at_event": "Beweis im Fachjournal",
+    "description": "Die Annals of Mathematics veröffentlichen Hales’ Beweis der oberen Dichteschranke in drei Dimensionen.",
+    "sources": [
+      {
+        "title": "Thomas Hales – A proof of the Kepler conjecture, Annals of Mathematics",
+        "url": "https://annals.math.princeton.edu/2005/162-3/p01"
+      }
+    ]
+  },
+  {
+    "event_id": "kepler-flyspeck",
+    "card_ids": [
+      "kepler-packing",
+      "kepler-packung"
+    ],
+    "related_card_ids": [],
+    "date": "2014",
+    "event_type": "formalisierung",
+    "status_at_event": "formaler Beweis abgeschlossen",
+    "description": "Das Flyspeck-Team schließt die maschinelle Prüfung der Kepler-Vermutung ab. Der Datumsanker bezeichnet den Projektabschluss.",
+    "sources": [
+      {
+        "title": "Thomas Hales – The Formal Proof of the Kepler Conjecture: a critical retrospective",
+        "url": "https://arxiv.org/abs/2402.08032"
+      },
+      {
+        "title": "Thomas Hales et al. – A formal proof of the Kepler conjecture",
+        "url": "https://arxiv.org/abs/1501.02155"
+      }
+    ]
+  },
+  {
+    "event_id": "kepler-preprint",
+    "card_ids": [
+      "kepler-packing",
+      "kepler-packung"
+    ],
+    "related_card_ids": [],
+    "date": "2015-01-09",
+    "event_type": "preprint",
+    "status_at_event": "Formalisierung als Preprint",
+    "description": "Hales und Mitautoren veröffentlichen den Bericht über den formalen Beweis mit HOL Light und Isabelle.",
+    "sources": [
+      {
+        "title": "Thomas Hales et al. – A formal proof of the Kepler conjecture",
+        "url": "https://arxiv.org/abs/1501.02155"
+      }
+    ]
+  },
+  {
+    "event_id": "euler-frage",
+    "card_ids": [
+      "euler-potenzsummen"
+    ],
+    "related_card_ids": [
+      "euler-powers-fifth"
+    ],
+    "date": "1769",
+    "event_type": "formulierung",
+    "status_at_event": "vermutet",
+    "description": "MacTutor ordnet Eulers Vermutung den Untersuchungen von 1769 zu. Sie erfasst mehrere Exponenten. Die hier verwendete Jahresangabe datiert die Formulierung.",
+    "sources": [
+      {
+        "title": "University of St Andrews, MacTutor – Chronology for 1760–1780",
+        "url": "https://mathshistory.st-andrews.ac.uk/Chronology/16/"
+      }
+    ]
+  },
+  {
+    "event_id": "euler-fuenf-frage",
+    "card_ids": [
+      "euler-powers-fifth"
+    ],
+    "related_card_ids": [
+      "euler-potenzsummen"
+    ],
+    "date": "1769",
+    "event_type": "formulierung",
+    "status_at_event": "als Spezialfall vermutet",
+    "description": "Unter den ausdrücklich beschriebenen Fällen steht die Behauptung, vier positive fünfte Potenzen könnten sich nicht zu einer fünften Potenz summieren.",
+    "sources": [
+      {
+        "title": "University of St Andrews, MacTutor – Chronology for 1760–1780",
+        "url": "https://mathshistory.st-andrews.ac.uk/Chronology/16/"
+      }
+    ]
+  },
+  {
+    "event_id": "euler-allgemein-widerlegt",
+    "card_ids": [
+      "euler-potenzsummen"
+    ],
+    "related_card_ids": [
+      "euler-powers-fifth"
+    ],
+    "date": "1966",
+    "event_type": "widerlegung",
+    "status_at_event": "universelle Aussage widerlegt",
+    "description": "Der veröffentlichte Fall für n = 5 verletzt die für alle Exponenten beanspruchte Untergrenze der Summandenzahl. Die Lösung anderer Exponenten ist daraus nicht abzuleiten.",
+    "sources": [
+      {
+        "title": "L. J. Lander und T. R. Parkin – Counterexample to Euler's conjecture on sums of like powers",
+        "url": "https://www.ams.org/bull/1966-72-06/S0002-9904-1966-11654-3/S0002-9904-1966-11654-3.pdf"
+      }
+    ]
+  },
+  {
+    "event_id": "euler-fuenf-widerlegt",
+    "card_ids": [
+      "euler-powers-fifth"
+    ],
+    "related_card_ids": [
+      "euler-potenzsummen"
+    ],
+    "date": "1966",
+    "event_type": "widerlegung",
+    "status_at_event": "Gegenbeispiel publiziert",
+    "description": "Lander und Parkin geben 27⁵ + 84⁵ + 110⁵ + 133⁵ = 144⁵ an. Die vier positiven Summanden widerlegen diesen einzelnen Exponentenfall.",
+    "sources": [
+      {
+        "title": "L. J. Lander und T. R. Parkin – Counterexample to Euler's conjecture on sums of like powers",
+        "url": "https://www.ams.org/bull/1966-72-06/S0002-9904-1966-11654-3/S0002-9904-1966-11654-3.pdf"
+      }
+    ]
+  },
+  {
+    "event_id": "poincare-frage",
+    "card_ids": [
+      "poincare"
+    ],
+    "related_card_ids": [],
+    "date": "1904",
+    "event_type": "formulierung",
+    "status_at_event": "offene Frage",
+    "description": "Poincaré fragt, ob einfache Zusammenhangseigenschaft unter geschlossenen dreidimensionalen Mannigfaltigkeiten die 3-Sphäre charakterisiert.",
+    "sources": [
+      {
+        "title": "Clay Mathematics Institute – Poincaré Conjecture",
+        "url": "https://www.claymath.org/millennium/poincare-conjecture/"
+      }
+    ]
+  },
+  {
+    "event_id": "poincare-finite-extinction",
+    "card_ids": [
+      "poincare"
+    ],
+    "related_card_ids": [],
+    "date": "2003-07-17",
+    "event_type": "preprint",
+    "status_at_event": "Beweisweg in Preprints vorgelegt",
+    "description": "Perelman veröffentlicht seine dritte Arbeit zum Ricci-Fluss. Sie behandelt das endliche Erlöschen für die relevante Klasse von 3-Mannigfaltigkeiten. Die Einordnung als Lösung bezieht sich auf die Arbeiten zusammen.",
+    "sources": [
+      {
+        "title": "Grigori Perelman – Finite extinction time for the solutions to the Ricci flow on certain three-manifolds",
+        "url": "https://arxiv.org/abs/math/0307245"
+      },
+      {
+        "title": "Clay Mathematics Institute – Poincaré Conjecture",
+        "url": "https://www.claymath.org/millennium/poincare-conjecture/"
+      }
+    ]
+  },
+  {
+    "event_id": "poincare-clay-preis",
+    "card_ids": [
+      "poincare"
+    ],
+    "related_card_ids": [],
+    "date": "2010-03-18",
+    "event_type": "anerkennung",
+    "status_at_event": "Lösung vom Clay Mathematics Institute anerkannt",
+    "description": "Das Clay Mathematics Institute verkündet die Zuerkennung des Millenniumpreises an Perelman für die Lösung der Poincaré-Vermutung.",
+    "sources": [
+      {
+        "title": "Clay Mathematics Institute – Resolution of the Poincaré Conjecture",
+        "url": "https://www.claymath.org/wp-content/uploads/2022/06/Poincare-press-release.pdf"
+      }
+    ]
+  },
+  {
+    "event_id": "burnside-frage",
+    "card_ids": [
+      "ungerade-gruppenordnung"
+    ],
+    "related_card_ids": [],
+    "date": "1911",
+    "event_type": "formulierung",
+    "status_at_event": "vermutet",
+    "description": "Burnside formuliert die Vermutung über die Ordnung nichtabelscher endlicher einfacher Gruppen. Für endliche Gruppen ist sie äquivalent zur Auflösbarkeit jeder Gruppe ungerader Ordnung.",
+    "sources": [
+      {
+        "title": "Georges Gonthier et al. – A Machine-Checked Proof of the Odd Order Theorem",
+        "url": "https://www.cs.unibo.it/~asperti/PAPERS/odd_order.pdf"
+      }
+    ]
+  },
+  {
+    "event_id": "feit-thompson-beweis",
+    "card_ids": [
+      "ungerade-gruppenordnung"
+    ],
+    "related_card_ids": [],
+    "date": "1963",
+    "event_type": "beweispublikation",
+    "status_at_event": "Beweis im Fachjournal",
+    "description": "Feit und Thompson veröffentlichen den Beweis über Gruppen ungerader Ordnung im Pacific Journal of Mathematics.",
+    "sources": [
+      {
+        "title": "Georges Gonthier et al. – A Machine-Checked Proof of the Odd Order Theorem",
+        "url": "https://www.cs.unibo.it/~asperti/PAPERS/odd_order.pdf"
+      }
+    ]
+  },
+  {
+    "event_id": "feit-thompson-coq",
+    "card_ids": [
+      "ungerade-gruppenordnung"
+    ],
+    "related_card_ids": [],
+    "date": "2013",
+    "event_type": "formalisierung",
+    "status_at_event": "Coq-Formalisierung publiziert",
+    "description": "Gonthier und Mitautoren dokumentieren auf der ITP 2013 einen mit Coq geprüften Beweis. Das Jahr bezeichnet die Publikation ihres Projektberichts.",
+    "sources": [
+      {
+        "title": "Georges Gonthier et al. – A Machine-Checked Proof of the Odd Order Theorem",
+        "url": "https://www.cs.unibo.it/~asperti/PAPERS/odd_order.pdf"
+      },
+      {
+        "title": "Vrije Universiteit Amsterdam – A Machine-Checked Proof of the Odd Order Theorem, ITP 2013",
+        "url": "https://research.vu.nl/en/publications/a-machine-checked-proof-of-the-odd-order-theorem/"
+      }
+    ]
+  },
+  {
+    "event_id": "ch-goedel",
+    "card_ids": [
+      "kontinuumshypothese"
+    ],
+    "related_card_ids": [],
+    "date": "1938-12",
+    "event_type": "teilresultat",
+    "status_at_event": "relative Konsistenz der bejahenden Seite",
+    "description": "Gödel veröffentlicht die relative Konsistenz des Auswahlaxioms und der verallgemeinerten Kontinuumshypothese. Daraus folgt die mit ZFC verträgliche bejahende Seite, sofern die zugrunde gelegte Mengenlehre konsistent ist.",
+    "sources": [
+      {
+        "title": "Kurt Gödel – The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1077160/"
+      }
+    ]
+  },
+  {
+    "event_id": "ch-cohen",
+    "card_ids": [
+      "kontinuumshypothese"
+    ],
+    "related_card_ids": [],
+    "date": "1963-12",
+    "event_type": "beweispublikation",
+    "status_at_event": "Unabhängigkeit relativ zur Konsistenz von ZFC",
+    "description": "Cohen veröffentlicht die entgegengesetzte Konsistenzrichtung mit Forcing. Zusammen mit Gödels Ergebnis entscheidet ZFC die Kontinuumshypothese bei vorausgesetzter Konsistenz in keiner Richtung.",
+    "sources": [
+      {
+        "title": "Paul Cohen – The Independence of the Continuum Hypothesis",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC221287/"
+      },
+      {
+        "title": "Kurt Gödel – The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1077160/"
+      }
+    ]
+  },
+  {
+    "event_id": "ch-lean",
+    "card_ids": [
+      "kontinuumshypothese"
+    ],
+    "related_card_ids": [],
+    "date": "2020",
+    "event_type": "formalisierung",
+    "status_at_event": "Lean-Formalisierung publiziert",
+    "description": "Han und van Doorn stellen auf der CPP einen formalen Beweis der Unabhängigkeit der Kontinuumshypothese von ZFC vor.",
+    "sources": [
+      {
+        "title": "Jesse Han und Floris van Doorn – A Formal Proof of the Independence of the Continuum Hypothesis",
+        "url": "https://popl20.sigplan.org/details/CPP-2020-papers/16/A-Formal-Proof-of-the-Independence-of-the-Continuum-Hypothesis"
+      }
+    ]
+  },
+  {
+    "event_id": "e8-preprint",
+    "card_ids": [
+      "kugelpackung-e8"
+    ],
+    "related_card_ids": [
+      "kugelpackung-leech"
+    ],
+    "date": "2016-03-14",
+    "event_type": "preprint",
+    "status_at_event": "Beweis als Preprint",
+    "description": "Viazovska legt einen Beweis vor, dass die E₈-Packung unter allen Packungen gleich großer Kugeln in Dimension acht optimal ist.",
+    "sources": [
+      {
+        "title": "Maryna Viazovska – The sphere packing problem in dimension 8",
+        "url": "https://arxiv.org/abs/1603.04246"
+      }
+    ]
+  },
+  {
+    "event_id": "e8-nutzung",
+    "card_ids": [
+      "kugelpackung-e8"
+    ],
+    "related_card_ids": [
+      "kugelpackung-leech"
+    ],
+    "date": "2016-03-21",
+    "event_type": "nutzung",
+    "status_at_event": "Methode in weiterer Forschungsarbeit angewandt",
+    "description": "Cohn, Kumar, Miller, Radchenko und Viazovska entwickeln die analytische Methode aus Dimension acht für Dimension 24 weiter. Die nachgewiesene Nutzung ist eine Anwendung der Methode in der Mathematik.",
+    "sources": [
+      {
+        "title": "Henry Cohn et al. – The sphere packing problem in dimension 24",
+        "url": "https://arxiv.org/abs/1603.06518"
+      }
+    ]
+  },
+  {
+    "event_id": "e8-publikation",
+    "card_ids": [
+      "kugelpackung-e8"
+    ],
+    "related_card_ids": [
+      "kugelpackung-leech"
+    ],
+    "date": "2017",
+    "event_type": "beweispublikation",
+    "status_at_event": "Beweis im Fachjournal",
+    "description": "Die Annals of Mathematics veröffentlichen Viazovskas Beweis für acht Dimensionen.",
+    "sources": [
+      {
+        "title": "Maryna Viazovska – The sphere packing problem in dimension 8, Annals of Mathematics",
+        "url": "https://annals.math.princeton.edu/2017/185-3/p07"
+      }
+    ]
+  },
+  {
+    "event_id": "leech-preprint",
+    "card_ids": [
+      "kugelpackung-leech"
+    ],
+    "related_card_ids": [
+      "kugelpackung-e8"
+    ],
+    "date": "2016-03-21",
+    "event_type": "preprint",
+    "status_at_event": "Beweis als Preprint",
+    "description": "Cohn und Mitautoren zeigen die Optimalität der Leech-Gitterpackung in 24 Dimensionen. Die angepasste Beweismethode hat ihren Ausgangspunkt in der Arbeit für Dimension acht.",
+    "sources": [
+      {
+        "title": "Henry Cohn et al. – The sphere packing problem in dimension 24",
+        "url": "https://arxiv.org/abs/1603.06518"
+      }
+    ]
+  },
+  {
+    "event_id": "leech-publikation",
+    "card_ids": [
+      "kugelpackung-leech"
+    ],
+    "related_card_ids": [
+      "kugelpackung-e8"
+    ],
+    "date": "2017",
+    "event_type": "beweispublikation",
+    "status_at_event": "Beweis im Fachjournal",
+    "description": "Die Annals of Mathematics veröffentlichen den 24-dimensionalen Packungssatz von Cohn und Mitautoren.",
+    "sources": [
+      {
+        "title": "Henry Cohn et al. – The sphere packing problem in dimension 24, Annals of Mathematics",
+        "url": "https://annals.math.princeton.edu/2017/185-3/p08"
+      }
+    ]
+  },
+  {
+    "event_id": "conway-preprint",
+    "card_ids": [
+      "conway-knoten"
+    ],
+    "related_card_ids": [],
+    "date": "2018-08-08",
+    "event_type": "preprint",
+    "status_at_event": "Beweis als Preprint",
+    "description": "Piccirillo legt einen Beweis vor, dass der Conway-Knoten im glatten Sinn keine Schnittscheibe im 4-Ball besitzt. Die Aussage unterscheidet glatte und topologische Einbettung.",
+    "sources": [
+      {
+        "title": "Lisa Piccirillo – The Conway knot is not slice",
+        "url": "https://arxiv.org/abs/1808.02923"
+      }
+    ]
+  },
+  {
+    "event_id": "conway-annals",
+    "card_ids": [
+      "conway-knoten"
+    ],
+    "related_card_ids": [],
+    "date": "2020",
+    "event_type": "beweispublikation",
+    "status_at_event": "Beweis im Fachjournal",
+    "description": "Die Annals of Mathematics veröffentlichen Piccirillos Arbeit über die glatte Slice-Frage für den Conway-Knoten.",
+    "sources": [
+      {
+        "title": "Lisa Piccirillo – The Conway knot is not slice, Annals of Mathematics",
+        "url": "https://annals.math.princeton.edu/2020/191-2/p05"
+      }
+    ]
+  },
+  {
+    "event_id": "busy-beaver-coq",
+    "card_ids": [
+      "busy-beaver-fuenf"
+    ],
+    "related_card_ids": [],
+    "date": "2024-07-02",
+    "event_type": "formalisierung",
+    "status_at_event": "formaler Beweis öffentlich bekanntgegeben",
+    "description": "Die bbchallenge-Gruppe meldet den Abschluss der formalen Prüfung für die maximale endliche Laufzeit einer haltenden Maschine mit fünf Arbeitszuständen, zwei Symbolen und anfangs leerem Band.",
+    "sources": [
+      {
+        "title": "bbchallenge – We have proved BB(5) = 47,176,870",
+        "url": "https://discuss.bbchallenge.org/t/july-2nd-2024-we-have-proved-bb-5-47-176-870/237"
+      },
+      {
+        "title": "The bbchallenge Collaboration – Determination of the fifth Busy Beaver value",
+        "url": "https://arxiv.org/abs/2509.12337"
+      }
+    ]
+  },
+  {
+    "event_id": "busy-beaver-preprint",
+    "card_ids": [
+      "busy-beaver-fuenf"
+    ],
+    "related_card_ids": [],
+    "date": "2025-09-15",
+    "event_type": "preprint",
+    "status_at_event": "Formalisierung als Preprint",
+    "description": "Die erste arXiv-Fassung beschreibt die maschinell geprüfte Enumeration und begründet den Wert von 47 176 870 Schritten.",
+    "sources": [
+      {
+        "title": "The bbchallenge Collaboration – Determination of the fifth Busy Beaver value",
+        "url": "https://arxiv.org/abs/2509.12337"
+      }
+    ]
+  },
+  {
+    "event_id": "mersenne-kandidat",
+    "card_ids": [
+      "mersenne-m136279841"
+    ],
+    "related_card_ids": [],
+    "date": "2024-10-11",
+    "event_type": "rechnung",
+    "status_at_event": "wahrscheinliche Primzahl",
+    "description": "Ein Probable-Prime-Test im GIMPS-Projekt meldet den Kandidaten 2^136279841 − 1. Der deterministische Primzahltest folgt an einem anderen Tag.",
+    "sources": [
+      {
+        "title": "Great Internet Mersenne Prime Search – 52nd Known Mersenne Prime Discovered",
+        "url": "https://www.mersenne.org/primes/press/m136279841.html"
+      }
+    ]
+  },
+  {
+    "event_id": "mersenne-lucas-lehmer",
+    "card_ids": [
+      "mersenne-m136279841"
+    ],
+    "related_card_ids": [],
+    "date": "2024-10-12",
+    "event_type": "rechnung",
+    "status_at_event": "deterministischer Primzahlnachweis berichtet",
+    "description": "GIMPS berichtet, dass ein Lucas-Lehmer-Test in San Antonio die Primzahleigenschaft bestätigt.",
+    "sources": [
+      {
+        "title": "Great Internet Mersenne Prime Search – 52nd Known Mersenne Prime Discovered",
+        "url": "https://www.mersenne.org/primes/press/m136279841.html"
+      }
+    ]
+  },
+  {
+    "event_id": "mersenne-mitteilung",
+    "card_ids": [
+      "mersenne-m136279841"
+    ],
+    "related_card_ids": [],
+    "date": "2024-10-21",
+    "event_type": "ankuendigung",
+    "status_at_event": "Entdeckung öffentlich mitgeteilt",
+    "description": "GIMPS veröffentlicht die Entdeckungsmeldung samt Ablauf der Bestätigungsläufe.",
+    "sources": [
+      {
+        "title": "Great Internet Mersenne Prime Search – 52nd Known Mersenne Prime Discovered",
+        "url": "https://www.mersenne.org/primes/press/m136279841.html"
+      }
+    ]
+  },
+  {
+    "event_id": "e8-lean",
+    "card_ids": [
+      "kugelpackung-e8"
+    ],
+    "related_card_ids": [
+      "kugelpackung-leech"
+    ],
+    "date": "2026-02-23",
+    "event_type": "formalisierung",
+    "status_at_event": "Lean-Beweis durch das Projekt gemeldet",
+    "description": "Das Sphere-Packing-Projekt meldet einen Lean-Beweis ohne offene Beweisplatzhalter für die Optimalität der E₈-Packung. Der Projektbericht beschreibt den Beitrag der beteiligten Mathematiker und des Systems Gauss.",
+    "sources": [
+      {
+        "title": "Formalising Sphere Packing in Lean – Projektchronik",
+        "url": "https://thefundamentaltheor3m.github.io/Sphere-Packing-Lean/"
+      },
+      {
+        "title": "A Milestone in Formalization: The Sphere Packing Problem in Dimension 8",
+        "url": "https://arxiv.org/abs/2604.23468"
+      }
+    ]
+  },
+  {
+    "event_id": "leech-lean",
+    "card_ids": [
+      "kugelpackung-leech"
+    ],
+    "related_card_ids": [
+      "kugelpackung-e8"
+    ],
+    "date": "2026-02",
+    "event_type": "formalisierung",
+    "status_at_event": "Lean-Formalisierung durch die Beteiligten berichtet",
+    "description": "Math, Inc. dokumentiert für Februar eine Formalisierung des 24-dimensionalen Ergebnisses mit Gauss. Die Projektseite der E₈-Gruppe verweist auf den gesonderten Code für Dimension 24.",
+    "sources": [
+      {
+        "title": "Math, Inc. – Completing the formal proof of higher-dimensional sphere packing",
+        "url": "https://www.math.inc/sphere-packing"
+      },
+      {
+        "title": "Formalising Sphere Packing in Lean – Verweis auf die 24-dimensionale Formalisierung",
+        "url": "https://thefundamentaltheor3m.github.io/Sphere-Packing-Lean/"
+      }
+    ]
+  },
+  {
+    "event_id": "leech-anhang-revision",
+    "card_ids": [
+      "kugelpackung-leech"
+    ],
+    "related_card_ids": [],
+    "date": "2026-09-06",
+    "event_type": "revision",
+    "status_at_event": "überarbeiteter Beweisanhang dokumentiert",
+    "description": "Fassung 4 der Arbeit weist auf Korrekturen von Details im Rechenanhang hin. Die Autoren stellen die aktualisierte Textdatei und die ursprüngliche Fassung zum Vergleich bereit.",
+    "sources": [
+      {
+        "title": "Cohn et al. – The sphere packing problem in dimension 24, Fassung 4 und Anhänge",
+        "url": "https://arxiv.org/abs/1603.06518v4"
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "eigen-beispiel",
+  "title": "Beispiel einer eigenen Karte",
+  "year": 2026,
+  "date_note": "Beispiel für das Eingabeformat, Dezember 2026.",
+  "field": "Konvexe Geometrie",
+  "statement": "Welche Teilmengen eines Dreiecks beschreibt eine einzelne lineare Ungleichung?",
+  "assumptions": "Drei nicht kollineare Eckpunkte und eine reelle lineare Ungleichung.",
+  "evidence": "Eine Gerade teilt die Ebene in zwei Halbebenen. Die gesuchte Menge ist der Schnitt einer Halbebene mit dem Dreieck.",
+  "sources": [
+    {
+      "title": "Boyd und Vandenberghe · Convex Optimization, Abschnitt 4.7.4 als methodischer Kontext",
+      "url": "https://web.stanford.edu/~boyd/cvxbook/"
+    }
+  ],
+  "tags": [
+    "Halbebene",
+    "Dreieck"
+  ]
+}

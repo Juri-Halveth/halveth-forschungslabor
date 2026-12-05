@@ -1,0 +1,348 @@
+{
+  "format": "halveth.math.public-files.v1",
+  "date": "2026-12-05",
+  "digest": "SHA-256",
+  "coverage": "Dateien der öffentlichen Archiv-Ausgabe außer diesem Manifest. Lokal erzeugte Arbeitsdateien sind außerhalb dieser Liste.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 49,
+      "sha256": "3dc5d7fd071b5c18821a59771ff7d2308e46bc3c7fc5242ac735a979784b11b5"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 64,
+      "sha256": "e95d5ebebee8bf83038185bf97f052132e204f48788463219e0632f348c57356"
+    },
+    {
+      "path": "aussichten.py",
+      "bytes": 5286,
+      "sha256": "5d45498d893b913e0e54691d0dc3fd25a7ed84ec364901b028d0fd73b79ed92b"
+    },
+    {
+      "path": "beispiele/anteile/foundry.toml",
+      "bytes": 127,
+      "sha256": "d952bb779108ce19142ead61677cc49746b917c3d74ee794e714f031709af461"
+    },
+    {
+      "path": "beispiele/anteile/pruefbeleg.json",
+      "bytes": 2723,
+      "sha256": "bd1956747a2d14f4e3ecebb97dba497735395ac4f53e6cc8f8394d349c36eac4"
+    },
+    {
+      "path": "beispiele/anteile/pruefen.py",
+      "bytes": 8067,
+      "sha256": "c40087ff2895781d9e3c8f981fcf6cfc25f26dee01ca922ece7e19c6a407fb7e"
+    },
+    {
+      "path": "beispiele/anteile/README.md",
+      "bytes": 4566,
+      "sha256": "f355a646d5490efbafbee6020f9c5a53dd5f88b5d6f6be7fd66c84c5c025d336"
+    },
+    {
+      "path": "beispiele/anteile/src/Anteile.sol",
+      "bytes": 615,
+      "sha256": "531643fcc20cf08ca104e883fb78e2eb00e2d6f08cd50e992f979520b7ca383f"
+    },
+    {
+      "path": "beispiele/anteile/test/Anteile.t.sol",
+      "bytes": 2203,
+      "sha256": "bb157920ed1bbb287e5f68696525bcb05e96ce489e3e447ab0c5e6a73a3e703b"
+    },
+    {
+      "path": "beweisweg.py",
+      "bytes": 2352,
+      "sha256": "2ee0dc89c0a4a43c410684448de19d74f5ebb95eff981e4f7c6fb941e3c6c625"
+    },
+    {
+      "path": "build_kohorte.py",
+      "bytes": 4695,
+      "sha256": "4024fd9e255a306fe221295514e6435334e0b559a476b712b0e83ade506cc631"
+    },
+    {
+      "path": "catalogue.py",
+      "bytes": 7384,
+      "sha256": "6d078412365d958fcc5b0726b1473912447375ed5f5acc0484b55650168d07cb"
+    },
+    {
+      "path": "chronik.py",
+      "bytes": 3932,
+      "sha256": "059a7887b779de7523f4b776069cd50c1e0f30d817c773db6a8de91d92520f9e"
+    },
+    {
+      "path": "data/anwendung.json",
+      "bytes": 1283,
+      "sha256": "27f988de860b2bbd85d71a31a2aec36933cb1e0ab361a9b4fc95e60f20d2e3f7"
+    },
+    {
+      "path": "data/assessments.json",
+      "bytes": 8595,
+      "sha256": "83206a5b80b4eefb3a2904afb849a95bef42a3e980f8a56cb0093c4a7a2ff686"
+    },
+    {
+      "path": "data/beweisverweise.json",
+      "bytes": 1728,
+      "sha256": "9539a4f69d6b2ebe7de1efe25bef8df6a51897eb8d6d7e9fc768db4f0932b195"
+    },
+    {
+      "path": "data/breite.json",
+      "bytes": 32677,
+      "sha256": "dc2eed3203eba404e2d722a013d9409ab313042f71348e5da67174be3fb42eb4"
+    },
+    {
+      "path": "data/erdos-staende.json",
+      "bytes": 417370,
+      "sha256": "69c9713880a99c9ed6739fced202f0f39e456669ad0a628412b3875672a9f779"
+    },
+    {
+      "path": "data/ereignisse.json",
+      "bytes": 21822,
+      "sha256": "a86a4ac1a4dbc12114fb9955a8b1f7cd6af9f4d073d870a17c0bc1c26a513eaf"
+    },
+    {
+      "path": "data/frageplan-tabelle.json",
+      "bytes": 282,
+      "sha256": "6eecb62f2b924d62f922529c58bf68e873f10c36cb0afc09c7407d30e3b2f3b5"
+    },
+    {
+      "path": "data/frontier.json",
+      "bytes": 31852,
+      "sha256": "f9cd95265ab526921cbed967b4a21f46d923a5a505ee49a17be2a781174fa7de"
+    },
+    {
+      "path": "data/halveth.json",
+      "bytes": 1422,
+      "sha256": "c9be98907cc897af7664e95cfe12a16dcdb34f5205b04ccedf6c0f681f09b219"
+    },
+    {
+      "path": "data/history.json",
+      "bytes": 30454,
+      "sha256": "a5378680e042b91830bc610de8ba60851afb9c61e321d746fe0fe9cd0676a5a0"
+    },
+    {
+      "path": "data/klassiker.json",
+      "bytes": 42983,
+      "sha256": "283a5f4943895f1e766ae5e67c2b59c43d515f751a5017ca4e2c5d647e5f5609"
+    },
+    {
+      "path": "data/labor.json",
+      "bytes": 20030,
+      "sha256": "5c541368ca348f90619ec0426ade6c7f4e26b67f8ef8c99386913dc56dbeda21"
+    },
+    {
+      "path": "data/msc_karten.json",
+      "bytes": 46505,
+      "sha256": "32621b798fc902211a33f0d611e3159491de645e84069ea978db899544f8b0f9"
+    },
+    {
+      "path": "data/neuzugaenge.json",
+      "bytes": 6845,
+      "sha256": "34deb77827d8848b0301e8717ecaf674a2c9705f52bbfbff6eeae15f5cc6d0bf"
+    },
+    {
+      "path": "data/prognosemodelle.json",
+      "bytes": 12429,
+      "sha256": "3c51c972073c1df54153c13cd15676028f56c9975caba37d2954740d0965466c"
+    },
+    {
+      "path": "eingang-beispiel.json",
+      "bytes": 745,
+      "sha256": "3d039da450ceaf42acac98c8aa83ab3ad2a77588c1608dce40a28ce1d5737f4d"
+    },
+    {
+      "path": "eingang.py",
+      "bytes": 4642,
+      "sha256": "977de7c046cd5f48ccfd5df614aa70fd7ea1c13271069ee63d824542bb6aa31d"
+    },
+    {
+      "path": "ERSTE-FRAGE.md",
+      "bytes": 1521,
+      "sha256": "35445438b599e749261f8ee811cf34a250cb6bf7389334dd3451be8442daa0fd"
+    },
+    {
+      "path": "erste_frage.py",
+      "bytes": 5936,
+      "sha256": "103b17f161645e6e6d2e3226a32725777fa73724af89f43acad550a7850ab42a"
+    },
+    {
+      "path": "evidence/erste-frage-kontrolle.json",
+      "bytes": 3074,
+      "sha256": "430a249db97dd70caae8f49f1464c282d2ce5221c5a8e6df6f28a69cea22117f"
+    },
+    {
+      "path": "evidence/hol.json",
+      "bytes": 506,
+      "sha256": "babe3ffa67a89313dd1f9acbefe363ec5ff421def1e12925e4d21c739162c75b"
+    },
+    {
+      "path": "evidence/iset.json",
+      "bytes": 509,
+      "sha256": "cf8d7004e50f8e0d4b0db4ebea951fa74f96805afb1b2c4bdcb9092eaaae7a47"
+    },
+    {
+      "path": "evidence/nf.json",
+      "bytes": 506,
+      "sha256": "a59fefacdfb3f5c67b052ca9f25996de79bc46082d75c33124f277a154a7a28e"
+    },
+    {
+      "path": "evidence/ql.json",
+      "bytes": 506,
+      "sha256": "204f39c4e53373ad7ec94f36278e331ea6cafdc5f52bba41a7309693ef8c73a9"
+    },
+    {
+      "path": "evidence/set.json",
+      "bytes": 509,
+      "sha256": "ae3f6a2f1cf839cd8f58aec6cae9b8bc0a3f0c6f27714dc9576a8d7f3734610b"
+    },
+    {
+      "path": "evidence/zweiter-pruefer-auszug.json",
+      "bytes": 2940,
+      "sha256": "9572af8552a64df929a31974f437d43bed75825589ee77db2cd9a53565df8676"
+    },
+    {
+      "path": "fachatlas.py",
+      "bytes": 6073,
+      "sha256": "f121059d0607a4dfe45c47b67626c7219d1bfa526e897dd21d2f513bcc062069"
+    },
+    {
+      "path": "forecasts.py",
+      "bytes": 11327,
+      "sha256": "91dd0dc4ca60bfb369d1c5260a8a577f25918e27f399e9b06bdb3b027374233a"
+    },
+    {
+      "path": "klassiker.py",
+      "bytes": 12221,
+      "sha256": "9eff963a0da0bc73d0f12421c5ee759edf343905c7384f373d93984a8056eba9"
+    },
+    {
+      "path": "KOHORTE.md",
+      "bytes": 9533,
+      "sha256": "b82b8234c9237625e9f99de015629143bc912e010c5cb674ae1baba1ea048d4c"
+    },
+    {
+      "path": "kohorte.py",
+      "bytes": 20838,
+      "sha256": "6709a3b29656e4253d620d32d1f0895b85fcb0bc0cdf7f896c7524bab89fec0f"
+    },
+    {
+      "path": "lernstand.py",
+      "bytes": 2817,
+      "sha256": "4216e2adab238db0cd848680da7cc2fedbd624bc78003957197d4a3ac60294da"
+    },
+    {
+      "path": "math_checks.py",
+      "bytes": 15321,
+      "sha256": "b7057bee864a097c5a89128768715251967f8da1e2fdcf93ceed1d5cf5c4149e"
+    },
+    {
+      "path": "neuigkeiten.py",
+      "bytes": 10292,
+      "sha256": "00af753b9215e16573ece2ef1b593adc010b36ea34a14d58ff0c043526849a39"
+    },
+    {
+      "path": "paket.py",
+      "bytes": 6935,
+      "sha256": "2801b93fbc5734c1b74d027ed6373989b78b40e545bb0adfb46daebd3c71c8cc"
+    },
+    {
+      "path": "proof_index.py",
+      "bytes": 12642,
+      "sha256": "356e605d44151ff1b32f5399a1fcda2ff3189e5089c68d3c279fe70544e4c425"
+    },
+    {
+      "path": "pruefe_erste_frage.py",
+      "bytes": 17553,
+      "sha256": "64d0895f70031fa9ddb46de31d08440c54df70efcf5416e1a9e85ef11e25beb2"
+    },
+    {
+      "path": "QUELLEN.md",
+      "bytes": 3672,
+      "sha256": "3486cc25afcaa0de900eeb9957514a6f358d507f96bb410113a12e4c90a18af4"
+    },
+    {
+      "path": "raum.py",
+      "bytes": 14228,
+      "sha256": "5022eb11cee1328ab640b1b27e250170ae9918ebe15ecc0ae461723c7e2cc79f"
+    },
+    {
+      "path": "raum4d.py",
+      "bytes": 17592,
+      "sha256": "115c07259a75364b40424bff7a940b5029588b2fe814d86086d8c210f0850f51"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3732,
+      "sha256": "d396585d7155c90013075d6c2db65df3c33e7a1d13eb1dbb851fe2d1438ef069"
+    },
+    {
+      "path": "regler.py",
+      "bytes": 1966,
+      "sha256": "e8aaf9a03edd09345ffc5923620a187215f63310c72e71ecae6e116738c5d128"
+    },
+    {
+      "path": "START.cmd",
+      "bytes": 65,
+      "sha256": "b9f25d6756ee80d6993ce6010c77a4ed85289f7532632343398cb33a79c57d66"
+    },
+    {
+      "path": "test_lesepult.py",
+      "bytes": 4377,
+      "sha256": "2cd2c914808ba5f59802998cab52a15f71fa725b46d4ec644a21d7a48de28509"
+    },
+    {
+      "path": "test_raum4d.py",
+      "bytes": 2969,
+      "sha256": "acbfa1e33f4f68049a8dd7ae1f629f75d4d57f5e631528de3966ce1d38f5ca44"
+    },
+    {
+      "path": "vendor/erdos-LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "vendor/LICENSE",
+      "bytes": 7238,
+      "sha256": "8a5f6a2b110cdecd3543c2b18c4d17fa2f08d16ca61c1fe0a1e41b1343464b5c"
+    },
+    {
+      "path": "vendor/metamath.json",
+      "bytes": 1481,
+      "sha256": "cc43a7c57622980c89525b0eeac0a1880ee179204cd6f5f67d1db4505719274a"
+    },
+    {
+      "path": "vendor/metamath.zip",
+      "bytes": 23462832,
+      "sha256": "54134306da50542ff35695a03b102f6276e172522902837aff15574b8c1802bf"
+    },
+    {
+      "path": "vendor/MSC_2020.csv",
+      "bytes": 797211,
+      "sha256": "f7c889354c202551fe01f89bad2ae95ccadec4c57ac1f6f9de38bbd658d3c78c"
+    },
+    {
+      "path": "vendor/verifier-LICENSE",
+      "bytes": 1115,
+      "sha256": "e8b94f0c9e62ef5f30a2c014c1cf1371242ba1f5cce82f285281f9497197cd13"
+    },
+    {
+      "path": "vendor/verifier-mmverify.py",
+      "bytes": 28925,
+      "sha256": "a1586636b9f3b8378932e129a1a8299dab8ad39098eca22480583947d1f644b8"
+    },
+    {
+      "path": "verify_books.py",
+      "bytes": 2968,
+      "sha256": "e485281d7b9ca37d245cc6979715152d8120d52be659828bd6f9ee5e7fc9878d"
+    },
+    {
+      "path": "wissen_api.py",
+      "bytes": 7978,
+      "sha256": "91efa0e97130e40bb861a9b0220ce003702160884a9c77b56be0a2ce9be5e4c3"
+    },
+    {
+      "path": "zweiter_pruefer.py",
+      "bytes": 6776,
+      "sha256": "53be98643483db41aa3de2f3b2f952269d1776eae783d9c0fbba84201dd694dc"
+    }
+  ]
+}

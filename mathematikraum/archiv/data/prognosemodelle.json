@@ -1,0 +1,101 @@
+{
+  "schema": "halveth.math.subjective-outlook.v1",
+  "as_of": "2026-12-05",
+  "deadline_utc": "2031-12-05T23:59:59Z",
+  "unit": "subjektive Prozentgewichte",
+  "interpretation": "Redaktionelle Szenarioeinschätzung für eine öffentlich anerkannte Entscheidung innerhalb von fünf Jahren. Die Gewichte sind grobe persönliche Modellannahmen des Assistenten. Es gibt für diese elf Einzelereignisse keine gemessene Zuverlässigkeit, empirische Kalibrierung oder individuelle Fehlergrenze. Ein Gewicht von 1 und eines von 2 liegen im selben Bereich sehr geringer Einschätzung.",
+  "method": "Zuerst wird abgeschätzt, ob der benannte Forschungsstand innerhalb des Horizonts überhaupt eine vollständige Entscheidung erwarten lässt. Dann wird das kleine Entscheidungsgewicht auf Ja und Nein verteilt. Berücksichtigt werden belegte Teilresultate, verbleibende Quantoren und die Prüfbarkeit eines möglichen Gegenbeispiels. Einzelwerte bilden ein bewusst wählbares Szenario. Der Bekanntheitsgrad der Autoren geht nicht ein.",
+  "resolution": "Ja oder Nein zählt, wenn das zugehörige vollständige Argument bis einschließlich zum Stichtag öffentlich vorliegt und die Fachwelt es bis dahin akzeptiert hat. Als öffentlich kontrollierbaren Nachweis verlangt dieses Modell eine mathematische Veröffentlichung mit nachvollziehbarer Argumentation und eine davon unabhängige fachliche Bestätigung, die das genaue Problem als gelöst einordnet. Revisionsstände werden nach dem am Stichtag öffentlich belegten Fachstand beurteilt.",
+  "otherwise": "Offen umfasst eine fehlende Entscheidung, einen bis zum Stichtag ungeklärten Anspruch, widersprüchliche fachliche Bewertungen, bloße Teilresultate und eine lediglich relative Unabhängigkeit von einem benannten Axiomensystem. Ein Beweis in einem allgemein akzeptierten Standardrahmen kann berücksichtigt werden. Ein Ergebnis unter einer offenen Zusatzvermutung liefert keine unbedingte Entscheidung.",
+  "aliases": {"labor-collatz": "collatz"},
+  "models": {
+    "riemann": {
+      "question": "Haben alle nichttrivialen Nullstellen der Riemannschen Zetafunktion Realteil 1/2?",
+      "yes": "Ein allgemeiner Beweis für alle nichttrivialen Nullstellen wird anerkannt.",
+      "no": "Ein rigoroser Nachweis mindestens einer nichttrivialen Nullstelle außerhalb der kritischen Geraden wird anerkannt.",
+      "weights": {"ja": 2, "nein": 1, "offen": 97},
+      "reason": "Das kleine Entscheidungsgewicht berücksichtigt den unbegrenzten Höhenbereich. Die bisherige numerische Evidenz motiviert hier eine leichte Neigung zur positiven Seite. Sie liefert keine Rate für künftige Beweise.",
+      "revision": "Eine neue Methode mit rigoroser Kontrolle aller Höhen oder eine zertifizierte Isolation einer abseits liegenden Nullstelle würde die Gewichtung verändern."
+    },
+    "einsamer-laeufer": {
+      "question": "Hat für jede Anzahl k ≥ 2 jeder von k gemeinsam gestarteten Läufern mit verschiedenen konstanten Geschwindigkeiten irgendwann Kreisabstand mindestens 1/k zu allen anderen?",
+      "yes": "Ein Beweis für beliebig viele Läufer auf dem Einheitskreis wird anerkannt.",
+      "no": "Ein Geschwindigkeitsmuster wird anerkannt, bei dem ein bestimmter Läufer zu keiner Zeit den geforderten Abstand erreicht.",
+      "weights": {"ja": 6, "nein": 2, "offen": 92},
+      "reason": "Neue Fälle bei fester Läuferzahl geben der positiven Richtung in diesem Szenario mehr Gewicht. Der entscheidende Sprung zu unbeschränktem k steht noch aus. Die Zahl neuer Einzelbeweise lässt sich nicht linear fortschreiben.",
+      "revision": "Ein Reduktionssatz, der jede größere Läuferzahl auf eine endliche, vollständig abgedeckte Menge zurückführt, würde das Ja-Gewicht erhöhen."
+    },
+    "p-vs-np": {
+      "question": "Gilt P = NP für Entscheidungsprobleme im üblichen deterministischen Polynomialzeitmodell?",
+      "yes": "Eine anerkannte Begründung zeigt P = NP, etwa über einen für alle Eingaben korrekten Polynomialzeitalgorithmus für ein NP-vollständiges Problem.",
+      "no": "Eine anerkannte Begründung zeigt P ≠ NP.",
+      "weights": {"ja": 1, "nein": 2, "offen": 97},
+      "reason": "Die bekannte Formulierung legt zwei weitreichende Beweisziele fest. Für beide fehlt in den gebundenen Quellen eine Methode bis zur vollständigen Entscheidung. Die leichte Neigung zur Trennung ist eine subjektive Modellwahl und aus den Definitionen allein nicht ableitbar.",
+      "revision": "Ein allgemeiner, nachprüfbarer Durchbruch bei unteren Schranken oder eine begründete polynomiale Laufzeit für ein NP-vollständiges Problem würde die jeweilige Seite neu gewichten."
+    },
+    "bsd-rang": {
+      "question": "Gilt für jede elliptische Kurve E über Q die Gleichheit von Rang E(Q) und der Nullstellenordnung ihrer L-Funktion bei s = 1?",
+      "yes": "Die Ranggleichheit für alle elliptischen Kurven über Q wird bewiesen und anerkannt.",
+      "no": "Die Existenz einer elliptischen Kurve über Q mit rigoros nachgewiesenem Rangunterschied wird anerkannt.",
+      "weights": {"ja": 3, "nein": 1, "offen": 96},
+      "reason": "Die Gleichheit wird in den dokumentierten Rechnungen gestützt. Eine allgemeine Methode muss auch unbeschränkte Fälle behandeln. Das Übergewicht für Ja innerhalb der kleinen Entscheidungsmasse folgt der vorhandenen Richtung der Evidenz.",
+      "revision": "Eine allgemein gültige Brücke zwischen analytischer Nullstellenordnung und algebraischem Rang wäre gewichtiger als weitere Übereinstimmungen für einzelne Kurven."
+    },
+    "hodge": {
+      "question": "Ist auf jeder glatten projektiven komplexen Mannigfaltigkeit jede rationale Hodge-Klasse vom Typ (p,p) eine rationale Linearkombination von Klassen algebraischer Zyklen?",
+      "yes": "Ein allgemeiner Beweis der rationalen Form mit den genannten Voraussetzungen wird anerkannt.",
+      "no": "Ein Nachweis einer rationalen Hodge-Klasse auf einer zugelassenen Varietät, die sich nicht in dieser Weise darstellen lässt, wird anerkannt.",
+      "weights": {"ja": 2, "nein": 2, "offen": 96},
+      "reason": "Bekannte Spezialfälle geben einen Ausgangspunkt für Beweise. Für eine Widerlegung müsste die Unmöglichkeit der Darstellung einer Klasse bewiesen werden. Aus diesen beiden schwierigen Wegen ergibt sich im Szenario keine bevorzugte Richtung.",
+      "revision": "Eine Methode, die algebraische Zyklen für eine zuvor offene Klasse von Varietäten kontrolliert, oder ein Obstruktionsargument für einen rationalen Kandidaten würde das Urteil verschieben."
+    },
+    "navier-stokes-3d": {
+      "question": "Existiert für alle glatten, ausreichend abfallenden, divergenzfreien Anfangsdaten in R³ eine global glatte inkompressible Navier–Stokes-Lösung ohne äußere Kraft mit beschränkter Energie gemäß Clay-Teilfall A?",
+      "yes": "Die globale Existenz und Glattheit für alle in Teilfall A erlaubten Anfangsdaten wird bewiesen und anerkannt.",
+      "no": "Für mindestens ein nach Teilfall A zugelassenes Anfangsdatum wird die Nichtexistenz einer solchen globalen Lösung bewiesen und anerkannt.",
+      "weights": {"ja": 2, "nein": 2, "offen": 96},
+      "reason": "Die vollständige Aussage verlangt eine Abschätzung für alle Zeiten oder den rigorosen Nachweis, dass sie für zulässige Daten scheitert. Numerisches Verhalten und Resultate für andere Gebiete oder Kraftterme gewichten diese beiden Ausgänge hier nicht gegeneinander.",
+      "revision": "Eine uniforme Abschätzung für das volle 3D-System oder ein beweisbarer Singularitätsmechanismus ohne äußere Kraft würde eine Anpassung begründen."
+    },
+    "yang-mills": {
+      "question": "Existiert für jede kompakte einfache Eichgruppe auf R⁴ eine nichttriviale Quanten-Yang–Mills-Theorie mit positiver Massenlücke im Sinn der Clay-Problemfassung?",
+      "yes": "Die geforderte Existenz einschließlich der positiven Massenlücke für jede zugelassene Gruppe wird bewiesen und anerkannt.",
+      "no": "Die Negation der Gesamtaussage wird anerkannt, etwa durch eine zugelassene Gruppe, für die keine Theorie beide Forderungen erfüllt.",
+      "weights": {"ja": 2, "nein": 1, "offen": 97},
+      "reason": "Numerische und physikalische Hinweise sprechen für das erwartete Phänomen. Der mathematische Bau einer Theorie im Kontinuum und der Nachweis einer positiven Lücke sind eigenständige Hürden. Dies begründet einen großen offenen Anteil.",
+      "revision": "Eine rigorose Konstruktion mit Kontrolle der Lücke beim Kontinuumsübergang für eine wichtige Gruppenfamilie wäre ein Anlass zur Neubewertung."
+    },
+    "collatz": {
+      "question": "Erreicht jede positive ganze Zahl unter n ↦ n/2 bei geradem n und n ↦ 3n+1 bei ungeradem n in endlich vielen Schritten die Eins?",
+      "yes": "Ein allgemeiner Terminierungsbeweis für alle positiven Startwerte wird anerkannt.",
+      "no": "Die Existenz einer positiven Startzahl, deren Bahn die Eins nie erreicht, wird bewiesen und anerkannt. Ein rigoros ausgewiesener anderer Zyklus würde genügen.",
+      "weights": {"ja": 2, "nein": 1, "offen": 97},
+      "reason": "Der Satz für logarithmisch fast alle Startwerte liefert einem positiven Ansatz Struktur. Eine noch so kleine verbleibende Ausnahmemenge kann Gegenbeispiele enthalten. Die kleine Neigung zu Ja ist eine Annahme mit hoher Unsicherheit.",
+      "revision": "Eine neue Abschätzung für die Ausnahmemenge, die jeden Startwert erfasst, oder ein vollständig überprüfbarer weiterer Zyklus würde die Einschätzung ändern."
+    },
+    "frankl": {
+      "question": "Enthält jede endliche vereinigungsabgeschlossene Familie endlicher Mengen mit mindestens einer nichtleeren Menge ein Element, das in mindestens der Hälfte der Mengen vorkommt?",
+      "yes": "Die universelle Schranke 1/2 wird bewiesen und anerkannt.",
+      "no": "Eine endliche vereinigungsabgeschlossene Familie wird anerkannt, in der für jedes Element die Häufigkeit strikt unter 1/2 liegt.",
+      "weights": {"ja": 10, "nein": 3, "offen": 87},
+      "reason": "Neue universelle untere Schranken verbessern direkt dieselbe Größe, die der Satz fordert. Der Abstand zur Hälfte und Grenzen der bisherigen Methode bleiben erheblich. Hier wird einem vollständigen Beweis mehr Fünfjahresgewicht eingeräumt als bei Problemen mit ausschließlich endlichen Prüffenstern.",
+      "revision": "Eine nachgewiesene neue Methode oberhalb der Barriere der bisherigen Ungleichung würde das Ja-Gewicht anheben. Eine konkret geschlossene, exakt ausgezählte Familie kann das Nein-Szenario entscheiden."
+    },
+    "perfekter-quader": {
+      "question": "Gibt es einen Quader mit positiven ganzzahligen Kantenlängen und drei ganzzahligen Flächendiagonalen sowie einer ganzzahligen Raumdiagonale?",
+      "yes": "Ein Existenzbeweis wird anerkannt. Ein Tupel mit sieben positiven ganzen Zahlen und vier nachgerechneten Quadratsummen genügt.",
+      "no": "Ein vollständiger Nichtexistenzbeweis über alle positiven ganzzahligen Kantenlängen wird anerkannt.",
+      "weights": {"ja": 3, "nein": 2, "offen": 95},
+      "reason": "Ein positiver Fund ist mit vier exakten Gleichungen vergleichsweise leicht zu bestätigen. Eine erfolglose begrenzte Suche besitzt diese Asymmetrie nicht. Daraus entsteht ein kleiner Vorteil für das beobachtbare Ja-Ereignis, bei hoher Unsicherheit über beide Wege.",
+      "revision": "Eine Reduktion auf eine nachweislich vollständige und effektiv entscheidbare Kandidatenmenge würde beide Entscheidungswege erheblich verändern."
+    },
+    "labor-goldbach": {
+      "question": "Ist jede gerade ganze Zahl n ≥ 4 als Summe zweier Primzahlen darstellbar?",
+      "yes": "Die starke binäre Goldbach-Vermutung für alle geraden ganzen Zahlen ab vier wird bewiesen und anerkannt.",
+      "no": "Die Existenz einer geraden ganzen Zahl ab vier ohne solche Darstellung wird bewiesen und anerkannt.",
+      "weights": {"ja": 4, "nein": 1, "offen": 95},
+      "reason": "Umfangreiche endliche Verifikationen geben dem positiven Szenario mehr Gewicht innerhalb des kleinen Entscheidungsanteils. Für einen allgemeinen Satz ist zusätzlich ein Argument jenseits jeder endlichen Prüfschranke erforderlich.",
+      "revision": "Ein analytischer Satz für alle Zahlen oberhalb einer expliziten Schwelle, die von der exakten Verifikation erreicht wird, würde den Ja-Ausgang stark stützen."
+    }
+  }
+}

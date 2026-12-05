@@ -1,0 +1,698 @@
+[
+  {
+    "id": "hanoi-drei-staebe",
+    "title": "Wann sind die Türme von Hanoi optimal gelöst?",
+    "year": 1883,
+    "date_note": "1883 stellte Édouard Lucas das Drei-Stäbe-Rätsel vor. Der Zeitanker betrifft das Rätsel.",
+    "field": "Unterhaltungsmathematik",
+    "kind": "satz",
+    "statement": "Auf genau drei Stäben lassen sich n verschieden große Scheiben nach den Standardregeln in mindestens 2ⁿ − 1 Einzelzügen vollständig umstapeln. Diese Grenze ist für jedes n ≥ 0 erreichbar.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Tower of Hanoi · Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/TowerofHanoi.html"
+      }
+    ],
+    "assessment": "Um die größte Scheibe direkt zum Ziel zu bewegen, müssen vorher alle n − 1 kleineren auf dem Hilfsstab liegen. Danach müssen sie wieder umgestapelt werden. Ein Umweg der größten Scheibe braucht zusätzliche Züge. Das rekursive Verfahren erreicht T(0)=0 und T(n)=2T(n−1)+1, bei vier Scheiben also 15 Züge.",
+    "tags": [
+      "optimierung",
+      "rekursion",
+      "rätsel"
+    ]
+  },
+  {
+    "id": "potenzmenge-verband",
+    "title": "Schnitt und Vereinigung als Schranken",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Ordnungstheorie",
+    "kind": "satz",
+    "statement": "In der nach Inklusion geordneten Potenzmenge einer Menge S sind A ∩ B die größte untere und A ∪ B die kleinste obere Schranke zweier Teilmengen A und B.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "T. A. Alspaugh · Powersets, UC Irvine",
+        "url": "https://ics.uci.edu/~alspaugh/cls/shr/powerset.html"
+      }
+    ],
+    "assessment": "Jede gemeinsame Untermenge liegt im Schnitt. Jede gemeinsame Obermenge enthält die Vereinigung. Bei A={1,2}, B={2,3} sind die Schranken {2} und {1,2,3}, obwohl weder A noch B die andere Menge enthält.",
+    "tags": [
+      "teilordnung",
+      "supremum",
+      "infimum"
+    ]
+  },
+  {
+    "id": "quotient-kongruenz",
+    "title": "Wann kann man mit Äquivalenzklassen rechnen?",
+    "year": 1981,
+    "date_note": "Die Erstauflage des als Quelle verwendeten Lehrbuchs von Burris und Sankappanavar erschien 1981.",
+    "field": "Universelle Algebra",
+    "kind": "satz",
+    "statement": "Verträgt sich eine Äquivalenzrelation mit jeder Grundoperation einer Algebra, dann induziert jede Grundoperation eine wohldefinierte Operation auf den Äquivalenzklassen.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Burris und Sankappanavar · A Course in Universal Algebra, Kapitel II §5",
+        "url": "https://www.math.uwaterloo.ca/~snburris/htdocs/UALG/univ-algebra2012.pdf#page=49"
+      },
+      {
+        "title": "Autorenhinweise zu den Ausgaben",
+        "url": "https://www.math.uwaterloo.ca/~snburris/htdocs/ualg.html"
+      }
+    ],
+    "assessment": "Für die Restklassen modulo 3 sind Addition und Multiplikation repräsentantenunabhängig. Ersetzt man a durch a+3k und b durch b+3l, ändern sich sowohl Summe als auch Produkt um ein Vielfaches von 3. Im allgemeinen Satz ist genau diese Verträglichkeit für jede Operation zu prüfen.",
+    "tags": [
+      "quotient",
+      "kongruenz",
+      "operationen"
+    ]
+  },
+  {
+    "id": "primideal-quotient",
+    "title": "Primideale an ihrem Quotienten erkennen",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Kommutative Algebra",
+    "kind": "satz",
+    "statement": "Für einen kommutativen Ring R mit Eins und ein echtes Ideal I ist I genau dann prim, wenn R/I ein Integritätsbereich ist.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Prime Ideal · Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/PrimeIdeal.html"
+      }
+    ],
+    "assessment": "Ein Produkt im Quotienten ist genau dann null, wenn das Produkt der Repräsentanten in I liegt. In ℤ/6ℤ liefern die Restklassen von 2 und 3 zwei von null verschiedene Faktoren mit Produkt null. Darum ist (6) in ℤ kein Primideal.",
+    "tags": [
+      "ringe",
+      "primideal",
+      "nullteiler"
+    ]
+  },
+  {
+    "id": "jordan-matrixprodukt",
+    "title": "Ein kommutatives Matrixprodukt mit sichtbarer Klammerwirkung",
+    "year": 1932,
+    "date_note": "MathWorld führt Pascual Jordans Veröffentlichung zu nichtassoziativen Algebren von 1932 an.",
+    "field": "Nichtassoziative Algebra",
+    "kind": "satz",
+    "statement": "Auf den reellen quadratischen Matrizen gleicher Größe definiert A ∘ B=(AB+BA)/2 ein kommutatives Produkt mit der Jordan-Identität (A² ∘ B) ∘ A = A² ∘ (B ∘ A). Es ist im Allgemeinen nicht assoziativ.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Jordan Algebra · Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/JordanAlgebra.html"
+      }
+    ],
+    "assessment": "Setze A=diag(1,0) und B gleich der 2×2-Matrix mit einzigem Eintrag 1 an Position (1,2). Dann gilt A ∘ A=A und A ∘ B=B/2. Daher ergibt (A ∘ A) ∘ B den Wert B/2, aber A ∘ (A ∘ B) ergibt B/4.",
+    "tags": [
+      "jordan-algebra",
+      "matrizen",
+      "assoziativität"
+    ]
+  },
+  {
+    "id": "terminales-objekt",
+    "title": "Eindeutigkeit terminaler Objekte",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Kategorientheorie",
+    "kind": "satz",
+    "statement": "In jeder Kategorie sind zwei terminale Objekte durch genau einen Isomorphismus miteinander verbunden. Terminal heißt, dass von jedem Objekt genau ein Morphismus zu diesem Ziel führt.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Terminal Object · Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/TerminalObject.html"
+      }
+    ],
+    "assessment": "Für terminale T und U existieren eindeutige Pfeile f:T→U und g:U→T. Wegen der Eindeutigkeit der Endomorphismen sind gf und fg die jeweiligen Identitäten. In der Kategorie der Mengen erfüllt jede Einermenge die Voraussetzung.",
+    "tags": [
+      "universelle-eigenschaft",
+      "morphismen",
+      "isomorphismus"
+    ]
+  },
+  {
+    "id": "k-null-koerper",
+    "title": "Warum K₀ eines Körpers gleich ℤ ist",
+    "year": 2013,
+    "date_note": "2013 erschien Weibels K-book bei der AMS. Kapitel II berechnet K₀ für einen Körper.",
+    "field": "Algebraische K-Theorie",
+    "kind": "satz",
+    "statement": "Für jeden Körper F induziert die Dimension einen Gruppenisomorphismus K₀(F) ≅ ℤ. Hier wird K₀ aus endlich erzeugten projektiven F-Moduln unter direkter Summe gebildet.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Charles Weibel · The K-book, Kapitel II §2, S. 5",
+        "url": "https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.II.pdf#page=5"
+      },
+      {
+        "title": "Angaben zur Buchausgabe",
+        "url": "https://sites.math.rutgers.edu/~weibel/Kbook.html"
+      }
+    ],
+    "assessment": "Über F sind diese Moduln endlichdimensionale Vektorräume. Die Dimension klassifiziert sie bis auf Isomorphie und addiert sich bei direkter Summe. Die Gruppenvervollständigung von (ℕ₀,+) liefert ℤ. So entspricht [F³]−[F⁵] der ganzen Zahl −2.",
+    "tags": [
+      "k-theorie",
+      "vektorräume",
+      "gruppenvervollständigung"
+    ]
+  },
+  {
+    "id": "kreisgruppe-stetig",
+    "title": "Der Einheitskreis als topologische Gruppe",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Topologische Gruppen",
+    "kind": "satz",
+    "statement": "Auf S¹={z∈ℂ: |z|=1} sind Multiplikation und Inversion in der Teilraumtopologie stetig. Damit ist S¹ eine topologische Gruppe.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Robert Gardner · Topological Groups, Beispiel S¹",
+        "url": "https://faculty.etsu.edu/gardnerr/5357/notes/Munkres-22S.pdf"
+      }
+    ],
+    "assessment": "Aus |zw|=|z||w| folgt die Abgeschlossenheit unter Multiplikation. Die Umkehrabbildung ist auf S¹ die komplexe Konjugation z↦z̄. Multiplikation und Konjugation sind als Abbildungen in reellen Koordinaten stetig.",
+    "tags": [
+      "topologische-gruppen",
+      "kreisgruppe",
+      "stetigkeit"
+    ]
+  },
+  {
+    "id": "zwischenwert-nullstelle",
+    "title": "Eine Nullstelle aus einem Vorzeichenwechsel",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Reelle Analysis",
+    "kind": "satz",
+    "statement": "Ist f:[a,b]→ℝ stetig und gilt f(a)<0<f(b), dann hat f mindestens eine Nullstelle im offenen Intervall (a,b).",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Intermediate Value Theorem · Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/IntermediateValueTheorem.html"
+      }
+    ],
+    "assessment": "Für f(x)=x³−x−1 gilt f(1)=−1 und f(2)=5. Stetigkeit liefert eine Nullstelle zwischen 1 und 2. Die bloßen Randwerte genügen bei einer Sprungfunktion nicht.",
+    "tags": [
+      "stetigkeit",
+      "zwischenwertsatz",
+      "nullstellen"
+    ]
+  },
+  {
+    "id": "caratheodory-aussenmass",
+    "title": "Wie ein äußeres Maß ein Maß erzeugt",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Maßtheorie",
+    "kind": "satz",
+    "statement": "Sei μ* ein äußeres Maß auf X. Die Mengen A mit μ*(E)=μ*(E∩A)+μ*(E∖A) für alle E⊆X bilden eine σ-Algebra. Auf dieser σ-Algebra ist die Einschränkung von μ* ein vollständiges Maß.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "UC Santa Barbara · Real Analysis I, Satz 31 zur Carathéodory-Konstruktion",
+        "url": "https://web.math.ucsb.edu/~labutin/real_analysis_I.pdf#page=14"
+      }
+    ],
+    "assessment": "Das Kriterium verlangt die Zerlegung jeder Testmenge E. Für das Zählmaß auf einer endlichen Menge sind alle A messbar, weil der Schnitt mit A und der verbleibende Rest die Elemente von E disjunkt aufteilen.",
+    "tags": [
+      "maßtheorie",
+      "messbarkeit",
+      "sigma-algebra"
+    ]
+  },
+  {
+    "id": "harmonischer-kreismittelwert",
+    "title": "Der Randmittelwert bestimmt den Mittelpunkt",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Potentialtheorie",
+    "kind": "satz",
+    "statement": "Ist u auf einem offenen Gebiet in ℝ² zweimal stetig differenzierbar und dort harmonisch (Δu=0), dann stimmt für jede vollständig darin enthaltene abgeschlossene Kreisscheibe der Mittelwert von u über ihren Rand mit u im Mittelpunkt überein.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "J. McKernan · The mean value property, UC San Diego",
+        "url": "https://mathweb.ucsd.edu/~jmckerna/Teaching/19-20/Spring/120B/l_21.pdf"
+      }
+    ],
+    "assessment": "Für u(x,y)=x²−y² ist Δu=2−2=0. Auf dem Einheitskreis um den Ursprung nimmt u den Wert cos(2θ) an. Dessen Mittelwert über eine volle Umdrehung ist null, genau wie u(0,0).",
+    "tags": [
+      "laplace-gleichung",
+      "mittelwerteigenschaft",
+      "harmonische-funktionen"
+    ]
+  },
+  {
+    "id": "hartogs-punktluecke",
+    "title": "Eine isolierte Lücke in mehreren komplexen Variablen",
+    "year": 1906,
+    "date_note": "Merker und Porten datieren Hartogs’ Veröffentlichung des Fortsetzungsphänomens auf 1906. Die Karte formuliert einen Spezialfall.",
+    "field": "Mehrere komplexe Variablen",
+    "kind": "satz",
+    "statement": "Für n≥2 besitzt jede auf der punktierten offenen Einheitskugel B(0,1)∖{0} in ℂⁿ holomorphe Funktion eine eindeutige holomorphe Fortsetzung auf die ganze Kugel.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Joël Merker und Egmont Porten · A geometrical proof of the Hartogs extension theorem",
+        "url": "https://arxiv.org/abs/math/0610985"
+      }
+    ],
+    "assessment": "Das entfernte Einzelobjekt ist kompakt, sein Komplement in der Kugel zusammenhängend. Der Hartogs-Fortsetzungssatz greift hier ohne lokale Beschränktheitsannahme. In einer komplexen Variablen zeigt z↦1/z, dass die Dimensionsvoraussetzung wesentlich ist.",
+    "tags": [
+      "mehrere-komplexe-variablen",
+      "holomorphie",
+      "fortsetzung"
+    ]
+  },
+  {
+    "id": "gamma-rekursion",
+    "title": "Wie die Gammafunktion die Fakultät fortsetzt",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Spezielle Funktionen",
+    "kind": "satz",
+    "statement": "Für x>0 gilt Γ(x+1)=xΓ(x). Zusammen mit Γ(1)=1 ergibt das Γ(n+1)=n! für alle n∈ℕ₀.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "NIST Digital Library of Mathematical Functions · §5.5(i), Rekursion (5.5.1)",
+        "url": "https://dlmf.nist.gov/5.5"
+      },
+      {
+        "title": "Gamma Function · Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/GammaFunction.html"
+      }
+    ],
+    "assessment": "Im Euler-Integral Γ(x+1)=∫₀∞ tˣ e⁻ᵗ dt liefert partielle Integration die Rekursion. Für x>0 verschwindet der Randterm an beiden Grenzen. Fünf Anwendungen ergeben Γ(6)=120.",
+    "tags": [
+      "gammafunktion",
+      "fakultät",
+      "rekursion"
+    ]
+  },
+  {
+    "id": "oszillator-erstes-integral",
+    "title": "Ein erstes Integral des harmonischen Oszillators",
+    "year": 2016,
+    "date_note": "Die als Beleg verwendete Ausgabe von University Physics Volume 1 erschien 2016.",
+    "field": "Gewöhnliche Differentialgleichungen",
+    "kind": "satz",
+    "statement": "Ist ω>0 konstant und x eine reellwertige zweimal differenzierbare Lösung von x″+ω²x=0, dann ist E=(x′²+ω²x²)/2 auf dem gesamten Lösungsintervall konstant.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "OpenStax · Energy in Simple Harmonic Motion",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/15-2-energy-in-simple-harmonic-motion"
+      }
+    ],
+    "assessment": "Ableiten entlang der Lösung ergibt E′=x′(x″+ω²x)=0. Für x(0)=1, x′(0)=0 und ω=2 folgt zu jedem Zeitpunkt x′²+4x²=4. Diese Gleichung beschreibt im Phasenraum eine Ellipse.",
+    "tags": [
+      "differentialgleichungen",
+      "erhaltungsgröße",
+      "phasenraum"
+    ]
+  },
+  {
+    "id": "haar-endliche-gruppe",
+    "title": "Translationsinvariantes Mitteln auf einer endlichen Gruppe",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Harmonische Analysis auf Gruppen",
+    "kind": "satz",
+    "statement": "Auf einer endlichen Gruppe G mit diskreter Topologie ist μ(A)=|A|/|G| das eindeutige linksinvariante Wahrscheinlichkeitsmaß auf allen Teilmengen. Das Integral von f:G→ℝ ist somit der arithmetische Mittelwert ihrer Werte.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Haar Measure · Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/HaarMeasure.html"
+      },
+      {
+        "title": "E. Kowalski · Representation Theory, Kapitel 5",
+        "url": "https://people.math.ethz.ch/~kowalski/representation-theory.pdf#page=219"
+      }
+    ],
+    "assessment": "Jede Linksverschiebung permutiert G und erhält Anzahlen. Umgekehrt zwingt die Invarianz alle Einpunktmengen zum selben Gewicht. Ihre Gesamtmasse 1 ergibt je Element 1/|G|. In ℤ/4ℤ hat {0,2} daher das Maß 1/2.",
+    "tags": [
+      "haar-maß",
+      "gruppen",
+      "mittelwert"
+    ]
+  },
+  {
+    "id": "laplace-ableitungsregel",
+    "title": "Wo der Anfangswert bei der Laplace-Transformation landet",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Integraltransformationen",
+    "kind": "satz",
+    "statement": "Sei f auf [0,∞) stetig differenzierbar. Gelten |f(t)| und |f′(t)| ≤ C·exp(at) mit C>0, dann ist für reelles s>a die einseitige Laplace-Transformierte von f′ gleich s·L(f)(s)−f(0).",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "K. B. Howell · Transforms of Derivatives, §25.1",
+        "url": "https://howellkb.uah.edu/public_html/DEtext/Part4/Laplace_derivatives.pdf"
+      }
+    ],
+    "assessment": "Integration von exp(−st)f′(t) durch Teile liefert den Anfangswert mit negativem Vorzeichen. Bei f(t)=exp(2t) steht für s>2 links 2/(s−2) und rechts s/(s−2)−1.",
+    "tags": [
+      "laplace-transformation",
+      "anfangswert",
+      "ableitung"
+    ]
+  },
+  {
+    "id": "fredholm-konstanter-kern",
+    "title": "Eine Integralgleichung mit genau berechenbarer Ausnahme",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Integralgleichungen",
+    "kind": "satz",
+    "statement": "Für λ∈ℝ und stetige u:[0,1]→ℝ hat die Fredholm-Gleichung u(x)=x+λ∫₀¹u(t)dt bei λ≠1 genau eine Lösung, nämlich u(x)=x+λ/[2(1−λ)]. Bei λ=1 gibt es keine Lösung.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Fredholm Integral Equation of the Second Kind · Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/FredholmIntegralEquationoftheSecondKind.html"
+      }
+    ],
+    "assessment": "Setze c=∫₀¹u(t)dt. Integrieren der gegebenen Gleichung liefert c=1/2+λc. Für λ≠1 bestimmt das c eindeutig, und Einsetzen bestätigt die Lösung. Bei λ=1 würde 0=1/2 folgen. Die konkrete Rechnung spezialisiert den konstanten separierbaren Kern.",
+    "tags": [
+      "integralgleichung",
+      "fredholm",
+      "separierbarer-kern"
+    ]
+  },
+  {
+    "id": "hilbertraum-projektion",
+    "title": "Beste Approximation im abgeschlossenen Unterraum",
+    "year": 2002,
+    "date_note": "Die hier verwendeten Vorlesungsnotizen von A. Sengupta stammen aus dem Herbst 2002.",
+    "field": "Funktionalanalysis",
+    "kind": "satz",
+    "statement": "Ist M ein abgeschlossener linearer Unterraum eines reellen oder komplexen Hilbertraums H, dann besitzt jedes x∈H genau ein p∈M mit minimalem Abstand zu x. Dieses p ist durch x−p ⟂ M charakterisiert.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "A. Sengupta · Orthogonal projections, Math 7330, LSU",
+        "url": "https://www.math.lsu.edu/~sengupta/7330f02/7330f02projops.pdf"
+      }
+    ],
+    "assessment": "Im euklidischen ℝ² mit M={(t,t):t∈ℝ} liegt der beste Näherungspunkt für x=(2,0) bei p=(1,1). Denn (1,−1) ist orthogonal zu (1,1). Für jedes m∈M zerfällt ‖x−m‖² in ‖x−p‖²+‖p−m‖².",
+    "tags": [
+      "hilbertraum",
+      "approximation",
+      "orthogonalität"
+    ]
+  },
+  {
+    "id": "adjungierte-matrix",
+    "title": "Der adjungierte Operator in Orthonormalbasen",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Operatortheorie",
+    "kind": "satz",
+    "statement": "Sei A:ℂⁿ→ℂᵐ linear zwischen Räumen mit dem Standardskalarprodukt. In den Standardbasen ist der durch ⟨Ax,y⟩=⟨x,A*y⟩ charakterisierte adjungierte Operator die konjugiert transponierte Matrix.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Adjoint Operator · Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/AdjointOperator.html"
+      }
+    ],
+    "assessment": "Für die Zeile A=(1,i) ist A* die Spalte (1,−i)ᵀ. Bei x=(0,1) und y=1 haben beide Skalarprodukte den Wert −i, wenn das erste Argument konjugiert-linear ist. Die Transposition allein gäbe hier das falsche Vorzeichen.",
+    "tags": [
+      "adjungiert",
+      "skalarprodukt",
+      "operatoren"
+    ]
+  },
+  {
+    "id": "topologie-zweipunktraum",
+    "title": "Offene Mengen mit einem Zweipunktraum erkennen",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Allgemeine Topologie",
+    "kind": "satz",
+    "statement": "Sei S={0,1} mit den offenen Mengen ∅, {1}, S. Für jeden topologischen Raum X ist die charakteristische Funktion χᵤ:X→S genau dann stetig, wenn U⊆X offen ist. Dabei hat χᵤ auf U den Wert 1.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Topological Space · Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/TopologicalSpace.html"
+      },
+      {
+        "title": "J. P. May · Finite Spaces, University of Chicago",
+        "url": "https://math.uchicago.edu/~may/REU2024/FiniteSpaces24.pdf"
+      }
+    ],
+    "assessment": "Die drei Urbilder der offenen Mengen in S lauten ∅, U und X. Stetigkeit verlangt, dass alle drei offen sind. Die ersten und letzten Bedingungen gehören zu den Topologieaxiomen, sodass genau die mittlere Bedingung übrig bleibt.",
+    "tags": [
+      "topologie",
+      "stetigkeit",
+      "offene-mengen"
+    ]
+  },
+  {
+    "id": "stokes-formen",
+    "title": "Vom Integral über den Rand zum Integral über die Fläche",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Differentialformen auf Mannigfaltigkeiten",
+    "kind": "satz",
+    "statement": "Für eine glatte orientierte kompakte n-dimensionale Mannigfaltigkeit M mit Rand und eine glatte (n−1)-Form ω auf M gilt ∫_M dω = ∫_∂M ω mit der induzierten Randorientierung.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "L. Sadun · Notes on Differential Forms, Part 2: Stokes’ Theorem",
+        "url": "https://web.ma.utexas.edu/users/sadun/S16/M382D/forms2.pdf"
+      }
+    ],
+    "assessment": "Auf der standardorientierten Einheitskreisscheibe ist d(x dy)=dx∧dy. Das Flächenintegral ergibt π. Auf dem positiv orientierten Rand wird x dy zu cos²(t)dt, und das Randintegral von 0 bis 2π ergibt ebenfalls π.",
+    "tags": [
+      "stokes",
+      "randorientierung",
+      "differentialformen"
+    ]
+  },
+  {
+    "id": "uniaxiale-dehnung",
+    "title": "Dehnung eines geraden Stabes unter Zug",
+    "year": 2016,
+    "date_note": "Die benutzte Ausgabe von University Physics Volume 1 erschien 2016.",
+    "field": "Elastizitätstheorie",
+    "kind": "modell",
+    "statement": "Im eindimensionalen linear-elastischen Modell eines homogenen geraden Stabes mit Ausgangslänge L, konstantem Querschnitt A und Elastizitätsmodul E>0 gilt bei gleichmäßigem axialem Zug F die Verlängerung ΔL=FL/(EA). Vorausgesetzt sind kleine Dehnungen und der lineare Materialbereich.",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "OpenStax · Stress, Strain, and Elastic Modulus",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+      }
+    ],
+    "assessment": "Es gelten die technische Spannung σ=F/A, die Dehnung ε=ΔL/L und das lineare Stoffgesetz σ=Eε. Mit F=100 N, L=1 m, A=10⁻⁴ m² und E=2·10¹¹ Pa ergibt sich ΔL=5·10⁻⁶ m. Außerhalb des Modellbereichs müsste das Stoffgesetz neu bestimmt werden.",
+    "tags": [
+      "spannung",
+      "dehnung",
+      "elastizitätsmodul"
+    ]
+  },
+  {
+    "id": "snellius-brechung",
+    "title": "Brechung an einer ebenen Grenzfläche",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Geometrische Optik",
+    "kind": "modell",
+    "statement": "Für einen gebrochenen Lichtstrahl zwischen zwei ruhenden, homogenen und isotropen Medien mit positiven Brechungsindizes n₁,n₂ gilt in der geometrischen Optik n₁ sin θ₁=n₂ sin θ₂. Beide Winkel werden zur Flächennormalen gemessen.",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Fermat's Principle · Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/FermatsPrinciple.html"
+      },
+      {
+        "title": "OpenStax · The Law of Refraction",
+        "url": "https://openstax.org/books/college-physics-ap-courses/pages/25-3-the-law-of-refraction"
+      }
+    ],
+    "assessment": "Die Laufzeit ist die Summe der beiden Weglängen, jeweils gewichtet mit nᵢ/c. Stationarität bei Variation des Durchtrittspunkts ergibt das Winkelgesetz. Bei n₁=1, n₂=1,5 und θ₁=30° folgt sin θ₂=1/3 und damit θ₂≈19,47°.",
+    "tags": [
+      "optik",
+      "brechung",
+      "fermat-prinzip"
+    ]
+  },
+  {
+    "id": "lorentz-intervall",
+    "title": "Invariantes Intervall bei einem Lorentz-Boost",
+    "year": 2016,
+    "date_note": "Die zitierte Ausgabe von University Physics Volume 3 erschien 2016.",
+    "field": "Spezielle Relativitätstheorie",
+    "kind": "satz",
+    "statement": "Für einen Boost mit |v|<c in x-Richtung, β=v/c und γ=(1−β²)⁻¹ᐟ² gilt zwischen zwei Ereignissen cΔt′=γ(cΔt−βΔx) und Δx′=γ(Δx−βcΔt). Damit bleibt (cΔt)²−(Δx)² invariant.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "OpenStax · The Lorentz Transformation",
+        "url": "https://openstax.org/books/university-physics-volume-3/pages/5-5-the-lorentz-transformation"
+      }
+    ],
+    "assessment": "Mit β=3/5, cΔt=5 m und Δx=3 m ergibt sich γ=5/4, also cΔt′=4 m und Δx′=0. Beide Rechnungen liefern 16 m². Die Aussage verwendet inertiale Koordinaten in flacher Raumzeit. Die unveränderten transversalen Koordinaten können ergänzt werden.",
+    "tags": [
+      "relativität",
+      "lorentz-transformation",
+      "invariante"
+    ]
+  },
+  {
+    "id": "doppelstern-gesamtmasse",
+    "title": "Wie Umlaufzeit und Bahngröße eine Gesamtmasse ergeben",
+    "year": 2022,
+    "date_note": "Die zweite Auflage des hier verwendeten OpenStax-Lehrbuchs Astronomy erschien 2022.",
+    "field": "Stellare Astronomie",
+    "kind": "modell",
+    "statement": "Für die gebundene relative Keplerbahn zweier isolierter Newtonscher Punktmassen gilt M₁+M₂=4π²a³/(G P²). Dabei ist a die große Halbachse der relativen Bahn und P ihre Umlaufzeit.",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "OpenStax · Measuring Stellar Masses",
+        "url": "https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses"
+      }
+    ],
+    "assessment": "Die zwei Umläufe um den Schwerpunkt ergeben a=a₁+a₂. Eine Bahnperiode und eine absolute, um Projektionseffekte korrigierte Bahngröße bestimmen so die Gesamtmasse. Für die Aufteilung auf beide Sterne ist weitere Information wie das Verhältnis ihrer Bahngrößen nötig.",
+    "tags": [
+      "doppelsterne",
+      "bahnbestimmung",
+      "massenbestimmung"
+    ]
+  },
+  {
+    "id": "gezeiten-abstandsgradient",
+    "title": "Warum der Gezeiteneffekt mit der dritten Potenz abnimmt",
+    "year": 2026,
+    "date_note": "2026 ist das Erfassungsjahr der Lehrkarte. Eine historische Erstveröffentlichung wird hier nicht datiert.",
+    "field": "Mathematische Geophysik",
+    "kind": "modell",
+    "statement": "Eine äußere Newtonsche Punktmasse M erzeugt auf der Verbindungslinie zwischen Erdmittelpunkt und Quelle für einen kleinen Versatz r zur Quelle (0<r≪R) den führenden Unterschied Δg≈2GMr/R³, wobei R der Abstand des Bezugspunkts ist.",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "NOAA National Ocean Service · What Causes Tides?",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+      }
+    ],
+    "assessment": "Genau lautet die Differenz GM[(R−r)⁻²−R⁻²]. Die lineare Entwicklung in r/R liefert den Faktor 2 und die inverse dritte Potenz. Die Angabe beschreibt den lokalen axialen Beschleunigungsunterschied. Eine Wasserhöhe an einer Küste verlangt zusätzlich ein dynamisches Modell des Meeres.",
+    "tags": [
+      "gezeiten",
+      "geophysik",
+      "gradient"
+    ]
+  },
+  {
+    "id": "minimax-muenzspiel",
+    "title": "Warum Mischen im Nullsummenspiel einen Wert sichert",
+    "year": 1928,
+    "date_note": "1928 veröffentlichte John von Neumann den Minimaxsatz für endliche Zweipersonen-Nullsummenspiele.",
+    "field": "Spieltheorie",
+    "kind": "satz",
+    "statement": "Für jede endliche reelle Auszahlungsmatrix A gilt maxₚ min_q pᵀAq = min_q maxₚ pᵀAq, wenn beide Spieler unabhängig über die Wahrscheinlichkeitsverteilungen ihrer reinen Strategien wählen.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Minimax Theorem · Wolfram MathWorld",
+        "url": "https://mathworld.wolfram.com/MinimaxTheorem.html"
+      }
+    ],
+    "assessment": "Für A mit Zeilen (1,−1) und (−1,1) garantiert jeder Spieler bei eigener Gleichverteilung den Erwartungswert null gegen jede gegnerische Verteilung. Damit hat dieses Spiel den Wert null. Ein einzelnes realisiertes Spiel zahlt weiterhin +1 oder −1 aus.",
+    "tags": [
+      "minimax",
+      "nullsummenspiel",
+      "gemischte-strategien"
+    ]
+  },
+  {
+    "id": "steigung-diagnose",
+    "title": "Eine Begründung zur Steigung diagnostisch auswerten",
+    "year": 2016,
+    "date_note": "2016 ist das Veröffentlichungsdatum der verlinkten vollständigen Unterrichtseinheit in der aufgeführten Dateifassung vom 28. Januar.",
+    "field": "Mathematikdidaktik",
+    "kind": "verfahren",
+    "statement": "Bei einem Graphen der Entfernung von einem festen Ort gegen die Zeit lassen sich Graphenhöhe und Änderungsrate gezielt auseinanderhalten. Eine formative Aufgabe lässt beide Größen benennen und die Entscheidung anhand zweier Zeitpunkte begründen.",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Mathematics Assessment Project · Interpreting Distance–Time Graphs",
+        "url": "https://www.map.mathshell.org/lessons.php?collection=8&unit=8225"
+      }
+    ],
+    "assessment": "Eigenes Beispiel für geradlinige Bewegung vom Bezugspunkt weg: A steigt in 4 s linear von 6 m auf 14 m, B von 0 m auf 12 m. A bleibt im Intervall weiter entfernt, B bewegt sich mit 3 statt 2 m/s schneller. Bewertet wird, ob die Begründung Differenzenquotienten mit Einheiten verwendet. Die Shell-Centre-Einheit belegt das Unterrichtsverfahren. Eine Lernwirkung in dieser Gruppe wurde nicht erhoben.",
+    "tags": [
+      "fachdidaktik",
+      "formative-diagnostik",
+      "steigung"
+    ]
+  }
+]

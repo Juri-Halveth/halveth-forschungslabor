@@ -1,0 +1,535 @@
+[
+  {
+    "id": "labor-bezout",
+    "check": "bezout",
+    "title": "Zwei Koeffizienten als ggT-Zertifikat",
+    "year": 2026,
+    "date_note": "2026 bezeichnet die Erstellung dieses lokalen Rechenbeispiels.",
+    "field": "Zahlentheorie",
+    "kind": "verfahren",
+    "statement": "Für nichtnegative ganze a,b mit a+b>0 liefert der erweiterte euklidische Algorithmus x,y mit ax+by=ggT(a,b).",
+    "status": "konstruktiv",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "CP-Algorithms · Extended Euclidean Algorithm",
+        "url": "https://cp-algorithms.com/algebra/extended-euclid-algorithm.html"
+      }
+    ],
+    "assessment": "Jede Restbildung bewahrt zwei ganzzahlige Linearkombinationen. Die Nachrechnung prüft diese Invariante in der Schleife und den Endwert gegen die Standardbibliothek.",
+    "tags": [
+      "ggt",
+      "invariante",
+      "zertifikat",
+      "korrektheit"
+    ]
+  },
+  {
+    "id": "labor-crt",
+    "check": "crt",
+    "title": "105 Restklassen eindeutig adressieren",
+    "year": 2026,
+    "date_note": "2026 bezeichnet die Erstellung dieses lokalen Rechenbeispiels.",
+    "field": "Zahlentheorie",
+    "kind": "satz",
+    "statement": "Für paarweise teilerfremde positive Moduln bestimmt jedes Tupel von Restklassen genau eine Restklasse modulo ihrem Produkt.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Chinese Remainder Theorem",
+        "url": "https://mathworld.wolfram.com/ChineseRemainderTheorem.html"
+      }
+    ],
+    "assessment": "Die lokale Kodierung für 3, 5 und 7 läuft auf dem vollständigen Definitionsbereich vorwärts und rückwärts. Die Quelle beschreibt eine Implementierung in der Wolfram Language.",
+    "tags": [
+      "kongruenz",
+      "roundtrip",
+      "bijektion",
+      "algorithmen"
+    ]
+  },
+  {
+    "id": "labor-fermat",
+    "check": "fermat",
+    "title": "Ein Teiler entscheidet die Fermat-Primzahlbehauptung",
+    "year": 1732,
+    "date_note": "Euler fand 1732 einen Teiler der fünften Fermat-Zahl. Das Jahr bezeichnet die Widerlegung.",
+    "field": "Zahlentheorie",
+    "kind": "gegenbeispiel",
+    "statement": "Behauptung: Für jedes n≥0 ist 2^(2^n)+1 prim.",
+    "status": "widerlegt",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Fermat Number",
+        "url": "https://mathworld.wolfram.com/FermatNumber.html"
+      },
+      {
+        "title": "Leonhard Euler · Originalarbeit E026, archiviert von der University of the Pacific",
+        "url": "https://scholarlycommons.pacific.edu/euler-works/26/"
+      }
+    ],
+    "assessment": "Die Division durch 641 liefert für n=5 einen ganzzahligen zweiten Faktor größer als eins. Dieses einzelne Zertifikat entscheidet den universellen Satz.",
+    "tags": [
+      "universalaussage",
+      "primzahl",
+      "falsifikation"
+    ]
+  },
+  {
+    "id": "labor-pascal",
+    "check": "pascal",
+    "title": "Binomischer Lehrsatz aus dem Pascal-Dreieck",
+    "year": 1665,
+    "date_note": "Die Jahreszahl bezeichnet Pascals postum erschienene Darstellung. Frühere Spezialfälle und Traditionen sind älter.",
+    "field": "Kombinatorik",
+    "kind": "satz",
+    "statement": "Für n≥0 und ganze a,b gilt (a+b)^n = Σₖ C(n,k) a^(n−k)b^k.",
+    "status": "bewiesen",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Binomial Theorem",
+        "url": "https://mathworld.wolfram.com/BinomialTheorem.html"
+      }
+    ],
+    "assessment": "Die Nachrechnung gewinnt Koeffizienten nur aus der vorigen Zeile und vergleicht die Summe mit direktem Potenzieren für 637 Parameterkombinationen.",
+    "tags": [
+      "polynome",
+      "zählen",
+      "rekursion"
+    ]
+  },
+  {
+    "id": "labor-burnside",
+    "check": "burnside",
+    "title": "Binäre Halsketten unter Drehungen",
+    "year": 2026,
+    "date_note": "2026 bezeichnet die Erstellung dieses lokalen Rechenbeispiels.",
+    "field": "Gruppentheorie",
+    "kind": "satz",
+    "statement": "Bei einer endlichen Gruppe, die auf einer endlichen Menge wirkt, ist die Zahl der Bahnen der Mittelwert der Fixpunktzahlen ihrer Gruppenelemente.",
+    "status": "bewiesen",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "CP-Algorithms · Burnside's lemma / Pólya enumeration theorem",
+        "url": "https://cp-algorithms.com/combinatorics/burnside.html"
+      }
+    ],
+    "assessment": "Jedes Achtbitwort erhält seine lexikographisch kleinste Drehung als Repräsentant. Unabhängig davon summiert das Labor die Fixpunkte aller acht Rotationen.",
+    "tags": [
+      "symmetrie",
+      "äquivalenz",
+      "bahnen"
+    ]
+  },
+  {
+    "id": "labor-catalan",
+    "check": "catalan",
+    "title": "Klammern zählen mit der Präfixbedingung",
+    "year": 2026,
+    "date_note": "2026 bezeichnet die Erstellung dieses lokalen Rechenbeispiels.",
+    "field": "Kombinatorik",
+    "kind": "satz",
+    "statement": "Wohlgeformte Wörter aus n Paaren einer einzigen Klammersorte sind durch C(2n,n)/(n+1) gezählt.",
+    "status": "bewiesen",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Catalan Number",
+        "url": "https://mathworld.wolfram.com/CatalanNumber.html"
+      }
+    ],
+    "assessment": "Die eigene Erzeugung verwirft Wörter beim ersten negativen Präfix und zählt die verbleibenden Wörter mit Endsaldo null. Der Vergleich umfasst auch das leere Wort.",
+    "tags": [
+      "parser",
+      "klammern",
+      "präfix",
+      "invariante"
+    ]
+  },
+  {
+    "id": "labor-cayley",
+    "check": "cayley",
+    "title": "Das eigene Polynom einer 2×2-Matrix",
+    "year": 1858,
+    "date_note": "Cayleys Arbeit von 1858 überprüfte die Identität in kleinen Dimensionen. Das Jahr datiert diese Arbeit.",
+    "field": "Lineare Algebra",
+    "kind": "satz",
+    "statement": "Eine quadratische Matrix über einem Körper erfüllt ihr charakteristisches Polynom. Für 2×2 lautet es t²−Spur(A)t+det(A).",
+    "status": "bewiesen",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Cayley-Hamilton Theorem",
+        "url": "https://mathworld.wolfram.com/Cayley-HamiltonTheorem.html"
+      }
+    ],
+    "assessment": "In 625 ganzzahligen Matrizen prüft der Code alle Einträge des Residuums exakt. Die allgemeine Behauptung reicht über die hier geprüfte Dimension hinaus.",
+    "tags": [
+      "matrix",
+      "polynome",
+      "residual"
+    ]
+  },
+  {
+    "id": "labor-trees",
+    "check": "trees",
+    "title": "Spannbäume einmal zählen, einmal per Determinante",
+    "year": 1847,
+    "date_note": "1847 bezeichnet Kirchhoffs Matrix-Baum-Satz.",
+    "field": "Graphentheorie",
+    "kind": "satz",
+    "statement": "Die Zahl der Spannbäume eines endlichen verbundenen ungerichteten einfachen Graphen ist ein Hauptkofaktor seiner Laplacematrix.",
+    "status": "bewiesen",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "CP-Algorithms · Kirchhoff's matrix tree theorem",
+        "url": "https://cp-algorithms.com/graph/kirchhoff-theorem.html"
+      }
+    ],
+    "assessment": "Der Vergleich mit vollständiger Teilmengenaufzählung umfasst alle 64 Graphen auf vier markierten Knoten. Für unzusammenhängende Graphen liefern beide Wege null.",
+    "tags": [
+      "konnektivität",
+      "matrix",
+      "graphen",
+      "zählen"
+    ]
+  },
+  {
+    "id": "labor-paths",
+    "check": "paths",
+    "title": "Kürzeste Wege gegen vollständige Wegauswahl",
+    "year": 1959,
+    "date_note": "Dijkstras Veröffentlichung über Graphenprobleme erschien 1959.",
+    "field": "Algorithmen",
+    "kind": "verfahren",
+    "statement": "Dijkstras Verfahren liefert von einem Startknoten kürzeste Wege in endlichen Graphen mit nichtnegativen Kantengewichten.",
+    "status": "konstruktiv",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "CP-Algorithms · Dijkstra – shortest paths",
+        "url": "https://cp-algorithms.com/graph/dijkstra.html"
+      },
+      {
+        "title": "E. W. Dijkstra · A note on two problems in connexion with graphs (1959)",
+        "url": "https://link.springer.com/article/10.1007/BF01386390"
+      }
+    ],
+    "assessment": "Das Labor vergleicht an allen Graphen des gewählten Drei-Knoten-Modells die berechneten Distanzen mit einer unabhängigen Auswahl aller einfachen Wege. Unerreichbare Ziele bleiben unendlich.",
+    "tags": [
+      "routen",
+      "graphen",
+      "korrektheit",
+      "invariante"
+    ]
+  },
+  {
+    "id": "labor-lagrange",
+    "check": "lagrange",
+    "title": "Ein kubisches Polynom aus vier Punkten zurückgewinnen",
+    "year": 1779,
+    "date_note": "Waring veröffentlichte die Formel 1779. Lagranges Darstellung erschien 1795.",
+    "field": "Numerische Mathematik",
+    "kind": "verfahren",
+    "statement": "An n+1 paarweise verschiedenen rationalen Stellen gibt es zu gegebenen rationalen Werten genau ein interpolierendes Polynom vom Grad höchstens n.",
+    "status": "konstruktiv",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Lagrange Interpolating Polynomial",
+        "url": "https://mathworld.wolfram.com/LagrangeInterpolatingPolynomial.html"
+      }
+    ],
+    "assessment": "Exakte Brüche bilden die vier Basispolynome. 21 Auswertungen prüfen die Rekonstruktion auch zwischen und außerhalb der Stützstellen.",
+    "tags": [
+      "interpolation",
+      "rekonstruktion",
+      "brüche"
+    ]
+  },
+  {
+    "id": "labor-simpson",
+    "check": "simpson",
+    "title": "Die Genauigkeitsgrenze einer Quadraturregel",
+    "year": 1743,
+    "date_note": "Jahresanker ist Simpsons gedruckte Behandlung von 1743. Frühere verwandte Regeln sind bekannt.",
+    "field": "Numerische Mathematik",
+    "kind": "satz",
+    "statement": "Die Simpson-Regel mit beiden Intervallenden und Mittelpunkt integriert Polynome bis Grad drei exakt.",
+    "status": "bewiesen",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Simpson's Rule",
+        "url": "https://mathworld.wolfram.com/SimpsonsRule.html"
+      }
+    ],
+    "assessment": "Der Test bestimmt das Residuum der vier Basisfunktionen 1,x,x²,x³ und einer Quartik. Linearität liefert auf diesem Intervall die Aussage für alle Linearkombinationen der vier Monome.",
+    "tags": [
+      "quadratur",
+      "integration",
+      "grenzfall"
+    ]
+  },
+  {
+    "id": "labor-bayes",
+    "check": "bayes",
+    "title": "Bedingte Wahrscheinlichkeit über vollständige Würfelzählung",
+    "year": 1763,
+    "date_note": "Jahresanker ist die von Richard Price mitgeteilte Arbeit von Thomas Bayes von 1763.",
+    "field": "Wahrscheinlichkeit",
+    "kind": "satz",
+    "statement": "Für Ereignisse A,B positiver Wahrscheinlichkeit ist P(A|B) = P(B|A)P(A)/P(B).",
+    "status": "bewiesen",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Bayes' Theorem",
+        "url": "https://mathworld.wolfram.com/BayesTheorem.html"
+      }
+    ],
+    "assessment": "Unter den zehn geordneten Würfelergebnissen mit Summe mindestens neun beginnen vier mit einer Sechs. Derselbe Bruch ergibt sich durch Einsetzen von Prior und Likelihood.",
+    "tags": [
+      "zählraum",
+      "bedingung",
+      "maß"
+    ]
+  },
+  {
+    "id": "labor-markov",
+    "check": "markov",
+    "title": "Stationäres Maß eines Zweizustandsprozesses",
+    "year": 2026,
+    "date_note": "2026 bezeichnet die Erstellung dieses lokalen Rechenbeispiels.",
+    "field": "Stochastik",
+    "kind": "modell",
+    "statement": "Für die Zeilenmatrix ((2/3,1/3),(1/2,1/2)) ist (3/5,2/5) eine stationäre Verteilung.",
+    "status": "bewiesen",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Stationary Distribution",
+        "url": "https://mathworld.wolfram.com/StationaryDistribution.html"
+      }
+    ],
+    "assessment": "Direkte rationale Multiplikation entscheidet die Fixpunktgleichung dieses Modells. Zusätzlich vergleicht das Labor zwölf Schritte ab Zustand (1,0) mit dem Kontraktionsfaktor 1/6.",
+    "tags": [
+      "fixpunkt",
+      "invariant",
+      "matrix",
+      "probabilistisch"
+    ]
+  },
+  {
+    "id": "labor-hamming",
+    "check": "hamming",
+    "title": "Jedes Ein-Bit-Fehlermuster im Hamming-Code",
+    "year": 1950,
+    "date_note": "Hammings Artikel über Fehlererkennung und Fehlerkorrektur erschien 1950.",
+    "field": "Codierungstheorie",
+    "kind": "verfahren",
+    "statement": "Im binären Hamming-(7,4)-Code rekonstruiert das Syndrom bei höchstens einem gekippten Bit das gesendete Wort eindeutig.",
+    "status": "konstruktiv",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Hamming Code",
+        "url": "https://mathworld.wolfram.com/HammingCode.html"
+      },
+      {
+        "title": "R. W. Hamming · Error Detecting and Error Correcting Codes (1950), Yale-Kopie",
+        "url": "https://zoo.cs.yale.edu/classes/cs323/doc/Hamming.pdf"
+      }
+    ],
+    "assessment": "Die Paritätsprüfmatrix verwendet die sieben verschiedenen von null verschiedenen Drei-Bit-Spalten. Alle 128 Empfangswörter werden mit ihrem Ursprung verglichen.",
+    "tags": [
+      "fehlerkorrektur",
+      "integrität",
+      "syndrom"
+    ]
+  },
+  {
+    "id": "labor-lower-bound",
+    "check": "lower_bound",
+    "title": "Schleifeninvariante der binären Einfügesuche",
+    "year": 2026,
+    "date_note": "2026 bezeichnet die Erstellung dieses lokalen Rechenbeispiels.",
+    "field": "Programmverifikation",
+    "kind": "verfahren",
+    "statement": "In einer sortierten endlichen Ganzzahlfolge liefert die linke Einfügesuche den ersten Index mit Wert ≥ Ziel oder die Länge der Folge.",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "Python-Dokumentation · bisect_left und seine Partitionsgarantie",
+        "url": "https://docs.python.org/3/library/bisect.html"
+      }
+    ],
+    "assessment": "Die eigene Implementierung prüft nach jedem Schritt die bereits entschiedenen Seiten. Als Vergleich dient die Anzahl aller kleineren Elemente. Die Python-Bibliothek dokumentiert dieselbe Spezifikation.",
+    "tags": [
+      "suche",
+      "korrektheit",
+      "index",
+      "duplikate"
+    ]
+  },
+  {
+    "id": "labor-mobius",
+    "check": "mobius",
+    "title": "Teilersummen mit der Möbiusfunktion umkehren",
+    "year": 2026,
+    "date_note": "2026 bezeichnet die Erstellung dieses lokalen Rechenbeispiels.",
+    "field": "Zahlentheorie",
+    "kind": "satz",
+    "statement": "Aus g(n)=Σ(d|n)f(d) folgt f(n)=Σ(d|n)μ(d)g(n/d) für arithmetische Funktionen.",
+    "status": "bewiesen",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Möbius Inversion Formula",
+        "url": "https://mathworld.wolfram.com/MoebiusInversionFormula.html"
+      }
+    ],
+    "assessment": "Die Möbiusfunktion entsteht im Labor per Ganzzahlzerlegung. Die Inversion rekonstruiert 120 Werte einer vorgegebenen quadratischen Funktion.",
+    "tags": [
+      "teiler",
+      "inversion",
+      "rückrechnung"
+    ]
+  },
+  {
+    "id": "labor-inclusion",
+    "check": "inclusion",
+    "title": "Überschneidungen dreier Ereignismengen richtig zählen",
+    "year": 2026,
+    "date_note": "2026 bezeichnet die Erstellung dieses lokalen Rechenbeispiels.",
+    "field": "Mengentheorie",
+    "kind": "satz",
+    "statement": "Für endliche Mengen A,B,C ergibt sich die Vereinigungsgröße aus der Summe der Größen minus der drei paarweisen Schnittgrößen plus der dreifachen Schnittgröße.",
+    "status": "bewiesen",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Inclusion-Exclusion Principle",
+        "url": "https://mathworld.wolfram.com/Inclusion-ExclusionPrinciple.html"
+      }
+    ],
+    "assessment": "Direkte Vereinigungsbildung und alternierende Schnittsumme stimmen auf allen 512 geordneten Tripeln aus einer dreielementigen Grundmenge überein.",
+    "tags": [
+      "vereinigung",
+      "korrelation",
+      "doppeltzählung"
+    ]
+  },
+  {
+    "id": "labor-simplex",
+    "check": "simplex",
+    "title": "Der Rand eines vierdimensionalen Simplex",
+    "year": 2026,
+    "date_note": "2026 bezeichnet die Erstellung dieses lokalen Rechenbeispiels.",
+    "field": "Topologie",
+    "kind": "modell",
+    "statement": "Der Rand des 4-Simplex hat fünf Ecken, zehn Kanten, zehn Dreiecke und fünf Tetraeder. Seine Euler-Charakteristik ist null.",
+    "status": "bewiesen",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Simplex",
+        "url": "https://mathworld.wolfram.com/Simplex.html"
+      },
+      {
+        "title": "MathWorld · Euler Characteristic",
+        "url": "https://mathworld.wolfram.com/EulerCharacteristic.html"
+      }
+    ],
+    "assessment": "Aus den fünf Tetraedern erzeugt der Code alle Randflächen und entfernt identische Mengen. Die alternierende Summe zählt den dreidimensionalen Rand des vierdimensionalen Körpers.",
+    "tags": [
+      "4d",
+      "topologie",
+      "dimension",
+      "kombinatorik"
+    ]
+  },
+  {
+    "id": "labor-goldbach",
+    "check": "goldbach",
+    "title": "Zwei Primzahlen für jede gerade Zahl im Prüffenster",
+    "year": 1742,
+    "date_note": "Briefwechsel Goldbach/Euler 1742. Der Datensatz verwendet die heutige binäre Form und heutige Primzahldefinition.",
+    "field": "Zahlentheorie",
+    "kind": "vermutung",
+    "statement": "Jede gerade ganze Zahl n≥4 ist Summe zweier Primzahlen.",
+    "status": "offen",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Goldbach Conjecture",
+        "url": "https://mathworld.wolfram.com/GoldbachConjecture.html"
+      },
+      {
+        "title": "Oliveira e Silva, Herzog, Pardi · Rechenprüfung bis 4·10¹⁸, Autorenseite",
+        "url": "https://sweet.ua.pt/tos/bib/4.12.html"
+      }
+    ],
+    "assessment": "Ein Sieb und vollständige Kandidatensuche liefern Zeugen für 999 Zahlen bis 2000. Für die unbegrenzte Aussage und den Zeitpunkt eines Beweises bleibt die Prognose offen.",
+    "tags": [
+      "primzahlen",
+      "zeuge",
+      "offene-frage",
+      "endlichkeit"
+    ]
+  },
+  {
+    "id": "labor-collatz",
+    "check": "collatz",
+    "title": "Wie lange dauert der Weg bis eins?",
+    "year": 1985,
+    "date_note": "Jahresanker ist die Übersicht von Jeffrey Lagarias (1985). Das ursprüngliche Entstehungsjahr der Vermutung ist unsicher.",
+    "field": "Diskrete Dynamik",
+    "kind": "vermutung",
+    "statement": "Wiederholtes Halbieren gerader n und Ersetzen ungerader n durch 3n+1 erreicht für jeden positiven ganzzahligen Startwert die 1.",
+    "status": "offen",
+    "usage": "experimentell",
+    "deployment": "lokal",
+    "sources": [
+      {
+        "title": "MathWorld · Collatz Conjecture",
+        "url": "https://mathworld.wolfram.com/CollatzConjecture.html"
+      },
+      {
+        "title": "Terence Tao · Almost all orbits of the Collatz map attain almost bounded values",
+        "url": "https://arxiv.org/abs/1909.03562"
+      }
+    ],
+    "assessment": "Der Code verfolgt jede Bahn einzeln innerhalb des Schrittbudgets. Alle im Prüffenster ankommenden Bahnen ergeben eine endliche Beobachtung. Eine Wahrscheinlichkeit für einen allgemeinen Beweis ist daraus nicht kalibriert.",
+    "tags": [
+      "iteration",
+      "terminierung",
+      "offene-frage"
+    ]
+  }
+]

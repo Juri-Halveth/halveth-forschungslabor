@@ -1,0 +1,13 @@
+{
+  "book": "nf",
+  "source_sha256": "4e2bf13a036cba979978066732961b4eadbcd5d2031076611deb9640e53d9a6a",
+  "verifier_sha256": "a1586636b9f3b8378932e129a1a8299dab8ad39098eca22480583947d1f644b8",
+  "corpus_commit": "3f271aac00841cabae13940d753ef96671bc7c48",
+  "verifier_commit": "63a2aa3815cd5bf67892dbfc7f2048cbb177524c",
+  "python": "3.14.6",
+  "checked": 5976,
+  "run_seconds": 1.116,
+  "negative_control": "rejected",
+  "completed": "2026-12-05T10:01:34.920948+00:00",
+  "result": "passed"
+}

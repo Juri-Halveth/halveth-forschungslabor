@@ -1,0 +1,781 @@
+[
+  {
+    "id": "riemann",
+    "title": "Riemannsche Vermutung",
+    "year": 1859,
+    "date_note": "Riemanns Abhandlung zur Primzahlverteilung erschien 1859.",
+    "field": "Analytische Zahlentheorie",
+    "kind": "vermutung",
+    "statement": "Jede nichttriviale Nullstelle der Riemannschen Zetafunktion hat Realteil 1/2.",
+    "status": "offen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Clay Mathematics Institute · Riemann Hypothesis",
+        "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+      }
+    ],
+    "assessment": "Die publizierte Problemfassung und numerische Tests stützen die Einordnung als aktive Forschungsfrage. Endlich viele Nullstellen lassen den Rest des unbeschränkten Streifens offen.",
+    "tags": [
+      "zeta",
+      "primzahlen",
+      "komplexe-analysis"
+    ]
+  },
+  {
+    "id": "poincare",
+    "title": "Poincaré-Vermutung in Dimension drei",
+    "year": 1904,
+    "date_note": "1904 formulierte Poincaré die Frage. Der Millennium-Preis für Perelmans Lösung wurde 2010 bekanntgegeben.",
+    "field": "Topologie",
+    "kind": "satz",
+    "statement": "Jede geschlossene, einfach zusammenhängende dreidimensionale Mannigfaltigkeit ist homöomorph zur 3-Sphäre.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Clay Mathematics Institute · Poincaré Conjecture",
+        "url": "https://www.claymath.org/millennium/poincare-conjecture/"
+      },
+      {
+        "title": "Clay · Preisentscheidung 2010",
+        "url": "https://www.claymath.org/wp-content/uploads/2022/06/Poincare-press-release.pdf"
+      }
+    ],
+    "assessment": "Clay führt die Frage nach Perelmans Arbeiten zum Ricci-Fluss als gelöst. Die drei Voraussetzungen grenzen die Aussage ab.",
+    "tags": [
+      "mannigfaltigkeit",
+      "ricci-fluss",
+      "geometrie"
+    ]
+  },
+  {
+    "id": "metropolis",
+    "title": "Metropolis-Verfahren",
+    "year": 1953,
+    "date_note": "Der in Los Alamos erstellte Bericht erschien 1953.",
+    "field": "Stochastik",
+    "kind": "verfahren",
+    "statement": "Bei symmetrischen Vorschlägen in einer Markow-Kette und positiver Zielmasse π akzeptiert die Metropolis-Regel den Vorschlag y aus x mit Wahrscheinlichkeit min(1, π(y)/π(x)).",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Metropolis et al. · Equation of state calculations by fast computing machines",
+        "url": "https://www.osti.gov/biblio/4390578"
+      },
+      {
+        "title": "Los Alamos · ursprünglicher Forschungsbericht",
+        "url": "https://www.osti.gov/servlets/purl/4390578"
+      }
+    ],
+    "assessment": "Detailgleichgewicht erklärt die stationäre Zielverteilung. Die ursprüngliche Arbeit berichtet eine Anwendung auf ein statistisch-mechanisches Modell. Konvergenzgeschwindigkeit hängt vom konkreten Vorschlag ab.",
+    "tags": [
+      "markow-kette",
+      "monte-carlo",
+      "stichprobe"
+    ]
+  },
+  {
+    "id": "lateinische-quadrate",
+    "title": "Eulers Vermutung über orthogonale lateinische Quadrate",
+    "year": 1959,
+    "date_note": "1959 veröffentlichten Bose und Shrikhande ihre Widerlegung.",
+    "field": "Kombinatorisches Design",
+    "kind": "gegenbeispiel",
+    "statement": "Euler vermutete, dass es zu keiner Ordnung n ≡ 2 (mod 4) zwei orthogonale lateinische Quadrate gibt. Bei Orthogonalität treten bei Überlagerung alle n² geordneten Symbolpaare je einmal auf.",
+    "status": "widerlegt",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Bose und Shrikhande · On the falsity of Euler’s conjecture",
+        "url": "https://www.pnas.org/doi/10.1073/pnas.45.5.734"
+      }
+    ],
+    "assessment": "Explizite Konstruktionen widerlegen den allgemeinen Ausschluss. Eine kleine Ordnung, für die die Vermutung zutrifft, kann die allgemeine Aussage nicht retten.",
+    "tags": [
+      "gegenbeispiel",
+      "design",
+      "orthogonalitaet"
+    ]
+  },
+  {
+    "id": "kontinuumshypothese",
+    "title": "Kontinuumshypothese relativ zu ZFC",
+    "year": 1963,
+    "date_note": "Cohens Arbeit von 1963 ergänzte Gödels früheres relatives Konsistenzergebnis.",
+    "field": "Mengenlehre",
+    "kind": "vermutung",
+    "statement": "Zwischen der Mächtigkeit der natürlichen Zahlen und der reellen Zahlen liegt keine weitere Kardinalität. Bezugssystem ist ZFC.",
+    "status": "unabhaengig",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · The Continuum Hypothesis",
+        "url": "https://plato.stanford.edu/entries/continuum-hypothesis/"
+      }
+    ],
+    "assessment": "Unter der Voraussetzung, dass ZFC konsistent ist, kann ZFC sowohl um die Aussage als auch um ihre Verneinung konsistent erweitert werden. Zusätzliche Axiome ändern die Frage.",
+    "tags": [
+      "axiome",
+      "zfc",
+      "unabhaengigkeit",
+      "logik"
+    ]
+  },
+  {
+    "id": "ungerade-gruppenordnung",
+    "title": "Feit–Thompson · Gruppen ungerader Ordnung",
+    "year": 1963,
+    "date_note": "Feit und Thompson publizierten 1963 den Beweis. Gonthiers Team formalisierte ihn später in Coq.",
+    "field": "Gruppentheorie",
+    "kind": "satz",
+    "statement": "Jede endliche Gruppe ungerader Ordnung ist auflösbar.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Gonthier et al. · A Machine-Checked Proof of the Odd Order Theorem",
+        "url": "https://www.cs.unibo.it/~asperti/PAPERS/odd_order.pdf"
+      },
+      {
+        "title": "Mathematical Components · formaler Quellstand",
+        "url": "https://github.com/math-comp/odd-order/tree/8237e74c6f22ecde1f6b0f07350d0d30d0e03169"
+      }
+    ],
+    "assessment": "Der Satz ist ein Baustein der Klassifikation endlicher einfacher Gruppen. Der Fachartikel erläutert das formale Argument und seine Basisbibliotheken.",
+    "tags": [
+      "gruppen",
+      "algebra",
+      "rocq",
+      "formaler-beweis"
+    ]
+  },
+  {
+    "id": "euler-potenzsummen",
+    "title": "Eulers Vermutung über Summen gleicher Potenzen",
+    "year": 1966,
+    "date_note": "Lander und Parkin veröffentlichten ihr Gegenbeispiel 1966.",
+    "field": "Additive Zahlentheorie",
+    "kind": "gegenbeispiel",
+    "statement": "Euler vermutete, eine n-te Potenz sei für n > 2 nur mit mindestens n positiven n-ten Potenzen als nichttriviale Summe darstellbar.",
+    "status": "widerlegt",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Lander und Parkin · Counterexample to Euler’s conjecture on sums of like powers",
+        "url": "https://www.ams.org/journals/bull/1966-72-06/S0002-9904-1966-11654-3/S0002-9904-1966-11654-3.pdf"
+      }
+    ],
+    "assessment": "Der Zeuge 27⁵ + 84⁵ + 110⁵ + 133⁵ = 144⁵ entscheidet die allgemeine Behauptung durch exakte ganze Zahlen. Die Autoren fanden ihn auf einem CDC 6600.",
+    "tags": [
+      "gegenbeispiel",
+      "exakte-arithmetik"
+    ]
+  },
+  {
+    "id": "einsamer-laeufer",
+    "title": "Vermutung vom einsamen Läufer",
+    "year": 1968,
+    "date_note": "Der Forschungsüberblick nennt Wills’ Formulierung von 1968.",
+    "field": "Diophantische Approximation",
+    "kind": "vermutung",
+    "statement": "Starten k ≥ 2 Läufer gemeinsam auf einem Kreis vom Umfang eins mit paarweise verschiedenen konstanten Geschwindigkeiten, soll jeder zu einer eigenen Zeit einen Kreisabstand von mindestens 1/k zu jedem anderen haben.",
+    "status": "offen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Perarnau und Serra · The Lonely Runner Conjecture turns 60",
+        "url": "https://arxiv.org/abs/2409.20160"
+      },
+      {
+        "title": "Rosenfeld · The lonely runner conjecture holds for nine runners, Preprint",
+        "url": "https://arxiv.org/abs/2512.01912"
+      }
+    ],
+    "assessment": "Die Übersicht behandelt den allgemeinen Fall als offen. Rosenfeld berichtet einen Beweis für neun Läufer. Die unterschiedlichen Quantoren über Zeit und Läufer bestimmen die Prüffrage.",
+    "tags": [
+      "approximation",
+      "perioden",
+      "kreis"
+    ]
+  },
+  {
+    "id": "p-vs-np",
+    "title": "P gegen NP",
+    "year": 1971,
+    "date_note": "1971 ist das von Clay genannte Formulierungsjahr.",
+    "field": "Komplexitätstheorie",
+    "kind": "vermutung",
+    "statement": "Gilt P = NP? P umfasst deterministisch in Polynomialzeit entscheidbare Sprachen. In NP besitzen Ja-Instanzen ein Zertifikat polynomialer Länge, das sich in Polynomialzeit prüfen lässt.",
+    "status": "offen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Clay Mathematics Institute · P vs NP",
+        "url": "https://www.claymath.org/millennium/p-vs-np/"
+      }
+    ],
+    "assessment": "Eine Lösung benötigt eine Aussage über alle Eingabelängen im angegebenen Rechenmodell. Laufzeiten einzelner Solver belegen ihre Leistung auf den jeweiligen Instanzen.",
+    "tags": [
+      "laufzeit",
+      "zertifikat",
+      "algorithmen"
+    ]
+  },
+  {
+    "id": "lin-kernighan",
+    "title": "Lin–Kernighan für Rundreisen",
+    "year": 1973,
+    "date_note": "Lin und Kernighan beschrieben ihr Verfahren 1973 in Operations Research.",
+    "field": "Kombinatorische Optimierung",
+    "kind": "verfahren",
+    "statement": "Die Heuristik verbessert eine Tour des symmetrischen Handelsreisendenproblems durch den Austausch einer variablen Anzahl von Kanten.",
+    "status": "konstruktiv",
+    "usage": "experimentell",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Lin und Kernighan · An Effective Heuristic Algorithm for the Traveling-Salesman Problem",
+        "url": "https://pubsonline.informs.org/doi/10.1287/opre.21.2.498"
+      }
+    ],
+    "assessment": "Die Autoren verglichen die Ergebnisse auf konkreten Testinstanzen. Der Erfolg in diesen Versuchen liefert keine allgemeine Optimalitätsgarantie für jede Tour.",
+    "tags": [
+      "heuristik",
+      "graph",
+      "optimierung"
+    ]
+  },
+  {
+    "id": "projektierte-zustandsschaetzung",
+    "title": "Kalman-Filter in der Raumfahrt",
+    "year": 1981,
+    "date_note": "1981 veröffentlichte Stanley Schmidt den historischen Bericht zur Raumfahrtanwendung.",
+    "field": "Schätztheorie",
+    "kind": "verfahren",
+    "statement": "Bei linearem Zustands- und Messmodell mit bekannten Kovarianzen, geeigneten Unkorreliertheitsannahmen und korrekter Initialisierung berechnet das Kalman-Filter rekursiv den besten linearen Schätzer im mittleren quadratischen Fehler.",
+    "status": "bedingt",
+    "usage": "belegt",
+    "deployment": "belegt",
+    "sources": [
+      {
+        "title": "S. F. Schmidt · The Kalman filter: Its recognition and development for aerospace applications",
+        "url": "https://doi.org/10.2514/3.19713"
+      },
+      {
+        "title": "NASA · Discovery of the Kalman filter as a practical tool for aerospace and industry",
+        "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19860003843.pdf"
+      }
+    ],
+    "assessment": "Die NASA-Quelle beschreibt die Übertragung in Raumfahrtsysteme. Nichtlineare Navigationsmodelle verwenden angepasste Varianten, für die die lineare Optimalitätsaussage separat zu prüfen ist.",
+    "tags": [
+      "filter",
+      "kovarianz",
+      "navigation"
+    ]
+  },
+  {
+    "id": "goodstein",
+    "title": "Goodstein-Folgen und Peano-Arithmetik",
+    "year": 1982,
+    "date_note": "1982 zeigten Kirby und Paris die Unbeweisbarkeit der speziellen Terminierungsaussage in PA.",
+    "field": "Beweistheorie",
+    "kind": "satz",
+    "statement": "Jede spezielle Goodstein-Folge endet bei null. Man erhöht in der erblichen Darstellung die Basis jeweils um eins und zieht dann eins ab.",
+    "status": "unabhaengig",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Combinatorial Independence Results, Theorem E.3",
+        "url": "https://plato.stanford.edu/entries/proof-theory/appendix-e.html"
+      }
+    ],
+    "assessment": "Für die natürlichen Zahlen folgt die Terminierung aus dem Abstieg von Ordinalzahlen unter ε₀. Die Gesamtaussage ist im Grundsystem PA unbeweisbar. Einzelne Startwerte sind viel schwächer.",
+    "tags": [
+      "terminierung",
+      "ordinalzahlen",
+      "logik"
+    ]
+  },
+  {
+    "id": "bsd-rang",
+    "title": "Birch und Swinnerton-Dyer · Rang",
+    "year": 2000,
+    "date_note": "Das Clay Mathematics Institute nahm die Frage 2000 in die Millennium-Probleme auf.",
+    "field": "Arithmetische Geometrie",
+    "kind": "vermutung",
+    "statement": "Für eine elliptische Kurve E über Q soll die Nullstellenordnung ihrer L-Funktion bei s = 1 gleich dem Rang der Gruppe E(Q) sein.",
+    "status": "offen",
+    "usage": "experimentell",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Clay Mathematics Institute · Birch and Swinnerton-Dyer Conjecture",
+        "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"
+      }
+    ],
+    "assessment": "Die Schublade erfasst die Rang-Aussage der umfassenderen Vermutung. Clay dokumentiert numerische Evidenz. Der Vergleich einzelner Kurven lässt den allgemeinen Quantor offen.",
+    "tags": [
+      "elliptische-kurven",
+      "l-funktion"
+    ]
+  },
+  {
+    "id": "dreikoerper-acht",
+    "title": "Dreikörperproblem · Achterbahn",
+    "year": 2000,
+    "date_note": "Chenciner und Montgomery publizierten die Variationskonstruktion 2000.",
+    "field": "Dynamische Systeme",
+    "kind": "satz",
+    "statement": "Für drei gleiche Punktmassen in der Ebene mit Newtonscher Gravitation existiert eine periodische Lösung, in der alle drei dieselbe achtförmige Bahn phasenversetzt durchlaufen.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Chenciner und Montgomery · A remarkable periodic solution",
+        "url": "https://annals.math.princeton.edu/articles/12364"
+      }
+    ],
+    "assessment": "Der Existenzbeweis nutzt Symmetrien und ein Variationsprinzip. Aussagen über andere Massen, Stabilität oder reale Himmelskörper erfordern eigene Untersuchungen.",
+    "tags": [
+      "mechanik",
+      "symmetrie",
+      "variation"
+    ]
+  },
+  {
+    "id": "hodge",
+    "title": "Hodge-Vermutung",
+    "year": 2000,
+    "date_note": "Das Clay Mathematics Institute nahm die Frage 2000 in die Millennium-Probleme auf.",
+    "field": "Algebraische Geometrie",
+    "kind": "vermutung",
+    "statement": "Auf jeder glatten projektiven komplexen Mannigfaltigkeit ist jede rationale Kohomologieklasse vom Typ (p,p) eine rationale Linearkombination von Klassen algebraischer Zyklen.",
+    "status": "offen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Clay Mathematics Institute · Hodge Conjecture",
+        "url": "https://www.claymath.org/millennium/hodge-conjecture/"
+      }
+    ],
+    "assessment": "Clay nennt bekannte Spezialfälle in kleinen Dimensionen. Die Angabe rationaler Koeffizienten gehört zum Gegenstand der Vermutung.",
+    "tags": [
+      "kohomologie",
+      "algebraische-zyklen"
+    ]
+  },
+  {
+    "id": "navier-stokes-3d",
+    "title": "Navier–Stokes · globale Glattheit in drei Dimensionen",
+    "year": 2000,
+    "date_note": "Das Clay Mathematics Institute nahm die Frage 2000 in die Millennium-Probleme auf.",
+    "field": "Partielle Differentialgleichungen",
+    "kind": "vermutung",
+    "statement": "Für glatte, ausreichend abfallende, divergenzfreie Anfangsdaten in R³ fragt ein Clay-Teilproblem nach einer für alle Zeiten glatten inkompressiblen Lösung ohne äußere Kraft und mit beschränkter Energie.",
+    "status": "offen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Clay Mathematics Institute · Navier-Stokes Equation",
+        "url": "https://www.claymath.org/millennium/navier-stokes-equation/"
+      }
+    ],
+    "assessment": "Die offizielle Fassung führt mehrere zulässige Beweis- und Zusammenbruchsszenarien. Eine Simulation prüft eine Diskretisierung für begrenzte Zeit.",
+    "tags": [
+      "stroemung",
+      "regularitaet",
+      "pde"
+    ]
+  },
+  {
+    "id": "yang-mills",
+    "title": "Yang–Mills · Existenz und Massenlücke",
+    "year": 2000,
+    "date_note": "Das Clay Mathematics Institute nahm die Frage 2000 in die Millennium-Probleme auf.",
+    "field": "Mathematische Physik",
+    "kind": "vermutung",
+    "statement": "Für jede kompakte einfache Eichgruppe soll auf R⁴ eine nichttriviale Quanten-Yang–Mills-Theorie mit positiver Massenlücke im Sinn der offiziellen Problemfassung existieren.",
+    "status": "offen",
+    "usage": "experimentell",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Clay Mathematics Institute · Yang-Mills and the Mass Gap",
+        "url": "https://www.claymath.org/millennium/yang-mills-the-maths-gap/"
+      }
+    ],
+    "assessment": "Gitterrechnungen liefern Hinweise. Das Problem verbindet eine strenge Kontinuumskonstruktion mit einer positiven Lücke im Energiespektrum.",
+    "tags": [
+      "quantenfeldtheorie",
+      "gitter",
+      "massenluecke"
+    ]
+  },
+  {
+    "id": "kepler-packung",
+    "title": "Keplers dichteste Kugelpackung",
+    "year": 2014,
+    "date_note": "2014 wurde Flyspeck abgeschlossen. Die begutachtete Darstellung erschien 2017.",
+    "field": "Diskrete Geometrie",
+    "kind": "satz",
+    "statement": "Keine Packung gleich großer Kugeln im euklidischen R³ übertrifft die Dichte π/√18 der kubisch flächenzentrierten Packung.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Hales et al. · A formal proof of the Kepler conjecture",
+        "url": "https://doi.org/10.1017/fmp.2017.1"
+      },
+      {
+        "title": "Flyspeck · gebundener öffentlicher Quellstand",
+        "url": "https://github.com/flyspeck/flyspeck/tree/32948714cdf06d700af2c993c9a92b7b551d7af5"
+      }
+    ],
+    "assessment": "Die veröffentlichte Formalisierung verwendet HOL Light und Isabelle. Mehrere Packungen erreichen die Schranke. Beleg ist die externe Formalisierung.",
+    "tags": [
+      "packung",
+      "hol-light",
+      "isabelle",
+      "formaler-beweis"
+    ]
+  },
+  {
+    "id": "persistente-homologie",
+    "title": "Persistente Homologie für Strukturdaten",
+    "year": 2014,
+    "date_note": "Xia und Wei veröffentlichten die hier dokumentierte Anwendung 2014.",
+    "field": "Angewandte Topologie",
+    "kind": "verfahren",
+    "statement": "In einer endlichen Filtration verfolgt persistente Homologie über einem Körper die Geburt und das Verschwinden homologischer Klassen. Barcode-Intervalle fassen ihre Lebensdauer über dem Filtrationsparameter zusammen.",
+    "status": "konstruktiv",
+    "usage": "belegt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Ghrist · Barcodes: the persistent topology of data",
+        "url": "https://www.ams.org/journals/bull/2008-45-01/S0273-0979-07-01191-3/S0273-0979-07-01191-3.pdf"
+      },
+      {
+        "title": "Xia und Wei · Anwendung auf Proteinstrukturdaten",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4131872/"
+      }
+    ],
+    "assessment": "Die Studie berechnet topologische Merkmale verschiedener Konfigurationen. Ein Intervall bezieht sich auf den gewählten Parameter und die Datenaufbereitung. Biologische Deutungen benötigen eigene Daten.",
+    "tags": [
+      "topologie",
+      "daten",
+      "biologie",
+      "filtration"
+    ]
+  },
+  {
+    "id": "kugelpackung-e8",
+    "title": "Dichteste Kugelpackung in acht Dimensionen",
+    "year": 2017,
+    "date_note": "Viazovskas Arbeit erschien online im April 2017.",
+    "field": "Diskrete Geometrie",
+    "kind": "satz",
+    "statement": "Keine Packung gleich großer euklidischer Kugeln in R⁸ hat eine größere Dichte als die Gitterpackung E₈.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Maryna Viazovska · The sphere packing problem in dimension 8",
+        "url": "https://annals.math.princeton.edu/2017/185-3/p07"
+      }
+    ],
+    "assessment": "Der Beweis liefert eine obere Schranke, die eine konkrete Konstruktion erreicht. Die Dimension ist Teil des Satzes.",
+    "tags": [
+      "geometrie",
+      "gitter",
+      "dichteschranke"
+    ]
+  },
+  {
+    "id": "kugelpackung-leech",
+    "title": "Dichteste Kugelpackung in 24 Dimensionen",
+    "year": 2017,
+    "date_note": "Cohn, Kumar, Miller, Radchenko und Viazovska publizierten 2017 den Beweis.",
+    "field": "Diskrete Geometrie",
+    "kind": "satz",
+    "statement": "Keine Packung gleich großer euklidischer Kugeln in R²⁴ hat eine größere Dichte als die Leech-Gitterpackung.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Cohn et al. · The sphere packing problem in dimension 24",
+        "url": "https://annals.math.princeton.edu/2017/185-3/p08"
+      }
+    ],
+    "assessment": "Ein publizierter Optimalitätsbeweis gilt für Dimension 24. Andere Dimensionen benötigen eigene Schranken.",
+    "tags": [
+      "geometrie",
+      "gitter",
+      "leech"
+    ]
+  },
+  {
+    "id": "ebene-einheitsabstand",
+    "title": "Färbung der Ebene mit Einheitsabstand",
+    "year": 2018,
+    "date_note": "de Grey veröffentlichte seine Konstruktion 2018.",
+    "field": "Graphentheorie",
+    "kind": "satz",
+    "statement": "Sollen alle Punkte der Ebene im Abstand genau eins verschieden gefärbt werden, reichen vier Farben nicht aus.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Aubrey de Grey · The chromatic number of the plane is at least 5",
+        "url": "https://arxiv.org/abs/1804.02385"
+      },
+      {
+        "title": "Geombinatorics · Heft 28(1)",
+        "url": "https://geombinatorics.uccs.edu/archive/index.php/home/issue/view/109"
+      }
+    ],
+    "assessment": "Ein endlicher Einheitsdistanzgraph mit chromatischer Zahl mindestens fünf liefert die Untergrenze auch für die ganze Ebene. Die exakte chromatische Zahl ist eine weitergehende Aussage.",
+    "tags": [
+      "faerbung",
+      "graph",
+      "untere-schranke"
+    ]
+  },
+  {
+    "id": "collatz",
+    "title": "Collatz-Vermutung",
+    "year": 2019,
+    "date_note": "2019 veröffentlichte Tao seinen Preprint über fast alle Bahnen. Die Zeitschriftenfassung erschien 2022.",
+    "field": "Diskrete Dynamik",
+    "kind": "vermutung",
+    "statement": "Jede positive ganze Zahl erreicht nach endlich vielen Wiederholungen von n ↦ n/2 bei geradem n und n ↦ 3n+1 bei ungeradem n die Eins.",
+    "status": "offen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Terence Tao · Almost all orbits of the Collatz map attain almost bounded values",
+        "url": "https://arxiv.org/abs/1909.03562"
+      },
+      {
+        "title": "Forum of Mathematics, Pi · begutachtete Fassung",
+        "url": "https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/almost-all-orbits-of-the-collatz-map-attain-almost-bounded-values/1008CC2DF91AF87F66D190C5E01C907F"
+      }
+    ],
+    "assessment": "Taos Teilsatz kontrolliert das Bahnminimum für logarithmisch fast alle Startwerte relativ zu jeder vorgegebenen gegen unendlich wachsenden Schranke. Weder der Zielwert Eins noch sämtliche Startwerte folgen daraus.",
+    "tags": [
+      "iteration",
+      "terminierung",
+      "log-dichte"
+    ]
+  },
+  {
+    "id": "conway-knoten",
+    "title": "Conway-Knoten im vierdimensionalen Ball",
+    "year": 2020,
+    "date_note": "2020 erschien Piccirillos Beweis in den Annals of Mathematics.",
+    "field": "Niedrigdimensionale Topologie",
+    "kind": "satz",
+    "statement": "Der Conway-Knoten in der 3-Sphäre berandet im 4-Ball keine glatt und eigentlich eingebettete Scheibe. Er ist topologisch slice.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Lisa Piccirillo · The Conway knot is not slice",
+        "url": "https://annals.math.princeton.edu/2020/191-2/p05"
+      }
+    ],
+    "assessment": "Die Wahl der erlaubten Einbettungen entscheidet die Aussage. Eine stetige lokal flache Scheibe und eine glatte Scheibe stellen unterschiedliche Anforderungen.",
+    "tags": [
+      "vierdimensional",
+      "knoten",
+      "glattheit"
+    ]
+  },
+  {
+    "id": "eingeschriebenes-rechteck",
+    "title": "Rechtecke auf glatten Jordankurven",
+    "year": 2021,
+    "date_note": "Die begutachtete Arbeit von Greene und Lobb wurde am 13. August 2021 veröffentlicht.",
+    "field": "Symplektische Geometrie",
+    "kind": "satz",
+    "statement": "Für jede glatte Jordankurve in der Ebene und jedes Rechteck existiert ein ähnliches Rechteck mit allen vier Ecken auf der Kurve.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Greene und Lobb · The rectangular peg problem",
+        "url": "https://annals.math.princeton.edu/2021/194-2/p04"
+      }
+    ],
+    "assessment": "Die Glattheit ist eine Annahme der zitierten Fassung. Die Methode verbindet ebene Geometrie mit symplektischer Topologie.",
+    "tags": [
+      "rechteck",
+      "jordan-kurve",
+      "glattheit"
+    ]
+  },
+  {
+    "id": "frankl",
+    "title": "Frankls Vermutung über vereinigungsabgeschlossene Familien",
+    "year": 2022,
+    "date_note": "Gilmer veröffentlichte 2022 einen Beweis einer positiven konstanten Unterschranke.",
+    "field": "Extremale Kombinatorik",
+    "kind": "vermutung",
+    "statement": "In jeder endlichen vereinigungsabgeschlossenen Familie endlicher Mengen mit mindestens einer nichtleeren Menge soll ein Element in mindestens der Hälfte der Mengen vorkommen.",
+    "status": "offen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Justin Gilmer · A constant lower bound for the union-closed sets conjecture",
+        "url": "https://arxiv.org/abs/2211.09055"
+      },
+      {
+        "title": "Costa und Sadhu · weiterer Teilfortschritt, Preprint 2026",
+        "url": "https://arxiv.org/abs/2610.02295"
+      }
+    ],
+    "assessment": "Gilmer bewies 0,01 als Unterschranke. Ein Preprint vom Oktober 2026 berichtet eine verbesserte Schranke über 0,3828. Diese Anteile beschreiben Mengenhäufigkeiten. Zur verlangten Hälfte fehlt ein zusätzlicher Schritt.",
+    "tags": [
+      "mengen",
+      "entropie",
+      "schranken"
+    ]
+  },
+  {
+    "id": "busy-beaver-fuenf",
+    "title": "Busy Beaver · fünf Zustände",
+    "year": 2024,
+    "date_note": "Die Kollaboration meldete 2024 den formalen Abschluss. 2025 erschien der Forschungsbericht als Preprint.",
+    "field": "Berechenbarkeit",
+    "kind": "satz",
+    "statement": "Bei deterministischen Turingmaschinen des angegebenen Modells mit fünf Arbeitszuständen, zwei Symbolen und anfänglich leerem Band ist die größte endliche Schrittzahl bis zum Halt 47 176 870.",
+    "status": "bewiesen",
+    "usage": "unbekannt",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "BBChallenge · Ankündigung und geprüfte Aussage",
+        "url": "https://discuss.bbchallenge.org/t/july-2nd-2024-we-have-proved-bb-5-47-176-870/237"
+      },
+      {
+        "title": "BBChallenge · Determination of the fifth Busy Beaver value",
+        "url": "https://arxiv.org/abs/2509.12337"
+      },
+      {
+        "title": "Coq-BB5 · gebundener Beweiscode",
+        "url": "https://github.com/ccz181078/Coq-BB5/tree/9142e219229baf2245d3f70851947230ea28a318"
+      }
+    ],
+    "assessment": "Coq prüfte die Klassifikation einer vollständigen Menge von Repräsentanten laut Projektbericht. Die Schritte eines einzelnen Rekordhalters würden nur die untere Schranke liefern.",
+    "tags": [
+      "turingmaschine",
+      "terminierung",
+      "rocq",
+      "formaler-beweis"
+    ]
+  },
+  {
+    "id": "mersenne-m136279841",
+    "title": "Primzahltest an M136279841",
+    "year": 2024,
+    "date_note": "GIMPS meldet den 12. Oktober 2024 als Tag der Lucas–Lehmer-Bestätigung.",
+    "field": "Algorithmische Zahlentheorie",
+    "kind": "satz",
+    "statement": "Die ganze Zahl 2¹³⁶²⁷⁹⁸⁴¹ − 1 ist prim.",
+    "status": "bewiesen",
+    "usage": "belegt",
+    "deployment": "belegt",
+    "sources": [
+      {
+        "title": "Great Internet Mersenne Prime Search · Fund- und Verifikationsbericht",
+        "url": "https://www.mersenne.org/primes/press/m136279841.html"
+      }
+    ],
+    "assessment": "Der Forschungsdienst dokumentiert auf mehreren Plattformen ausgeführte Lucas–Lehmer-Tests. Der erste probabilistische Hinweis und die definitive Bestätigung sind getrennt datiert.",
+    "tags": [
+      "primzahl",
+      "lucas-lehmer",
+      "verteiltes-rechnen"
+    ]
+  },
+  {
+    "id": "ml-kem",
+    "title": "ML-KEM und die zugrunde liegende Härteannahme",
+    "year": 2024,
+    "date_note": "NIST veröffentlichte FIPS 203 am 13. August 2024. Cloudflare dokumentiert den Einsatz in TLS.",
+    "field": "Gitterkryptografie",
+    "kind": "verfahren",
+    "statement": "ML-KEM kapselt einen gemeinsamen Schlüssel. Die Sicherheitsaussage unter dem betrachteten Angreifermodell hängt unter anderem von der angenommenen Schwierigkeit von Module Learning with Errors ab.",
+    "status": "bedingt",
+    "usage": "belegt",
+    "deployment": "belegt",
+    "sources": [
+      {
+        "title": "NIST · FIPS 203, Definition und Sicherheitsannahme",
+        "url": "https://csrc.nist.gov/pubs/fips/203/final"
+      },
+      {
+        "title": "Cloudflare · Einsatz von X25519MLKEM768 im TLS-Dienst",
+        "url": "https://developers.cloudflare.com/use-cases/solutions/protect-traffic-post-quantum-encryption/"
+      }
+    ],
+    "assessment": "Die Spezifikation und der hybride Einsatz bei kompatiblen TLS-Verbindungen sind belegt. Zur unbedingten Härte für die verwendeten Parameter gibt es in diesen Quellen keinen Beweis.",
+    "tags": [
+      "kryptografie",
+      "bedingte-sicherheit",
+      "gitter",
+      "tls"
+    ]
+  },
+  {
+    "id": "perfekter-quader",
+    "title": "Perfekter ganzzahliger Quader",
+    "year": 2026,
+    "date_note": "Der Preprint vom Mai 2026 dokumentiert eine aktuelle Teilsuche zu der älteren Frage.",
+    "field": "Diophantische Geometrie",
+    "kind": "vermutung",
+    "statement": "Gibt es einen Quader mit positiven ganzzahligen Kantenlängen, drei ganzzahligen Flächendiagonalen und ganzzahliger Raumdiagonale?",
+    "status": "offen",
+    "usage": "experimentell",
+    "deployment": "unbekannt",
+    "sources": [
+      {
+        "title": "Wolfram MathWorld · Perfect Cuboid",
+        "url": "https://mathworld.wolfram.com/PerfectCuboid.html"
+      },
+      {
+        "title": "René Peschmann · Exponent-one blockers and a Mordell-Weil construction of Euler bricks, Preprint",
+        "url": "https://arxiv.org/abs/2605.00573"
+      }
+    ],
+    "assessment": "Ein einzelner vollständiger Quader entscheidet die Existenzfrage positiv. Die im Preprint geprüften Kandidaten liefern eine endliche Teilmenge. Ein allgemeines Hindernis bleibt offen.",
+    "tags": [
+      "diophantisch",
+      "quader",
+      "ganzzahlen"
+    ]
+  }
+]
