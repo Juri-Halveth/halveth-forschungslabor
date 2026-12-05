@@ -39,6 +39,12 @@ export const licenseFiles = Object.freeze([
 
 // Source and public addresses are explicit; adjacent files never enter Pages.
 export const publicFiles = Object.freeze([
+  ...["vergleich/index.html", "vergleich/style.css", "vergleich/models.js", "vergleich/app.js",
+    "catalog/catalog.js", ...["hol", "iset", "nf", "ql", "set"].flatMap(book =>
+      [`beweise/${book}/labels.js`, ...Array.from({length: 16}, (_, n) => `beweise/${book}/${n.toString(16)}.js`)])].map(name => ({
+    path: "mathematikraum/" + name, sourcePath: "mathematikraum/" + name,
+    ...(name.startsWith("catalog/") || name.startsWith("beweise/") ? {generatorPath: "mathematikraum/build_web.py"} : {}),
+  })),
   ...moduleFiles.map((name) => ({ path: name, sourcePath: "branches/encounter-systems/" + name })),
   ...[
     "index.html", "style.css", "app.mjs", "model.mjs", "http-status-data.mjs",
@@ -84,7 +90,7 @@ export async function buildSite({ repoRoot, outputRoot, commit }) {
   const source = await fs.realpath(repoRoot);
   const destination = path.resolve(outputRoot);
   const files = [];
-  for (const { path: name, sourcePath } of publicFiles) {
+  for (const { path: name, sourcePath, generatorPath } of publicFiles) {
     const input = path.join(source, sourcePath);
     const stat = await fs.lstat(input);
     if (!stat.isFile() || stat.isSymbolicLink())
@@ -93,7 +99,7 @@ export async function buildSite({ repoRoot, outputRoot, commit }) {
     if (!real.startsWith(source + path.sep))
       throw Error("Source boundary: " + name);
     const bytes = await fs.readFile(real);
-    files.push({ name, bytes, sourcePath });
+    files.push({ name, bytes, sourcePath, generatorPath });
   }
   // A fresh output is mandatory: stale files can never enter the published artifact.
   await fs.mkdir(destination);
@@ -105,9 +111,9 @@ export async function buildSite({ repoRoot, outputRoot, commit }) {
     schema: "halveth.encounter-publication.v1",
     sourceCommit: commit,
     repository: "Juri-Halveth/halveth-forschungslabor",
-    files: files.map(({ name, bytes, sourcePath }) => ({
+    files: files.map(({ name, bytes, sourcePath, generatorPath }) => ({
       path: name,
-      sourcePath,
+      ...(generatorPath ? {generatorPath} : {sourcePath}),
       bytes: bytes.length,
       sha256: createHash("sha256").update(bytes).digest("hex"),
     })),

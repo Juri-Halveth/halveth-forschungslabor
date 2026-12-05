@@ -5,6 +5,7 @@ verleiht keine Rechte an verlinkten Quellen oder an fremden Projekten.
 
 | Dateien | Bedingungen |
 | --- | --- |
+| Mathematikraum einschließlich Webexport | Die [bestandteilspezifischen Quellen- und Lizenzangaben](https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/mathematikraum/archiv/QUELLEN.md) haben Vorrang. Das gilt auch für Auszüge und abgeleitete Ansichten der MSC2020-Klassifikation (CC BY-NC-SA 4.0), des Erdős-Datensatzes (Apache-2.0) und der Metamath-Bücher (CC0). |
 | `exact-percent.mjs` und zugehörige Tests unter `branches/exact-percent-kernel/` | [Apache-2.0](branches/exact-percent-kernel/LICENSE-APACHE-2.0.txt) |
 | Bytevergleich und Tests in `branches/system-essence-detector/` | [Apache-2.0](branches/system-essence-detector/LICENSE-APACHE-2.0.txt) |
 | Übriger Quellcode, Tests, HTML und CSS unter `branches/` und `scripts/` | [MIT](LICENSE) |

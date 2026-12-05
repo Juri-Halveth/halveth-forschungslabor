@@ -11,6 +11,7 @@ on:
         "branches/security-research-hub/**",
         "branches/fold-resolution-lab/**",
         "research/lifecycle-echo/**",
+        "mathematikraum/**",
         "catalog/**",
         "assets/netz-starship-hero.svg",
         "scripts/build-learning-hub*",
@@ -31,6 +32,7 @@ on:
         "branches/security-research-hub/**",
         "branches/fold-resolution-lab/**",
         "research/lifecycle-echo/**",
+        "mathematikraum/**",
         "catalog/**",
         "assets/netz-starship-hero.svg",
         "scripts/build-learning-hub*",
@@ -50,7 +52,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -59,6 +61,21 @@ jobs:
         with:
           node-version: "24.22.1"
           package-manager-cache: false
+      - name: Rebuild the offline archive and check five formal libraries
+        working-directory: mathematikraum/archiv
+        run: |
+          python3 -X utf8 -B paket.py einrichten
+          python3 -X utf8 -B verify_books.py all
+          python3 -X utf8 -B proof_index.py build
+          python3 -X utf8 -B -m unittest discover
+          python3 -X utf8 -B raum.py selbsttest
+          python3 -X utf8 -B paket.py pruefen
+      - name: Check the catalogue, browser proof data and comparison models
+        run: |
+          python3 -X utf8 -B mathematikraum/build_web.py
+          python3 -X utf8 -B mathematikraum/test_web.py
+          node --test mathematikraum/vergleich/models.test.cjs
+          node mathematikraum/vergleich/browser-check.cjs
       - name: Check publication boundary and research results
         run: |
           node branches/1001-doors/generate.mjs --check

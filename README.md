@@ -10,6 +10,10 @@ Die Sammlung ist ein Forschungs- und Prototyping-Stand. Modelltests und lokale G
 
 [Starship Lab als optionaler HALVETH-Überblick](https://juri-halveth.github.io/universum/)
 
+## Mathematikraum
+
+[Zwei Aussagen im Browser vergleichen](https://juri-halveth.github.io/halveth-forschungslabor/mathematikraum/vergleich/). Wähle eine Quellenkarte, ein formales Beweislabel oder einen eigenen Entwurf. Die Gegenprobe nennt den geprüften Bereich und lässt sich mit Quellen und Versionsstand als JSON herunterladen. [Offline-Archiv und Prüfer](mathematikraum/)
+
 ## Direkt anfangen
 
 Voraussetzungen: **Node.js 24.22.1 oder 26.12.1 (jeweils mit neueren Patches derselben Hauptversion) und Python 3.11 oder neuer**. Keine zusätzlichen Pakete.

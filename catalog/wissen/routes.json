@@ -5,6 +5,40 @@
   "modelWeightTraining": false,
   "entries": [
     {
+      "id": "mathematikraum",
+      "title": "Mathematikraum · Beweise und Prototypen vergleichen",
+      "description": "Zwei Aussagen mit ihren Voraussetzungen öffnen, eine Gegenprobe ausführen und den Beleg mit beiden Quellen herunterladen.",
+      "source": "mathematikraum/vergleich/models.js",
+      "docs": "mathematikraum/README.md",
+      "tests": [
+        "mathematikraum/test_web.py",
+        "mathematikraum/vergleich/models.test.cjs"
+      ],
+      "demo": "mathematikraum/vergleich/",
+      "files": [
+        {
+          "path": "mathematikraum/vergleich/models.js",
+          "bytes": 4445,
+          "sha256": "f348ad56b98316fedf1e64605d6ec95cbab6ac4c4a4acc614674c5c04ab9d71b"
+        },
+        {
+          "path": "mathematikraum/README.md",
+          "bytes": 2449,
+          "sha256": "d1c576dcbb67b5f5a84bfcb7f3649f12e2050bdf76b9393aff77ddf473beb7de"
+        },
+        {
+          "path": "mathematikraum/test_web.py",
+          "bytes": 5733,
+          "sha256": "12a64393fd7c8ad831323220ee892bd64cd6ee401feb454c7217b9a2243b612f"
+        },
+        {
+          "path": "mathematikraum/vergleich/models.test.cjs",
+          "bytes": 2210,
+          "sha256": "e14ef2dcc596321007139b1b9bf7dac9259ee42ab4621c401b6c7d8f01c141d1"
+        }
+      ]
+    },
+    {
       "id": "system-essence-detector",
       "title": "Zwei lokale Verzeichnisbäume vergleichen",
       "description": "Vergleiche relative Dateipfade und Bytes zweier ausdrücklich gewählter Ordner. Das Ergebnis benennt beobachtete Unterschiede und offene Stellen.",
