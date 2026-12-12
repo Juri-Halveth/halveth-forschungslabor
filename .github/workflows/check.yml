@@ -18,6 +18,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: node branches/security-workbench/cli.mjs runtime --require-patch
+      - run: python -B mathematikraum/sat/test_sat.py -v
+      - run: python -B mathematikraum/sat/live.py --selftest
       - run: npm test
   temporal-clock:
     runs-on: windows-2022
