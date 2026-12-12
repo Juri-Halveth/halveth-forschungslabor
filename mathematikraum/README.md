@@ -1,5 +1,7 @@
 # Mathematikraum
 
+[Strukturrekonstruktion V5](sat/struktur/README.md) verbindet den exakten Referenzvergleich mit geteilten Beweisen, trennenden Fragen und der Rückwärtsrechnung für sieben Zielgleichungen.
+
 [Zwei Aussagen vergleichen](https://juri-halveth.github.io/halveth-forschungslabor/mathematikraum/vergleich/) · [Archiv im Terminal öffnen](archiv/README.md) · [Anschlüsse und lokale Prüfergebnisse](anbindungen/README.md) · [Quellen und Rechte](archiv/QUELLEN.md)
 
 Die Werkbank öffnet zwei Lehrkarten, Beweislabel oder eigene Hypothesen nebeneinander. Jede Seite zeigt die Aussage, ihre Einordnung und die verfügbaren Quellen. Bei einem Beweislabel wie `set/syl` lassen sich die formalen Voraussetzungen und die ursprünglichen Beweiszeilen öffnen.
