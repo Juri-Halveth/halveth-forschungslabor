@@ -126,3 +126,19 @@ python3 -B rueckwaerts.py --quotient | "$tmp/rangzwei" | python3 -B rueckwaerts.
 ~~~
 
 Die Python-Prüfung allein verwendet die fest gebundene Liste für Rang zwei. Die Rang-eins-Komponenten werden ohne diese Liste aufgezählt. Beim positiven Kontrollfall mit zwei Zielen findet die Rechnung genau einen nicht erhöhenden Schritt von Rang zwei und senkt K von acht auf sechs. Ein zusätzlicher lokaler Vergleich mit 425.984 vollständig ausgewerteten Maskenplänen in 48 kleinen Fällen ergab dieselben Anzahlen zulässiger Änderungen beider Ränge.
+
+## Gesicherter 79er-Nachtrag
+
+Der [Prüfer](nachtrag79/pruefen.py) verbindet das fest gebundene V5-Archiv und den unveränderten Nachtrag mit dem Produktpool dieses Mathematikraums. Benötigt werden Python ab 3.11, g++ mit C++17 und für die ganze Prüfkette Linux mit Bash. Die privaten ZIP-Dateien liegen außerhalb des Repositories.
+
+~~~bash
+python3 -B nachtrag79/pruefen.py "$V5" "$NACHTRAG" --full
+python3 -B nachtrag79/test_nachtrag.py "$V5" "$NACHTRAG"
+python3 -B nachtrag79/pruefkette.py "$ARCHIVORDNER" "$NACHTRAG" --voll
+~~~
+
+Die schnelle Prüfung verwendet die gespeicherten Suchbäume. Sie prüft jede Maske, alle sieben Gleichungen, die Elternkanten, die Zielverbindungen und die neun V5-Wege. Der historische C++-Prüfer wiederholt dabei die 160 kleinen Gegenproben und die Suche nach direkten Schritten bis 76. Mit `--full` berechnet er auch beide begrenzten Suchbäume neu. Die gesamte Prüfkette mit `--voll` schließt die historische Untergrenzenrechnung ein. Der Archivordner enthält die ursprünglichen HALVETH-ZIPs für V5, Reissverschluss-2026-12-12, Rueckwaerts-83-2026-12-12 und Schaltungsrekonstruktion-77.
+
+Die Vereinigung umfasst **2.083** Pläne. Davon haben 7 genau 77 Produkte, 106 haben 78 und 1.970 haben 79. Der Zielplan 78/195 selbst liegt außerhalb dieser gespeicherten Menge. Die Pläne 79/193, 79/198, 79/215 und 79/223 sind direkte Rang-eins-Nachbarn des Ziels. Drei davon kommen als vorletzter Zustand in den neun kürzesten Wegen vor. Sämtliche Zwischenzustände dieser Wege sind enthalten. Bei keiner der 2.083 Belegungen liefert ein einzelner Rang-eins-Schritt höchstens 76 Produkte.
+
+Es bleibt bei **26 ≤ K_min ≤ 77**. Die ehemals berichteten 3.035 Zustände sind nicht durch diesen Datensatz belegt. Für die nächste Forschungsphase bleibt die Frage offen, ob die gemeinsame Nullraumstruktur die ganze erreichbare 79er-Komponente charakterisiert und ob sich darin ein Plan mit höchstens 76 Produkten finden oder ausschließen lässt. Ein neuer Nachweis muss die Abdeckung der gesamten Komponente begründen. Die bisherigen Wege und Gegenproben bleiben seine Vergleichsfälle.
