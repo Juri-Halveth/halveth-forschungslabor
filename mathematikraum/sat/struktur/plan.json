@@ -1,0 +1,82 @@
+{
+  "version": "V5.1",
+  "scope": "Frozen prior to catalog implementation",
+  "v4": "b7269ea4367bc66ac09ef3b226c63547229ecd2e7d5548f92fdb6450b3730a4d",
+  "reference": "35e4d554b71d21f981ffe62bbd40ff3733f6973ba68775ba919945e91402d6e4",
+  "architectures": "471df5201141510ef2176bde13ba43a806ff800ccbefa9615df1bce12b0d7658",
+  "word": [
+    "add",
+    "xor",
+    "or",
+    "and",
+    "zero",
+    "sub",
+    "neg_x",
+    "not_x",
+    "not_xor",
+    "lt",
+    "eq",
+    "shl_x",
+    "ror_x",
+    "mux",
+    "affine",
+    "sparse",
+    "gate_mix",
+    "add_flip"
+  ],
+  "product": [
+    "target",
+    "adjacent_lower",
+    "adjacent_upper",
+    "not_target",
+    "zero",
+    "one",
+    "lsb_x",
+    "lsb_y",
+    "xor_lsb",
+    "and_lsb",
+    "lt"
+  ],
+  "word_order": "physical ascending within equal weights, global exchange also",
+  "joint_families": [
+    "ANF",
+    "prefix_product_DAG",
+    "ROBDD",
+    "ripple_cell"
+  ],
+  "priorities": [
+    "pareto",
+    "unique_distance",
+    "cost_variation"
+  ],
+  "budgets": {
+    "wall_seconds": 900,
+    "bdd_nodes": 280000,
+    "anf_terms": 4096,
+    "question_probes": 512,
+    "weight_ratios": [
+      1,
+      4,
+      16,
+      64
+    ],
+    "larger_widths": [
+      40,
+      64,
+      96,
+      128
+    ],
+    "max_missing": 4,
+    "interval_steps": 6000000
+  },
+  "controls": [
+    "reference-tie",
+    "distance-vs-complexity",
+    "intent-vs-distance",
+    "rare-exception",
+    "cancellation",
+    "invalid-proof",
+    "blind-without-port",
+    "ambiguous-pins"
+  ]
+}
