@@ -2,7 +2,7 @@
 
 Lokaler Stand vom 12. Dezember 2026 · Reißverschluss · V5
 
-**Aus dem konkreten Plan 77/201 führt kein nichttrivialer Schritt von Rang eins oder zwei zu höchstens 77 Produkten.** Bei beliebig vielen Schritten von Rang eins mit einem zusätzlichen Produkt sind genau fünf Zustände erreichbar. Der andere bekannte Plan 78/195 bleibt dabei unerreichbar. Für einen solchen Weg unter 77 wäre zeitweise **mindestens K = 79** notwendig. Ob 79 genügt, ist offen. Die globale Schranke **26 ≤ Kₘᵢₙ ≤ 77** bleibt bestehen.
+**Aus dem konkreten Plan 77/201 führt kein nichttrivialer Schritt von Rang eins oder zwei zu höchstens 77 Produkten.** Bei beliebig vielen Schritten von Rang eins mit einem zusätzlichen Produkt sind genau fünf Zustände erreichbar. Der andere bekannte Plan 78/195 bleibt dabei unerreichbar. Für einen solchen Weg unter 77 wäre zeitweise **mindestens K = 79** notwendig. Für den Wechsel von 77/201 zu 78/195 genügen genau 79 Produkte. Für einen Plan unter 77 bleibt das offen. Die globale Schranke **26 ≤ Kₘᵢₙ ≤ 77** bleibt bestehen.
 
 ## Was K und T messen
 
@@ -70,7 +70,36 @@ Bei Rang eins kann nur eine einzige alte Maskenklasse verschwinden. Bei zulässi
 
 Vom Start 77/201 führen vier Kanten direkt zu 78/223, 78/229, 78/221 und 78/199. Zwischen diesen vier Zuständen gibt es nur die Kanten 223–229 und 223–221, bezeichnet durch T. Jeder Übergang gilt in beiden Richtungen. Die zweite Startlösung 78/195 hat keine Kante bei diesem Limit. Die Suche mit Zwischenverschlechterung deckt Rang eins ab. Der Rang-zwei-Ausschluss gilt für den ersten Schritt bei K ≤ 77.
 
-Eine gesonderte Untersuchung der Komponente des Plans 79/187 wurde beim Auftreten einer größeren Maskenklasse zurückgestellt. Für die nächste Stufe muss die Aufzählung der Nullsummen über Gewicht fünf hinaus erweitert oder die Schranke weiter geschärft werden.
+Eine gesonderte Untersuchung der Komponente des Plans 79/187 wurde beim Auftreten einer größeren Maskenklasse zurückgestellt. Die separate Rechnung zum Wechsel auf 78/195 deckt Gewicht sechs nur für die dort benötigten Nachbarschaften ab.
+
+## Vom Plan 77/201 zum Plan 78/195
+
+**Für diesen Wechsel genügen 79 Produkte, 78 reichen nicht. Bei 79 Produkten sind genau fünf Rang-eins-Schritte nötig.** Unter den neun kürzesten Wegen erreicht der beste vorübergehend nur 208 Verweise.
+
+| Schritt | K | T |
+|---:|---:|---:|
+| 0 | 77 | 201 |
+| 1 | 79 | 199 |
+| 2 | 79 | 208 |
+| 3 | 79 | 192 |
+| 4 | 79 | 193 |
+| 5 | 78 | 195 |
+
+### Nachweis
+
+Jeder Schritt in `reverse.bridge.certificates` in der Ergebnisdatei enthält eine Zielmaske und nullbasierte Produktindizes. Die XOR-Summe dieser Spalten von A ist null. Die Maske wird an genau diesen Stellen umgeschaltet. Alle sieben Gleichungen bleiben gültig. Der Beleg bindet Start und Ende an dieselben Masken wie `produktpool.json`.
+
+Die vollständige Komponente bei K ≤ 78 hat fünf Zustände und enthält den Zielplan nicht. Der Rang der Differenzmatrix M zum Ziel beträgt vier, also sind mindestens vier Schritte erforderlich. Auf einem Weg aus genau vier Schritten muss jeder den Differenzrang um eins senken.
+
+Schreibt man M = X Y in einer Rangfaktorisierung vom Rang r, muss jede solche Änderung ihre Spalte im Spaltenraum und ihre Zeile im Zeilenraum von M haben. Sonst wäre mindestens einer dieser Räume zu klein, um M aus der Restmatrix und einem äußeren Produkt zusammenzusetzen. Der Schritt hat daher die Form X u vᵀ Y. Die neue innere Matrix I + u vᵀ hat genau dann Rang r − 1, wenn vᵀu = 1. Das liefert (2ʳ − 1) · 2ʳ⁻¹ mögliche Schritte. Für vier aufeinanderfolgende Rangabnahmen sind es 120 · 28 · 6 · 1 = 20.160 Wege. Der günstigste Höchststand beträgt 81 Produkte.
+
+### Vollständige Fünf-Schritt-Prüfung bei K ≤ 79
+
+Zunächst werden alle 66 Nachbarn des Starts und 20 des Ziels bestimmt. Hier sind wegen der maximalen Maskenhäufigkeit und der bis 79 verfügbaren Plätze höchstens sechs neue Produkte pro Schritt möglich. Alle Nullsummen bis Gewicht sechs werden im Quotienten vollständig aufgezählt. Die ersten drei Indizes sind bei längeren Mengen strikt kleiner als der Rest.
+
+Von den 1.320 Paaren dieser beiden Listen haben 1.269 Differenzrang über drei. Für 50 Paare mit Rang drei müssen die drei inneren Schritte den Rang jeweils senken. Für ein Paar mit Rang zwei werden alle Nachbarn beider Seiten kombiniert und in der Mitte auf Differenzrang eins geprüft. Auch an diesen beiden Positionen beträgt die Grenze für neue Produkte sechs. Alle neun gefundenen Wege sind verschieden. Vier haben Höchststand T = 208, zwei erreichen 211 und drei erreichen 215. Bei Gleichstand entscheiden Summe und Folge der T-Werte, zuletzt die Masken selbst.
+
+Die Rechnung gilt für diese konkreten Pläne im historischen 290er-Pool. Sie schließt weder einen Weg unter 77 noch andere Verbesserungen mit mehr Schritten aus.
 
 ## Quellen und Nachprüfung
 

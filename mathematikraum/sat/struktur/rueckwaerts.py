@@ -1,4 +1,5 @@
 """Rückwärtsrechnung für mehrere Ziele über GF(2). Siehe Historie.md."""
+
 import hashlib
 import itertools
 import json
@@ -10,8 +11,16 @@ from pathlib import Path
 
 
 FIXTURE = "0b2090861cfd05bc0f371671b531997def72af5c3734c97409bd74629820f6ee"
-COSTS = [[113, 395], [160, 250], [100, 350], [85, 260], [83, 246],
-         [77, 201], [78, 195], [79, 187]]
+COSTS = [
+    [113, 395],
+    [160, 250],
+    [100, 350],
+    [85, 260],
+    [83, 246],
+    [77, 201],
+    [78, 195],
+    [79, 187],
+]
 
 
 def require(condition):
@@ -85,11 +94,20 @@ def quotient(columns, plan):
 
 
 def fixture():
-    raw = Path(__file__).with_name("produktpool.json").read_bytes().replace(b"\r\n", b"\n")
+    raw = (
+        Path(__file__)
+        .with_name("produktpool.json")
+        .read_bytes()
+        .replace(b"\r\n", b"\n")
+    )
     require(hashlib.sha256(raw).hexdigest() == FIXTURE)
     data = json.loads(raw)
-    columns = [combine(1 << (m | t) for t in f)
-               for f in data["f"] for m in range(128) if m.bit_count() <= 2]
+    columns = [
+        combine(1 << (m | t) for t in f)
+        for f in data["f"]
+        for m in range(128)
+        if m.bit_count() <= 2
+    ]
     targets = [combine(1 << m for m in g) for g in data["goals"]]
     require(len(columns) == 290 and len(basis(columns)) == 119)
     require(len(targets) == len(basis(targets)) == 7)
@@ -159,7 +177,7 @@ def neighbourhood(columns, plan, n, dependencies, depth):
             continue
         require(max_second <= depth or depth == len(outside))
         short += 1
-        for second in directions[i+1:]:
+        for second in directions[i + 1 :]:
             t, g, y = second
             if t > max_second:
                 break
@@ -169,8 +187,9 @@ def neighbourhood(columns, plan, n, dependencies, depth):
             if opened > bound:
                 continue
             pairs += 1
-            left, right, both = ([(m & p).bit_count() for m in classes]
-                                 for p in (x & ~y, y & ~x, x & y))
+            left, right, both = (
+                [(m & p).bit_count() for m in classes] for p in (x & ~y, y & ~x, x & y)
+            )
             if max(left) + max(right) + max(both) < opened:
                 continue
             surviving += 1
@@ -182,12 +201,22 @@ def neighbourhood(columns, plan, n, dependencies, depth):
                     require(cost[0] == len(active) + opened - closed)
                     best = min(best, cost)
     require(depth == len(outside) or best_exit[0] < depth + 1 - max(total))
-    return dict(quotient_rank=len(basis(residues)), depth=depth, directions=len(directions),
-                by_weight=[inventory[i] for i in range(1, depth + 1)],
-                closing_cap=cap, caps_by_weight={str(k): v for k, v in limits.items()},
-                shortest_candidates=short, spaces=pairs, after_partition=surviving,
-                nonincreasing_rank1=rank_one, nonincreasing_rank2=rank_two, best=best,
-                nearest_rank1_exits=exits, sample_exit=best_exit)
+    return dict(
+        quotient_rank=len(basis(residues)),
+        depth=depth,
+        directions=len(directions),
+        by_weight=[inventory[i] for i in range(1, depth + 1)],
+        closing_cap=cap,
+        caps_by_weight={str(k): v for k, v in limits.items()},
+        shortest_candidates=short,
+        spaces=pairs,
+        after_partition=surviving,
+        nonincreasing_rank1=rank_one,
+        nonincreasing_rank2=rank_two,
+        best=best,
+        nearest_rank1_exits=exits,
+        sample_exit=best_exit,
+    )
 
 
 def tiny_sums(residues, cap):
@@ -196,7 +225,7 @@ def tiny_sums(residues, cap):
     pairs = {}
     for i, x in enumerate(residues):
         if not x:
-            yield i,
+            yield (i,)
         for j in range(i + 1, len(residues)):
             y = x ^ residues[j]
             if not y and cap >= 2:
@@ -250,12 +279,143 @@ def control():
     plan = [1, 1, 2, 2, 3, 3, 3, 3] + [0] * 6
     q, c = [1, 2, 4, 7, 8, 11], [243, 0, 0, 0, 252, 0]
     columns = [1 << i for i in range(8)] + [(r << 8) | x for r, x in zip(q, c)]
-    deps = [list(d) for s in range(1, 7) for d in itertools.combinations(range(6), s)
-            if not combine(q[i] for i in d)]
+    deps = [
+        list(d)
+        for s in range(1, 7)
+        for d in itertools.combinations(range(6), s)
+        if not combine(q[i] for i in d)
+    ]
     require(sorted(tiny_sums(q, 5)) == sorted(tuple(d) for d in deps if len(d) <= 5))
     result = neighbourhood(columns, plan, 2, deps, 6)
     require(result["best"] == [6, 8] and result["nonincreasing_rank2"] == 1)
     return result
+
+
+def rank_moves(s, t):
+    """Generate every rank-decreasing rank-one move from s toward t."""
+    delta = [x ^ y for x, y in zip(s, t)]
+    tags = [0]
+    for v, _ in basis(delta).values():
+        tags.extend([x ^ v for x in tags])
+    rep = {x: j for j, x in enumerate(tags)}
+    coords = [rep[x] for x in delta]
+    count = [Counter() for x in tags]
+    for x, c in zip(s, coords):
+        count[c][x] += 1
+    for i in range(1, len(tags)):
+        selected = [c for c in range(len(tags)) if (c & i).bit_count() % 2]
+        baseline = sum(bool(v) for v in s) + sum(count[k][0] for k in selected)
+        for j in selected:
+            cost = baseline - sum(count[k][tags[j]] for k in selected)
+            yield cost, tags[j], selected, coords
+
+
+def paths(s, t, n, cap, peak=0):
+    if n == 0:
+        require(s == t)
+        yield peak, [s]
+        return
+    for cost, tag, selected, coords in rank_moves(s, t):
+        if cost <= cap:
+            updated = [x ^ tag if c in selected else x for x, c in zip(s, coords)]
+            require(score(updated)[0] == cost)
+            for total, tail in paths(updated, t, n - 1, cap, max(peak, cost)):
+                yield total, [s] + tail
+
+
+def bridge79(A, B, start, end):
+    """Minimize the peak before the length. Endpoints are exact mask plans."""
+
+    def neighbours(p):
+        active, outside, q, lifts = quotient(A, p)
+        cap = max(Counter(m for m in p if m).values()) + 79 - len(active)
+        require(cap == 6)
+        # Split sorted index sets of size 4..6 after the first three indices.
+        table = {}
+        deps = []
+        for size in range(1, 4):
+            for ids in itertools.combinations(range(len(q)), size):
+                v = combine(q[k] for k in ids)
+                if not v:
+                    deps.append(ids)
+                if size == 3:
+                    if v in table:
+                        table[v] = (ids, table[v])
+                    else:
+                        table[v] = (ids, None)
+        for size in range(1, 4):
+            for ids in itertools.combinations(range(3, len(q)), size):
+                v = combine(q[k] for k in ids)
+                bucket = table.get(v)
+                while bucket:
+                    triple, bucket = bucket
+                    if triple[2] < ids[0]:
+                        deps.append(triple + ids)
+        del table
+        for ids in deps:
+            lift = combine(lifts[d] for d in ids)
+            support = [i for k, i in enumerate(active) if lift >> k & 1] + [
+                outside[d] for d in ids
+            ]
+            freq = Counter(p[i] for i in support)
+            for tag in range(1, 128):
+                if len(active) + len(ids) - freq[tag] <= 79:
+                    new = p[:]
+                    for i in support:
+                        new[i] ^= tag
+                    require(apply(A, new, 7) == B and score(new)[0] <= 79)
+                    yield new
+
+    def enumerate_five():
+        before, after = list(neighbours(start)), list(neighbours(end))
+        lengths = Counter()
+        found = []
+        for s in before:
+            for t in after:
+                r = len(basis(a ^ b for a, b in zip(s, t)))
+                lengths[r] += 1
+                if r == 3:
+                    for _, path in paths(s, t, 3, 79):
+                        found.append([start] + path + [end])
+                if r == 2:
+                    left, right = list(neighbours(s)), list(neighbours(t))
+                    for u in left:
+                        for v in right:
+                            if len(basis(a ^ b for a, b in zip(u, v))) == 1:
+                                found.append([start, s, u, v, t, end])
+        require(min(lengths) == 2)
+        require(len(found) == len(set(tuple(map(bytes, path)) for path in found)))
+        return lengths, found
+
+    def order(path):
+        weights = [score(p)[1] for p in path]
+        return max(weights), sum(weights), weights, path
+
+    def evidence(path):
+        require(path[0] == start and path[-1] == end and len(path) == 6)
+        require(all(apply(A, p, 7) == B and score(p)[0] <= 79 for p in path))
+        steps = []
+        for p, q in zip(path, path[1:]):
+            (tag,) = {x ^ y for x, y in zip(p, q) if x != y}
+            ids = [i for i in range(len(A)) if p[i] != q[i]]
+            require(combine(A[i] for i in ids) == 0)
+            steps.append(dict(tag=tag, indices=ids))
+        return dict(costs=list(map(score, path)), steps=steps)
+
+    require(len(basis(x ^ y for x, y in zip(start, end))) == 4)
+    four = Counter(peak for peak, _ in paths(start, end, 4, len(A)))
+    require(sum(four.values()) == 20160 and min(four) == 81)
+    ranks, found = enumerate_five()
+    peaks = Counter(order(p)[0] for p in found)
+    require(peaks == {208: 4, 211: 2, 215: 3})
+    return dict(
+        peak_K_four_steps=dict(four),
+        pair_ranks=dict(ranks),
+        shortest_length_at_79=5,
+        peaks=dict(peaks),
+        paths=len(found),
+        certificates=[evidence(p) for p in sorted(found, key=order)],
+    )
 
 
 def run():
@@ -268,19 +428,35 @@ def run():
         keep = [i for i, m in enumerate(p) if m]
         require(repair(columns, initial, keep, 7) == p)
         require(repair(columns, initial, keep[1:], 7) is None)
-        bridges.append(dict(cost=score(p), removed=sum(m and not u for m, u in zip(initial, p)),
-                            added=sum(not m and bool(u) for m, u in zip(initial, p)),
-                            rank=len(basis(m ^ u for m, u in zip(initial, p)))))
+        bridges.append(
+            dict(
+                cost=score(p),
+                removed=sum(m and not u for m, u in zip(initial, p)),
+                added=sum(not m and bool(u) for m, u in zip(initial, p)),
+                rank=len(basis(m ^ u for m, u in zip(initial, p))),
+            )
+        )
     at77 = neighbourhood(columns, plans[5], 7, deps, 7)
     require(at77["nonincreasing_rank1"] == at77["nonincreasing_rank2"] == 0)
     components = [rank_one_component(columns, p, 7, 78) for p in plans[5:7]]
-    require(len(components[0]["costs"]) == 5 and min(components[0]["costs"]) == COSTS[5])
+    require(
+        len(components[0]["costs"]) == 5 and min(components[0]["costs"]) == COSTS[5]
+    )
     require(len(components[0]["adjacency"][0]) == at77["nearest_rank1_exits"] == 4)
     require(COSTS[6] not in components[0]["costs"])
-    return dict(fixture_sha256_lf=FIXTURE, pool=290, targets=7, costs=COSTS,
-                reverse_from_83=bridges, at_77=at77, rank_one_components=components,
-                rank_two_control=control(), direction_source="fixture_verified_membership",
-                full_enumeration="rangzwei.cpp + --check-directions")
+    return dict(
+        bridge=bridge79(columns, targets, plans[5], plans[6]),
+        fixture_sha256_lf=FIXTURE,
+        pool=290,
+        targets=7,
+        costs=COSTS,
+        reverse_from_83=bridges,
+        at_77=at77,
+        rank_one_components=components,
+        rank_two_control=control(),
+        direction_source="fixture_verified_membership",
+        full_enumeration="rangzwei.cpp + --check-directions",
+    )
 
 
 def main(argv):
@@ -293,8 +469,15 @@ def main(argv):
         _, _, _, deps = fixture()
         actual = [list(map(int, line.split())) for line in sys.stdin]
         require(sorted(actual, key=lambda a: (len(a), a)) == deps)
-        print(json.dumps(dict(fixture_sha256_lf=FIXTURE, directions=len(actual),
-                              exact_list_match=True)))
+        print(
+            json.dumps(
+                dict(
+                    fixture_sha256_lf=FIXTURE,
+                    directions=len(actual),
+                    exact_list_match=True,
+                )
+            )
+        )
     else:
         raise SystemExit("rueckwaerts.py [--quotient | --check-directions]")
 
