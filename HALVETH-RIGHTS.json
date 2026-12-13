@@ -1,0 +1,149 @@
+{
+  "schema": "halveth.rights.files.v1",
+  "repository": "Juri-Halveth/halveth-forschungslabor",
+  "version": "r3-2026-12-13.1",
+  "base": "82d04ae39a3768ed8c7956141e59937a1421a7d5",
+  "license_map": "LICENSES.md",
+  "license_text": {
+    "path": "LICENSE-HALVETH-PIRL-2.0.md",
+    "git_blob": "55f9f79acba46fea72970c930db1ded0930f6b54",
+    "sha256": "cbccae247a59b7d364a0613ad4f324d4a4c43c2ec749bd07e01b2ef5e17994b7"
+  },
+  "attribution": "Juri (Projekt HALVETH), @Juri-Halveth",
+  "scope": "Only original, protected and authorized contributions identified below in these exact bytes. No directory or future-version grant.",
+  "provenance": "Juri / HALVETH specified the research question, finite scope, tests, release constraints and priorities. Codex assisted with implementation and test execution. No presumption that generated lines are independently protected.",
+  "tdm": {
+    "reserved": true,
+    "scope": "listed authorized contributions only, to the extent legally reservable",
+    "reference": "UrhG § 44b Abs. 3",
+    "exceptions": [
+      "statutory exceptions including applicable research uses",
+      "earlier effective grants",
+      "hosting terms",
+      "permissions expressly granted by the license"
+    ]
+  },
+  "exclusions": [
+    "External evidence archives, their members and prior V5/Garden code",
+    "Third-party content, including solvers, tools, datasets, models and benchmarks",
+    "Facts, ideas, algorithms, methods, data formats, names and standards",
+    "Existing permissions, including MIT, ISC, Apache-2.0, CC0 and CC BY where applicable",
+    "The license text, documentation and rights metadata are outside the file list"
+  ],
+  "external_inputs": [
+    {
+      "archive": "HALVETH-RANG3-EXAKT.zip",
+      "sha256": "d6ec72678fd284165436edb6bc1e710f2a62d8850f7c394a02cd14059b4b1d7a",
+      "assignment": "NONE",
+      "distribution": "HOLD",
+      "reason": "No redistribution grant established for the complete package"
+    },
+    {
+      "archive": "HALVETH-Funktionsrekonstruktion-V5.zip",
+      "sha256": "c3d4829100590f429ea7b36b7db6be61fd6ce8263dbc17e0ef2f3af00b598266",
+      "assignment": "NONE",
+      "distribution": "HOLD",
+      "reason": "No redistribution grant established for the complete package"
+    }
+  ],
+  "files": [
+    {
+      "path": "mathematikraum/sat/struktur/rang3/abgleich.py",
+      "sha256": "420e5e8dfedd5a151ea5316fe6845de43c6cc7b1f5c150be2d626b3fba176737",
+      "git_blob": "2c7f62f5c2fc9e7d5aced99087985962eb332b92",
+      "origin": {
+        "kind": "new_ai_assisted_project_code",
+        "local_source_commit": "6cf290dc765a1bbc8847d9cc52ab4187f4d0e755",
+        "path": "mathematikraum/sat/struktur/rang3/abgleich.py"
+      },
+      "prior": "No prior grant identified for the new expression. Earlier grants for overlapping material survive.",
+      "contribution": "Zweite Aufgabenbildung, Prüfung der Träger im ursprünglichen Koordinatensystem und Zuordnung der nativen Ein- und Ausgaben",
+      "exceptions": "Das externe Aufgabenformat und die mathematischen Schranken bleiben ausgenommen.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    },
+    {
+      "path": "mathematikraum/sat/struktur/rang3/gegenprobe.py",
+      "sha256": "e8ceb3eb9f56bc9fdf6fa756db157a61166293fd646dea163d06c3c955295a3c",
+      "git_blob": "4f9be6e4d15b7d97e7577b971572a6b5a65de348",
+      "origin": {
+        "kind": "new_ai_assisted_project_code",
+        "local_source_commit": "6cf290dc765a1bbc8847d9cc52ab4187f4d0e755",
+        "path": "mathematikraum/sat/struktur/rang3/gegenprobe.py"
+      },
+      "prior": "No prior grant identified for the new expression. Earlier grants for overlapping material survive.",
+      "contribution": "Eigenständige Prüfung von Wahrheitstafeln, ANF, Rängen, Circuit-Kanten, Startplänen und Maskenräumen",
+      "exceptions": "Liest externe V5- und R3-Daten. Keine Einbeziehung der Polynome oder Pläne.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    },
+    {
+      "path": "mathematikraum/sat/struktur/rang3/klein.py",
+      "sha256": "60856b0673cbc26dba961524ff32e1ca72043eee451376f70607dd05dc43e039",
+      "git_blob": "60495c92bf8ba84a86de3415e31f3c531aa5423d",
+      "origin": {
+        "kind": "new_ai_assisted_project_code",
+        "local_source_commit": "6cf290dc765a1bbc8847d9cc52ab4187f4d0e755",
+        "path": "mathematikraum/sat/struktur/rang3/klein.py"
+      },
+      "prior": "No prior grant identified for the new expression. Earlier grants for overlapping material survive.",
+      "contribution": "Synthetische kleine Vollvergleiche und Kontrolle der Zuordnung von Ergänzungsaufgaben",
+      "exceptions": "Ruft externe Kontrollen sowie fasern.cpp, rang2.cpp und finish.cpp auf. Kein Rechteanspruch auf deren Code, Daten oder Ausgaben.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    },
+    {
+      "path": "mathematikraum/sat/struktur/rang3/lauf.py",
+      "sha256": "009a0401c344f8fdb0518a349093057c34cf1c1c1c01ba0b52262c419590f7f7",
+      "git_blob": "db1f1ecf76c836a40b2947923dd7e0a5fc80c60f",
+      "origin": {
+        "kind": "new_ai_assisted_project_code",
+        "local_source_commit": "6cf290dc765a1bbc8847d9cc52ab4187f4d0e755",
+        "path": "mathematikraum/sat/struktur/rang3/lauf.py"
+      },
+      "prior": "No prior grant identified for the new expression. Earlier grants for overlapping material survive.",
+      "contribution": "Adapter für sechs Prioritätsaufgaben mit erhaltener ID und Protokollierung der nativen Aufrufe",
+      "exceptions": "Verwendet Funktionen aus nachrechnen.py über Import und runpy. Die externen Implementierungen, Protokolle und Binärprogramme sind ausgenommen.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    },
+    {
+      "path": "mathematikraum/sat/struktur/rang3/negativ.py",
+      "sha256": "d4cb2a1a3803a3e56de9a0618fc16f05028989ee7f0eb56301651c7a1d1ab798",
+      "git_blob": "131cfcacbc752a045f5d47a6bd15e8fed8523c72",
+      "origin": {
+        "kind": "new_ai_assisted_project_code",
+        "local_source_commit": "6cf290dc765a1bbc8847d9cc52ab4187f4d0e755",
+        "path": "mathematikraum/sat/struktur/rang3/negativ.py"
+      },
+      "prior": "No prior grant identified for the new expression. Earlier grants for overlapping material survive.",
+      "contribution": "Fehlereinspeisung in getrennten Testwerten und Prüfung des Ablehnungsgrundes",
+      "exceptions": "Liest die gesondert gehaltenen Instanzen und Referenzzeilen.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    },
+    {
+      "path": "mathematikraum/sat/struktur/rang3/pruefstand.py",
+      "sha256": "f671ef26e20ec75abca4ced88ea0731bf96c849f77acbd9e4d12c5b9ff125dd5",
+      "git_blob": "cc25a80bcc38397a92c2f0ea60c6435c9b8f4783",
+      "origin": {
+        "kind": "new_ai_assisted_project_code",
+        "local_source_commit": "6cf290dc765a1bbc8847d9cc52ab4187f4d0e755",
+        "path": "mathematikraum/sat/struktur/rang3/pruefstand.py"
+      },
+      "prior": "No prior grant identified for the new expression. Earlier grants for overlapping material survive.",
+      "contribution": "R3-spezifische Auftragsbindung, Manifestkontrolle, Abschnittsprüfung und Statusentscheidung",
+      "exceptions": "Benutzt garden_v5.py, garden_research.py und garden_jobs.py. Bestehende Sperrlogik, Jobkonventionen, Schnittstellen und deren Implementierungen bleiben ausgenommen.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    },
+    {
+      "path": "mathematikraum/sat/struktur/rang3/test_pruefstand.py",
+      "sha256": "51afd0a2f186aaec02a057b8a3908482ee713c4964346c124db71053bbf44d98",
+      "git_blob": "6236650fb79b4756fdf1273b5edf0ed61e1299c8",
+      "origin": {
+        "kind": "new_ai_assisted_project_code",
+        "local_source_commit": "6cf290dc765a1bbc8847d9cc52ab4187f4d0e755",
+        "path": "mathematikraum/sat/struktur/rang3/test_pruefstand.py"
+      },
+      "prior": "No prior grant identified for the new expression. Earlier grants for overlapping material survive.",
+      "contribution": "Lokale Tests der Bindung, fehlender und beschädigter Ergebnisse sowie unvollständiger Läufe",
+      "exceptions": "Die Testfälle nutzen die bestehende Garden-Konvention.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    }
+  ]
+}
