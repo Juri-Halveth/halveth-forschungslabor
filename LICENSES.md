@@ -3,6 +3,56 @@
 Diese Auswahl übernimmt ihre jeweiligen ursprünglichen Dateilizenzen. Sie
 verleiht keine Rechte an verlinkten Quellen oder an fremden Projekten.
 
+## Rang 3 im festen V5-Pool
+
+Für die Fassung `r3-2026-12-13.1` im Verzeichnis
+`mathematikraum/sat/struktur/rang3/` gelten diese Einzelzuordnungen vor den
+allgemeinen Regeln für Mathematikraum, Code, Tests, JSON und Markdown.
+[Nur die hier genannten neuen, schutzfähigen Eigenanteile](HALVETH-RIGHTS.json)
+im Rahmen der eigenen Rechte stehen unter der
+[HALVETH Public-Interest Research License 2.0](LICENSE-HALVETH-PIRL-2.0.md).
+Sie sind **source-available unter HALVETH-PIRL**. Die Erlaubnis gilt für die
+dort beschriebenen nichtkommerziellen Zwecke im öffentlichen Interesse.
+
+| Datei | Neu zugeordneter Anteil | Kennung |
+| --- | --- | --- |
+| `abgleich.py` | Zweite Aufgabenbildung, Prüfung der Träger im ursprünglichen Koordinatensystem und Zuordnung der nativen Ein- und Ausgaben | `LicenseRef-HALVETH-PIRL-2.0` |
+| `gegenprobe.py` | Eigenständige Prüfung von Wahrheitstafeln, ANF, Rängen, Circuit-Kanten, Startplänen und Maskenräumen | `LicenseRef-HALVETH-PIRL-2.0` |
+| `klein.py` | Synthetische kleine Vollvergleiche und Kontrolle der Zuordnung von Ergänzungsaufgaben | `LicenseRef-HALVETH-PIRL-2.0` |
+| `lauf.py` | Adapter für sechs Prioritätsaufgaben mit erhaltener ID und Protokollierung der nativen Aufrufe | `LicenseRef-HALVETH-PIRL-2.0` |
+| `negativ.py` | Fehlereinspeisung in getrennten Testwerten und Prüfung des Ablehnungsgrundes | `LicenseRef-HALVETH-PIRL-2.0` |
+| `pruefstand.py` | R3-spezifische Auftragsbindung, Manifestkontrolle, Abschnittsprüfung und Statusentscheidung | `LicenseRef-HALVETH-PIRL-2.0` |
+| `test_pruefstand.py` | Lokale Tests der Bindung, fehlender und beschädigter Ergebnisse sowie unvollständiger Läufe | `LicenseRef-HALVETH-PIRL-2.0` |
+
+### Dateibindung und Ausnahmen
+
+`HALVETH-RIGHTS.json` ergänzt das Herkunftsregister. Im Schema
+`halveth.rights.files.v1` benennen `repository` und `version` das Projekt und die
+Fassung. Jeder Eintrag in `files` bindet relativen Pfad, Git-Blob und SHA-256
+der unveränderten Dateibytes an `contribution`, `SPDX-License-Identifier`,
+`prior` und `exceptions`. `origin` nennt die erste lokale Implementierung.
+Öffentlich überprüfbar sind Pfad, Blob und SHA-256 auch ohne den lokalen
+Zwischencommit. Nur die Mitgliedschaft mit identischen Bytes zählt.
+Die Kennungen stehen im Register, damit die geprüften Quelldateien bytegleich
+bleiben. Andere Fassungen brauchen eine eigene Zuordnung.
+
+`external_inputs` bindet getrennt aufbewahrte Archive. Weder diese Archive
+noch ihre Mitglieder, erzeugte Binärdateien, fremde Werkzeuge, Modellgewichte
+oder vorbestehende Garden- und V5-Anteile sind hiermit neu lizenziert. Ältere
+wirksame Freigaben und fremde Hinweise bleiben erhalten. Mathematische
+Verfahren, Ideen, Fakten, Personen und externe Systeme sind ausgenommen.
+
+Juri / HALVETH hat Aufgabe, Suchgrenzen, Prioritäten und Prüfkriterien
+vorgegeben. Codex wirkte an Implementierung und Prüfungen mit. Die Zuordnung
+unterstellt keinen Schutz jeder erzeugten Zeile. `tdm` wiederholt den
+Vorbehalt nur im rechtlich möglichen Umfang der gelisteten Anteile.
+Gesetzliche Ausnahmen, wirksame frühere Rechte und Plattformbedingungen
+bleiben unberührt. Für die eigenen beschreibenden Metadaten gilt CC0,
+für neue Erläuterungen CC BY 4.0. Das ändert die Zuordnungen der genannten
+Werke und die Bedingungen des unveränderten Lizenztextes nicht.
+
+## Bisherige Zuordnungen
+
 | Dateien | Bedingungen |
 | --- | --- |
 | Mathematikraum einschließlich Webexport | Die [bestandteilspezifischen Quellen- und Lizenzangaben](https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/mathematikraum/archiv/QUELLEN.md) haben Vorrang. Das gilt auch für Auszüge und abgeleitete Ansichten der MSC2020-Klassifikation (CC BY-NC-SA 4.0), des Erdős-Datensatzes (Apache-2.0) und der Metamath-Bücher (CC0). |
