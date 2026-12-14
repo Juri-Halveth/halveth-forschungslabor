@@ -43,6 +43,30 @@ class Checks(unittest.TestCase):
             with self.subTest(field=mutate):
                 self.assertRaises(ValueError, V.replay, 2, self.cs, bad)
 
+    def test_poly_partial_core(self):
+        from collections import Counter
+        from time import perf_counter
+
+        cs = [(-4, 1, 2), (-4, 1, -2), (-5, 2, 3)]
+        trail = [-1, -1, -1, -1, 1, 1]
+        clause, evidence = live.polynomial_reason(
+            5, cs, trail, Counter(), perf_counter() + 5
+        )
+        self.assertEqual(set(clause), {1, -4})
+        self.assertEqual(len(evidence["clauses"]), 3)
+        event = dict(evidence, clause=list(clause))
+        V.events(5, cs, [], [event])
+        # Each participating factor must still be justified by its source.
+        missing = dict(event, assumptions=[], clause=[1])
+        self.assertRaises(ValueError, V.events, 5, cs, [], [missing])
+        extra = copy.deepcopy(event)
+        extra["certificate"]["factors"].append([2, [0]])
+        self.assertRaises(ValueError, V.events, 5, cs, [], [extra])
+        for field, value in [("clauses", 99), ("residuals", [2, -3])]:
+            bad = copy.deepcopy(event)
+            bad[field][-1] = value
+            self.assertRaises(ValueError, V.events, 5, cs, [], [bad])
+
     def test_guard(self):
         cs = [(1, 2, -3), (-1, -2, -3)]
         e = dict(

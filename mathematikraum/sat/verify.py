@@ -241,11 +241,16 @@ def events(n, original, rows, log):
                 and not set(vs) & {abs(l) for l in ass},
                 "polynomial map",
             )
+            # Factor indices address the local core, not the original clause list.
+            # Only participating equations contribute assumptions to the proof.
+            used = {i for i, _ in e["certificate"]["factors"]}
             fs = []
-            for j, res in zip(e["clauses"], e["residuals"], strict=True):
-                need(
-                    0 <= j < len(cs) and set(res) == cs[j] - ass, "conditional equation"
-                )
+            core = zip(e["clauses"], e["residuals"], strict=True)
+            for i, (j, res) in enumerate(core):
+                need(type(j) is int and 0 <= j < len(cs), "clause index")
+                need(set(res) <= cs[j], "residual clause")
+                if i in used:
+                    need(set(res) == cs[j] - ass, "conditional equation")
                 fs.append(
                     equation(
                         [(vs.index(abs(l)) + 1) * (1 if l > 0 else -1) for l in res]
