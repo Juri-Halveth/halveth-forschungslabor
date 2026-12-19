@@ -49,7 +49,18 @@ node --test branches/security-research-hub/model.test.mjs
 node branches/security-research-hub/cli.mjs fixture serialization
 node branches/security-research-hub/cli.mjs plan branches/security-research-hub/example-input.json
 node branches/security-research-hub/cli.mjs plan branches/security-research-hub/example-input.json --markdown
+node branches/security-research-hub/cli.mjs atlas H02
 ```
+
+Der lokale Katalogeintrag `atlas` durchsucht 45 Forschungsfamilien und 53
+Werkzeug- und Referenzprofile aus dem Hackwissen-Manifest vom 19. Dezember 2026.
+Der ausgewiesene SHA-256-Wert bindet das zugrunde liegende Manifest. Die Karten
+beschreiben Forschungsfragen, Quellen und Grenzen. Sie melden keine installierten
+Werkzeuge, ausgeführten Experimente oder neuen Sicherheitsbefunde.
+`manifest_status` und `manifest_checked_on` bezeichnen nur den gelieferten
+Manifeststand. Spätere lokale Quellenimporte benötigen eigene NOVA-Belege.
+Für 33 der 45 Forschungsfamilien fehlt im Manifest noch ein explizites
+Prüfkriterium; der Katalog zeigt dafür `oracle_status: UNSPECIFIED`.
 
 Die letzten beiden Befehle schreiben auf stdout. Eine gewünschte Datei lässt
 sich mit einer expliziten Shell-Umleitung erzeugen. Ein freies Zielsystem ist
