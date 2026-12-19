@@ -78,7 +78,7 @@ export const publicFiles = Object.freeze([
   ...["index.html", "style.css", "view.mjs", "core.mjs", "catalog.mjs", "README.md", "SOURCES.md"].map((name) => ({
     path: "sicherheitslabor/" + name, sourcePath: "branches/security-workbench/" + name,
   })),
-  ...["index.html", "style.css", "view.mjs", "model.mjs", "catalog.mjs", "README.md", "SOURCES.md", "example-input.json"].map((name) => ({
+  ...["index.html", "style.css", "view.mjs", "model.mjs", "catalog.mjs", "hackwissen-catalog.mjs", "README.md", "SOURCES.md", "example-input.json"].map((name) => ({
     path: "security/" + name, sourcePath: "branches/security-research-hub/" + name,
   })),
   { path:"wissen/LEARNING_PIPELINE.md", sourcePath:"catalog/LEARNING_PIPELINE.md" },

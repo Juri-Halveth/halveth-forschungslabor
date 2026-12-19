@@ -2,6 +2,7 @@
 // Public, newly written method descriptions. No confidential report metadata.
 export const VERSION = '1.0.0';
 export const REVIEWED_AT = '2026-10-25';
+export { HACKWISSEN_MANIFEST_SHA256, HACKWISSEN_ENTRIES } from './hackwissen-catalog.mjs';
 export const SOURCES = Object.freeze([
   {id:'h1-report',publisher:'HackerOne',title:'Einen reproduzierbaren Report verfassen',url:'https://docs.hackerone.com/en/articles/8473994-submitting-reports'},
   {id:'h1-disclosure',publisher:'HackerOne',title:'Programmpolicy, Veröffentlichung und Vergütung',url:'https://www.hackerone.com/terms/disclosure-guidelines'},
