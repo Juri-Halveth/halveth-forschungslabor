@@ -30,6 +30,33 @@ Für die Kette \(X_0\xrightarrow{H_1}X_1\xrightarrow{H_2}\cdots\xrightarrow{H_n}
 
 Das erfolgreiche Zusatzbit ist ein **zusätzlicher Messzweig am Original**: \(X\to(H(X),b(X))\). Es ist kein späteres Auslesen eines bereits verlorenen Bits aus \(H(X)\). Diese Unterscheidung trennt zusätzliche Beobachtung von bloßer Umkodierung eines bestehenden Trägers.
 
+## Phase 9: Mindestzahl, Ausfall und fehlerhafte Zusatzfelder
+
+[`redundanz.py`](redundanz.py) gruppiert erneut alle 65.536 binären 4×4-Muster nach den **intakt vorausgesetzten** Zeilen-, Spalten- und `row+column`-Summen. Die Verteilung der 59.256 Spuren nach Zahl möglicher Originale ist:
+
+| Originale pro Spur | 1 | 2 | 3 | 4 | 5 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Spuren | 54.272 | 4.016 | 672 | 264 | 32 |
+
+Aus allen Kandidatenpaaren innerhalb derselben Spur entstehen 7.936 kollidierende Paare, aber nur **13 verschiedene Bit-Differenzmuster**. Für eine fest gewählte Menge \(S\) zusätzlich gespeicherter Rasterfelder sei \(d(S)\) die kleinste Zahl ausgewählter Felder, in denen sich irgendein solches Paar unterscheidet. Die vollständige Enumeration aller \(2^{16}\) Feldmengen liefert:
+
+| Bedingung an \(d(S)\) | Bedeutung bei intakten Projektionssummen | Kleinste Feldzahl | Zahl optimaler Feldmengen |
+| --- | --- | ---: | ---: |
+| \(d\geq1\) | Exakte Rekonstruktion | 3 | 8 |
+| \(d\geq2\) | Ein **bekanntes** fehlendes Zusatzfeld verkraftbar | 4 | 2 |
+| \(d\geq3\) | Einen **unbekannt platzierten** falschen Zusatzbitwert korrigierbar | 7 | 24 |
+
+Die im Gespräch markierten Felder mit nullbasierten Positionen \(\{2,6,7\}\) und \(\{2,6,7,12\}\) gehören zu den jeweiligen optimalen Mengen. Drei Bits sind auch informationstheoretisch nötig, weil eine Projektionsspur bis zu fünf Originale zulässt und \(2^2<5\). Die Vollsuche zeigt zusätzlich, dass **drei gewöhnliche feste Feldmessungen tatsächlich genügen**. Bei **vier** intakten Projektionsrichtungen sinken die kleinsten Feldzahlen für dieselben drei Ziele auf 1, 2 und 3; hierfür gibt es 8, 28 und 56 optimale Feldmengen.
+
+### Ungesteuert erhaltene Feldspuren
+
+Ein getrenntes, **deklariertes** Zufallsmodell lässt die drei Projektionsrichtungen immer intakt und jedes der 16 Zusatzfelder unabhängig mit Wahrscheinlichkeit \(p=1/10.000\) überleben. Unter dieser Annahme sind zwei Fragen verschieden:
+
+- **Universelle Rekonstruktion:** Das überlebende Feldset muss *jedes* der 65.536 möglichen Originale trennen. Die exakte Teilmengenzählung ergibt eine Wahrscheinlichkeit von etwa \(8{,}04177005\times10^{-12}\). Überleben genau drei zufällig ausgewählte Felder, schaffen dies nur \(8/\binom{16}{3}=1/70\) der Sets. Bei genau vier sind es \(522/\binom{16}{4}=261/910\).
+- **Ein zufällig gewähltes Original:** Bei zusätzlich **gleichverteilt angenommenen** Originalmustern beträgt die Wahrscheinlichkeit, dass das konkrete Original aus den überlebenden Daten eindeutig ist, etwa \(0{,}8282148278\). Schon ohne Zusatzfelder sind \(54.272/65.536=0{,}828125\) der Originale durch ihre Projektionsspur eindeutig. Dieser Durchschnitt ist keine Garantie für ein bestimmtes unbekanntes Original.
+
+Die erste Wahrscheinlichkeit zählt erfolgreiche Feldmengen. Die zweite mittelt außerdem über mögliche Originale und wird mit einer endlichen Einschluss-Ausschluss-Rechnung über jede Mehrdeutigkeitsklasse bestimmt. Beide gelten nur für **16 unabhängige Zusatzspuren bei dauerhaft intakten Projektionssummen**, nicht für tausende reale physikalische Wechselwirkungen. Gemeinsame Ausfälle, fehlerhafte Summen, Messrauschen oder unbekannte Verteilungen verlangen andere Modelle. Ein einzelner Trägerausfall ist nur dann durch die Vier-Feld-Konstruktion abgedeckt, wenn die ausgefallene Position erkennbar ist; ein unerkannter falscher Bitwert benötigt die Sieben-Feld-Konstruktion.
+
 Der endliche Rasterversuch ist ein mathematisches Modell für gespeicherte Schatten-Summen. Ein echter Trägerwechsel durch Reflexion, Absorption oder bleibende Materialveränderung braucht einen eigenen physikalischen Operator, Messfehler, Kalibrierung und Kontrollen. Bei rauschenden oder stochastischen Übergängen wird aus exakter Gleichheit eine andere, ausdrücklich zu definierende Frage nach unterscheidbaren Verteilungen und Fehlerraten.
 
-Aus dem Repository-Stamm: `python -B mathematikraum/restinformation/schatten_und_ketten.py`.
+Aus dem Repository-Stamm: `python -B mathematikraum/restinformation/schatten_und_ketten.py` und `python -B mathematikraum/restinformation/redundanz.py`.
