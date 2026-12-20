@@ -51,8 +51,32 @@ Das ist kein mehrfaches Explodieren: Verschiedene Wege liefern verzögerte Bilde
 
 Das ist die entscheidende Methode für die größere Frage: Nicht rückwirkend ein Muster „Echo“ nennen, sondern aus der gemeinsamen-Herkunft-Hypothese **vor der nächsten Beobachtung** etwas ableiten, das eine Alternative nicht in gleicher Weise erwartet.
 
+## Phase 2: vier Beobachter und eine zurückgehaltene Spur
+
+Das vom Nutzer gelieferte, unverändert übernommene [`vier_beobachter.py`](vier_beobachter.py) hat den SHA-256 `19c24b54859ac1443c3f21aebeee34f6b3c9738459e163c21924402fc18c5987`. Im darin **deklarierten** Direktwegmodell stehen A bei 0 und B bei 7; die Ankünfte sind 2 und 5. Für einen Ursprung \(0<x<7\), Geschwindigkeit 1 und synchronisierte Uhren gilt \(2=e+x\), \(5=e+7-x\). Addieren und subtrahieren liefert \(x=2\), \(e=0\). Die zurückgehaltenen Sensoren C bei 3 und D bei 5 müssen dann zu den Zeiten 1 und 3 empfangen; beide synthetischen Testspuren passen. Die zusätzliche D-Spur widerlegt eine **zeitgleiche** lokale Kopie bei C und D, während vier passend getaktete getrennte Quellen weiterhin dieselben Aufzeichnungen erzeugen können.
+
+Ein gemeinsamer Uhrenversatz \(b\) lässt die Ortsrechnung unverändert und verschiebt die rekonstruierte Emission auf \(e+b\). Darum ist \(e=0\) ein Ergebnis **relativ zur angenommenen gemeinsamen Uhr**, kein aus den Spuren allein gewonnener absoluter Zeitpunkt.
+
+Für Refsdal sind die Zahlen 361 und 376 Tage als Vergleich publizierter Ergebnisse nachvollziehbar: Das Modell **Gri-g** gab \(361^{+19}_{-27}\) Tage für SX relativ zu S1 an, bei der genannten Referenz \(H_0=70\); eine spätere Auswertung gibt \(376.0^{+5.6}_{-5.5}\) Tage an. Die Differenz der Zentralwerte beträgt 15 Tage oder \(15/376\approx3{,}99\%\) der späteren Messung. Der spätere Zentralwert liegt innerhalb des genannten Vorhersageintervalls; die Prozentzahl allein ist keine Gütebewertung. Quellen: [Vorhersagetabelle](https://iopscience.iop.org/article/10.3847/2041-8213/aaa95f/pdf), [spätere Lichtkurvenauswertung](https://iopscience.iop.org/article/10.3847/1538-4357/ac4ccb). Die Rohphotometrie wurde hier nicht neu ausgewertet.
+
+## Phase 3: Was ohne gemeinsame Uhr erhalten bleibt
+
+Für wiederholte Ereignisse \(j\) an Sensor \(i\) sei die angezeigte Zeit
+
+\[
+r_{ij}=a_i(e_j+\tau_i)+b_i.
+\]
+
+Hier ist \(e_j\) die gemeinsame Emissionszeit, \(\tau_i\) eine für die Ereignisse **konstante** Laufzeit entlang des jeweiligen Weges, \(a_i>0\) eine konstante lokale Taktrate und \(b_i\) ein unbekannter Uhrenoffset. Diese Voraussetzungen sind Teil des Modells und müssen bei realen Sensoren gesondert geprüft werden.
+
+- Bei zwei Ereignissen verschwindet \(b_i\) und \(\tau_i\) in der Differenz: \(r_{i2}-r_{i1}=a_i(e_2-e_1)\). Mit bekannten gleichen Taktraten überlebt das Intervall auch ohne gemeinsame absolute Uhr.
+- Sind zusätzlich die \(a_i\) unbekannt, braucht es drei Ereignisse. Dann ist innerhalb jedes Sensors \((r_{i2}-r_{i1})/(r_{i3}-r_{i2})=(e_2-e_1)/(e_3-e_2)\), sofern der Nenner nicht null ist. Dieser Quotient überlebt Offset, konstante Laufzeit und konstante Taktrate.
+- Die Ortskoordinate der Quelle fällt aus diesen Differenzen heraus. Mit beliebigen getrennten Uhrenoffsets passen im Vier-Sensor-Modell sogar verschiedene Quellorte zu denselben angezeigten Zeiten. Ändert sich ein Weg zwischen zwei Ereignissen oder driftet eine Uhr nichtlinear, gilt die Invariante nicht mehr.
+
+[`uhren_und_wege.py`](uhren_und_wege.py) zeigt exakt zwei verschiedene Quellorte mit identischen Zwei-Ereignis-Aufzeichnungen, den bei vier verschiedenen Taktraten gleichen Quotienten \(2/3\) und eine gezielte Wegänderung, die ihn an Sensor D bricht. Auch dieser Quotient ist eine **Konsistenzrelation**: Getrennte passend koordinierte Quellen können ihn nachbilden. Er identifiziert keine historische Person, Singularität oder ursprüngliche Aussendung.
+
 ## Ausführbare Gegenprobe
 
-Aus dem Repository-Stamm: `python -B mathematikraum/echo-ohne-original/gegenprobe.py`. Das Skript berechnet die Kandidaten, die redundante und die trennende dritte Beobachtung, den Widerspruchsfall und den Formvergleich ohne Original als Eingabe mit ganzzahliger Arithmetik. Die unendliche Mehrdeutigkeit und der Rangschluss stehen als Beweis oben; die endliche Enumeration illustriert sie innerhalb der genannten Nichtnegativitätsgrenze.
+Aus dem Repository-Stamm ausführen: `python -B mathematikraum/echo-ohne-original/gegenprobe.py`, `python -B mathematikraum/echo-ohne-original/vier_beobachter.py` und `python -B mathematikraum/echo-ohne-original/uhren_und_wege.py`. Alle drei Skripte rechnen offline. Die unendliche Mehrdeutigkeit und die Invarianten folgen aus den Gleichungen; die endlichen Skripte illustrieren und prüfen die deklarierten Fälle.
 
 **Nächster unterscheidender Schritt für reale Daten:** Vor einer Quellbehauptung die konkreten Sensoren, ihren Übertragungsweg, Zeitbasis, Rauschen und eine alternative gemeinsame Störquelle binden. Dann eine Beziehung vorhersagen, die gemeinsamer Ursprung und unabhängige Quellen unterschiedlich erwarten. Ein Treffer wäre eine neue Beobachtung innerhalb dieser Coverage, kein Zugriff auf eine unbeobachtete „erste“ Aussendung.
