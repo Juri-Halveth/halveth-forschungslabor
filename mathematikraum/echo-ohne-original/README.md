@@ -95,8 +95,34 @@ Die Echos identifizieren unter denselben Modellannahmen \(x/L=2/7\) und \(2La/v=
 
 Das sind Aussagen über das deklarierte Zwei-Spiegel-Modell. Ein reales Echoexperiment benötigt zusätzlich geprüfte Pfadzuordnung, Reflexionseigenschaften, Zeitauflösung und mögliche ausgelassene Ankünfte. Die exakten Simulationen belegen keine neue physikalische Wirkung oder wissenschaftliche Priorität.
 
+## Phase 5: bekannte Spiegelverschiebung als Maßstab
+
+Das vom Nutzer gelieferte [`spiegelversatz.py`](spiegelversatz.py) wurde bytegenau übernommen; SHA-256 `129fda037f875d18920a18ca9565ab0cb4c5243929734fab570ec53ce79dcf17`. Die Quelle und der linke Spiegel bleiben fest. Der rechte Spiegel wandert zwischen zwei getrennten Impulsen um die **bekannte, positive** Länge \(\Delta L\); das Verhältnis \(k=a/v\) aus Uhrentakt und Ausbreitungsgeschwindigkeit bleibt gleich. Je Lauf werden drei **aufeinanderfolgende** Echos beobachtet, wobei die Startphase unbekannt sein darf. Die Zeitnullpunkte der zwei Läufe dürfen sich unterscheiden.
+
+Die ungeordneten Paare der benachbarten Echoabstände sind dann \(\{2kx,2k(L-x)\}\) und \(\{2kx,2k(L+\Delta L-x)\}\). Ihr einziger gemeinsamer **Wert** ist \(g=2kx\), auch wenn in einem Lauf zwei Abstände zufällig gleich sind. Die Perioden \(P_A=T^A_3-T^A_1=2kL\) und \(P_B=T^B_3-T^B_1=2k(L+\Delta L)\) liefern
+
+\[
+k=\frac{P_B-P_A}{2\Delta L},\qquad L=\frac{P_A}{2k},\qquad x=\frac{g}{2k}.
+\]
+
+Für \((47,59,89)\) und \((61,97,109)\) sind \(P_A=42\), \(P_B=48\), \(g=12\), \(\Delta L=1\). Damit folgen \(k=3,L=7,x=2\). Das Originalskript prüft 21.120 exakte Parametertupel, einschließlich beider Startphasen, und zwei Negativkontrollen. Sein Gegenmodell \(L=7/13,x=5/13\) erzeugt dieselben sechs Zeiten, wenn \(k\) zwischen den Läufen wechseln darf. **Die Konstanz von \(k\) ist folglich entscheidend.** Der rekonstruierte Ort bezieht sich auf den festgehaltenen linken Spiegel; ein absoluter äußerer Koordinatenursprung wird nicht gewonnen.
+
+## Anschlussprobe: Beobachterbewegung bei unbekannten Spiegelpositionen
+
+[`beobachterbewegung.py`](beobachterbewegung.py) prüft eine **enger gebundene** Variante: Die zwei Spiegel bleiben fest, die Quelle bleibt bei \(x\), und der Beobachter wandert um die bekannte, gerichtete Strecke \(\delta\) von \(p\) nach \(p+\delta\). Der linke Spiegel definiert nur den Koordinatenursprung 0; seine absolute Außenposition und \(L\) sind vorab unbekannt. Für beide Läufe gilt dasselbe \(k=a/v>0\), aber jeder hat einen eigenen unbekannten Zeitnullpunkt. Es gibt keinen aufgezeichneten Direktweg.
+
+Diese Probe verlangt **erkannte und über beide Läufe zugeordnete Echo-Familien**. Ihre Weglängen sind \(d_\mathrm{left}=x+p\), \(d_\mathrm{right}=2L-x-p\), \(d_+=2L+x-p\), \(d_-=2L-x+p\) und \(d_\mathrm{left,next}=2L+x+p\). Aus Zeitdifferenzen definieren wir \(O=T_\mathrm{right}-T_\mathrm{left}\), \(E=T_+-T_-\) und \(P=T_\mathrm{left,next}-T_\mathrm{left}\). Dann gilt bei Position \(p\)
+
+\[
+O=2k(L-x-p),\qquad E=2k(x-p),\qquad P=2kL.
+\]
+
+Nach der Bewegung sind \(O'=O-2k\delta\) und \(E'=E-2k\delta\). Damit ist \(k=(O-O')/(2\delta)\) bestimmbar; \(E-E'=2k\delta\) ist eine unabhängige Modellkontrolle. Weiter folgen \(L=P/(2k)\), \(x+p=L-O/(2k)\) und \(x-p=E/(2k)\), also sowohl \(x\) als auch \(p\) **relativ zum linken Spiegel**. Die Skriptprobe rekonstruiert für \(\delta=1/2\) exakt \((L,x,p,k)=(7,2,1,3)\), läuft über 3.672 weitere exakte Parameterfälle und verwirft eine manipulierte Pfadzeit.
+
+Die Zuordnung der Echo-Familien ist hier eine **zusätzliche Beobachtungsannahme**, kein Ergebnis allein aus unbeschrifteten Zeitstempeln. Wird nur die Größe, aber nicht die Richtung der Bewegung bekannt, bleibt außerdem eine Spiegelvertauschung als mögliche Koordinatensymmetrie. Andere Raumtopologien, bewegte Quellen, verändertes \(k\), Pfadverlust und überlappende Impulse sind mit dieser Probe nicht entschieden. Für eine reale Messung wäre die Pfadzuordnung deshalb der nächste eigenständig zu belegende Schritt.
+
 ## Ausführbare Gegenprobe
 
-Aus dem Repository-Stamm ausführen: `python -B mathematikraum/echo-ohne-original/gegenprobe.py`, `python -B mathematikraum/echo-ohne-original/vier_beobachter.py`, `python -B mathematikraum/echo-ohne-original/uhren_und_wege.py`, `python -B mathematikraum/echo-ohne-original/echo_ohne_direktweg.py` und `python -B mathematikraum/echo-ohne-original/unbekannte_raumlaenge.py`. Alle fünf Skripte rechnen offline. Die Mehrdeutigkeiten und Invarianten folgen aus den Gleichungen; die endlichen Skripte illustrieren und prüfen die deklarierten Fälle.
+Aus dem Repository-Stamm ausführen: `python -B mathematikraum/echo-ohne-original/gegenprobe.py`, `python -B mathematikraum/echo-ohne-original/vier_beobachter.py`, `python -B mathematikraum/echo-ohne-original/uhren_und_wege.py`, `python -B mathematikraum/echo-ohne-original/echo_ohne_direktweg.py`, `python -B mathematikraum/echo-ohne-original/unbekannte_raumlaenge.py`, `python -B mathematikraum/echo-ohne-original/spiegelversatz.py` und `python -B mathematikraum/echo-ohne-original/beobachterbewegung.py`. Alle sieben Skripte rechnen offline. Die Mehrdeutigkeiten und Invarianten folgen aus den Gleichungen; die endlichen Skripte illustrieren und prüfen die deklarierten Fälle.
 
 **Nächster unterscheidender Schritt für reale Daten:** Vor einer Quellbehauptung die konkreten Sensoren, ihren Übertragungsweg, Zeitbasis, Rauschen und eine alternative gemeinsame Störquelle binden. Dann eine Beziehung vorhersagen, die gemeinsamer Ursprung und unabhängige Quellen unterschiedlich erwarten. Ein Treffer wäre eine neue Beobachtung innerhalb dieser Coverage, kein Zugriff auf eine unbeobachtete „erste“ Aussendung.
