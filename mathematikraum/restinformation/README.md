@@ -14,6 +14,8 @@ Ein binäres \(n\times n\)-Muster \(X\) enthält pro Feld 0 (frei) oder 1 (abges
 
 Bei 3×3 bestehen nach drei Richtungen acht zweideutige Klassen mit je zwei Mustern. Das zusätzlich **am Original** gelesene Feld oben Mitte trennt alle acht Paare; oben links trennt keines der acht Paare vollständig (504 verschiedene kombinierte Spuren). Bei 4×4 enthält eine Klasse nach drei Richtungen bis zu fünf Muster. Ein einzelnes binäres Zusatzfeld kann fünf Kandidaten nicht eindeutig unterscheiden; das beste feste Feld ergibt 62.096 statt 65.536 verschiedene kombinierte Spuren. Die Zahl verschiedener Spuren ist dabei keine Messung der physikalisch erhaltenen Information eines Materials.
 
+Mit **vier** Richtungen bleiben bei 4×4 noch 256 Zweierklassen. Hier trennt ein passend gewähltes festes Feld alle Paare und erhöht die Zahl unterscheidbarer Muster auf 65.536. Ob ein Bit genügt, hängt also an den **vorher bereits gespeicherten Spuren**; weder die Rastergröße noch das Bit allein entscheidet das.
+
 Die beiden im Gespräch gezeigten 3×3-Muster haben gleiche Zeilen-, Spalten- und `row+column`-Summen, aber verschiedene Summen in der anderen Diagonalrichtung und verschiedene Werte oben Mitte. Die Fallunterscheidung ist daher exakt **relativ zum deklarierten Projektionsoperator**.
 
 ## Welche Eigenschaft überlebt eine Kette?

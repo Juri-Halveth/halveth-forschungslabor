@@ -49,8 +49,12 @@ def main():
     assert [stats(g)["distinct_traces"] for g in three] == [64, 328, 504, 512]
     assert [stats(g)["uniquely_reconstructed_originals"] for g in three] == [8, 230, 496, 512]
     assert [stats(g)["distinct_traces"] for g in four][2] == 59256
+    assert stats(four[3]) == {"distinct_traces": 65280,
+                              "uniquely_reconstructed_originals": 65024,
+                              "largest_ambiguity_class": 2}
     assert [with_cell(three[2], i) for i in (0, 1, 2, 4, 6)] == [504, 512, 512, 504, 512]
     assert max(with_cell(four[2], i) for i in range(16)) == 62096
+    assert max(with_cell(four[3], i) for i in range(16)) == 65536
 
     past_a = (1 << 2) | (1 << 3) | (1 << 7)
     past_b = (1 << 1) | (1 << 5) | (1 << 6)
@@ -75,6 +79,9 @@ def main():
         "four_by_four_three_directions": stats(four[2]),
         "four_by_four_best_single_cell_distinct": max(
             with_cell(four[2], i) for i in range(16)),
+        "four_by_four_four_directions": stats(four[3]),
+        "four_by_four_four_directions_plus_best_cell_distinct": max(
+            with_cell(four[3], i) for i in range(16)),
         "example_same_three_direction_trace": True,
         "example_top_middle_bit_differs": True,
         "shaded_cell_count_survives_three_directions": True,
