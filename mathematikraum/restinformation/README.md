@@ -59,4 +59,112 @@ Die erste Wahrscheinlichkeit zählt erfolgreiche Feldmengen. Die zweite mittelt 
 
 Der endliche Rasterversuch ist ein mathematisches Modell für gespeicherte Schatten-Summen. Ein echter Trägerwechsel durch Reflexion, Absorption oder bleibende Materialveränderung braucht einen eigenen physikalischen Operator, Messfehler, Kalibrierung und Kontrollen. Bei rauschenden oder stochastischen Übergängen wird aus exakter Gleichheit eine andere, ausdrücklich zu definierende Frage nach unterscheidbaren Verteilungen und Fehlerraten.
 
-Aus dem Repository-Stamm: `python -B mathematikraum/restinformation/schatten_und_ketten.py` und `python -B mathematikraum/restinformation/redundanz.py`.
+## Phase 10 – Alle 31 Träger können ausfallen
+
+Die übergebene Rechnung wurde in [verlust.py](verlust.py) neu implementiert.
+Die 65.536 Originale sind gleich wahrscheinlich. Vier Zeilen, vier Spalten,
+sieben Diagonalen mit konstantem `row+column` und 16 Einzelfelder ergeben
+31 separat gespeicherte Werte. Auch die beiden kurzen Eckdiagonalen zählen
+als eigene Träger neben den gleichwertigen Einzelfeldern. Jeder Wert bleibt
+unabhängig von Inhalt und anderen Trägern mit Wahrscheinlichkeit p = 1/10.000
+korrekt und unter seiner bekannten Adresse verfügbar. Setze q = 1 − p.
+
+| Ereignis | Wahrscheinlichkeit als Anteil |
+| --- | ---: |
+| Mindestens ein Wert bleibt, auch eine Null zählt | 0,0030953544918552 |
+| Mindestens eine Abschattung ist sicher nachweisbar | 0,0020666574712594 |
+| Das konkrete Original ist eindeutig | zwischen 4,91860895018 und 4,91860895023, jeweils mal 10⁻²⁰ |
+
+Der erste Anteil ist 1 − q³¹. Hat ein Original m positive Messwerte, ist der
+zweite Anteil für dieses Original 1 − qᵐ. Mittelung erfolgt über alle Originale
+einschließlich des leeren Musters. Bei ausschließlich Nullen bleibt das leere
+Muster möglich. Ein positiver Wert schließt es aus. Die dritte Frage verlangt
+genau einen Kandidaten für die erhaltenen Werte des konkreten Originals.
+
+### Wie die Schranke entsteht
+
+Jede nicht erfasste Zelle lässt sich unbemerkt umschalten. Für jede Auswahl
+von Linien müssen daher alle von ihnen ausgelassenen Zellen als Einzelwerte
+vorliegen. Die übrigen Einzelwerte sind frei wählbar. Für jede so erhaltene
+Auswahl bis Größe acht zählt das Programm eindeutige Originale.
+
+| Erhaltene Werte | Vollständig abdeckende Auswahlen | Erfolgreiche Paare aus Auswahl und Original |
+| ---: | ---: | ---: |
+| 0–3 | 0 | 0 |
+| 4 | 2 | 32 |
+| 5 | 54 | 3.204 |
+| 6 | 702 | 131.444 |
+| 7 | 6.622 | 4.232.242 |
+| 8 | 50.799 | 91.235.230 |
+
+Beispielsweise genügen alle vier Zeilensummen für genau 16 Originale,
+bei denen jede Zeile vollständig leer oder vollständig gefüllt ist.
+Dasselbe gilt für Spalten. Je mehr als eine Lösung pro Messvektor vorliegt,
+desto weniger eindeutig rekonstruierbare Originale gibt es.
+
+Nach Abzug der bekannten Einzelwerte hat jede Linie mit r offenen Feldern
+r+1 mögliche Summen. Diese bilden die Stellen eines gemischten Zahlensystems.
+Zwei Bitmengen markieren erreichbare und mehrfach erreichbare Summenvektoren.
+Bei jeder offenen Zelle bleibt für den Wert 0 der alte Index erhalten. Für
+den Wert 1 wird er um die Summe der betroffenen Stellengewichte verschoben.
+Überlappungen und bereits mehrdeutige Einträge ergeben die neue Mehrdeutigkeit.
+Jeder eindeutige Index zählt für jede Belegung der bekannten Einzelwerte einmal.
+
+Unabhängig davon liefert Einschluss-Ausschluss die Anzahl Cₖ aller abdeckenden
+Auswahlen. Für jede Teilmenge T von Zellen mit m(T) sie berührenden Trägern
+addiert man (−1)^|T| mal den Binomialkoeffizienten aus 31−m(T) und k.
+Beide Zählungen der Abdeckung stimmen bis einschließlich acht überein.
+Für die Untergrenze wird die letzte Tabellenspalte je Zeile mit
+pᵏ q^(31−k) / 65.536 gewichtet und summiert. Für die Obergrenze kommt ab
+k = 9 die gesamte Masse Cₖ pᵏ q^(31−k) hinzu. Die JSON-Ausgabe enthält
+die exakten Bruchgrenzen. Die Übernahme gab ein weiteres Intervall mit
+Restabschätzung ab acht vor, das die neuen Grenzen einschließt.
+
+## Phase 11 – Nur die letzte Generation bleibt sichtbar
+
+[fackel.py](fackel.py) untersucht ein ergänzendes Modell für ein einzelnes
+Ursprungsbit. Jeder Träger hat zwei mögliche Nachfolger und verschwindet nach
+der Übergabe. Jede Verbindung gelingt unabhängig mit Wahrscheinlichkeit s.
+Fehlende Zweige erzeugen keine Nachkommen. Beobachtbar sind ausschließlich
+Werte und Ausfälle der letzten Generation. Es gibt keine Rückfrage an Eltern.
+Die folgenden Parameter sind gewählte Modellbeispiele.
+
+Für reine Kopien genügt ein einziger erreichbarer Nachkomme. Mit R₀ = 1 gilt
+
+\[
+R_{n+1}=1-(1-sR_n)^2.
+\]
+
+Beide Zweige müssen scheitern, damit keine Spur bleibt. Die Folge fällt
+monoton, weil die Abbildung auf [0,1] monoton wächst und R₁ ≤ R₀ gilt.
+Sie bleibt über jedem Fixpunkt in [0,1] und konvergiert zum größten davon.
+Dieser ist 0 für s ≤ 1/2 und (2s−1)/s² für s > 1/2. Mit dem kleinen p aus
+Phase 10 wäre der Grenzwert also null. Bei s = 3/4 ist er 8/9.
+
+**Vermischung.** Auf jeder erfolgreichen Verbindung übernimmt das Kind
+das logische ODER aus Elternbit und einem unabhängigen, unbeobachteten
+Fremdbit, das mit Wahrscheinlichkeit 1/4 gesetzt ist. Eine Null am Ende
+erzwingt eine Null am Ursprung. Bei ausschließlich Einsen kann der Ursprung
+in jeder endlichen positiven Tiefe auch null gewesen sein, weil schon die
+ersten erfolgreichen Übergaben Fremdeinsen enthalten konnten. Bei vollständigem
+Ausfall bleiben beide Ursprünge möglich. Entscheidend ist logische Eindeutigkeit,
+auch wenn eine Alternative sehr unwahrscheinlich ist.
+
+Bei Ursprungswert null gilt für den Fortbestand einer Null die gleiche
+Rekursion mit s' = (3/4)(3/4) = 9/16. Die Grenzwerte für die eindeutige
+Bestimmung sind 32/81 bei Ursprung null, 0 bei Ursprung eins und 16/81
+bei Gleichverteilung. Bei reinen Kopien sind es für beide Werte 8/9.
+Für Tiefe zwei prüft der Code alle 3⁶ Kantenbelegungen pro Ursprungsbit
+und Variante. Für Tiefe eine Million schließt er die Rekursion durch
+gerichtetes Runden ein und stoppt bei einem stabilen Intervall. Der Abstand
+zum Grenzwert ist in beiden Beispielen kleiner als 10⁻²⁰. Diese Rechnung
+beschreibt weder reale Ausfallraten noch physikalische Übertragungswege.
+
+## Offline aus dem Repository-Stamm
+
+```sh
+python -B mathematikraum/restinformation/schatten_und_ketten.py
+python -B mathematikraum/restinformation/redundanz.py
+python -B mathematikraum/restinformation/verlust.py
+python -B mathematikraum/restinformation/fackel.py
+```
