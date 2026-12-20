@@ -38,6 +38,19 @@ Eine zweite, ebenfalls synthetische Probe betrachtet zwei aufgezeichnete Signalf
 
 Der Vergleich kennt weder die unaufgezeichnete Aussendung noch deren absoluten Zeitpunkt. Emission bei Abtastschritt 0 mit Laufzeiten 2 und 5 sowie Emission bei Schritt 1 mit Laufzeiten 1 und 4 erzeugen hier dieselben Aufzeichnungen. Ebenso kann eine zweite unabhängige Quelle dieselbe Form erzeugen. Musterübereinstimmung und relative Verzögerung machen die Hypothese eines gemeinsamen Ursprungs prüfbar; sie wählen diese Geschichte nicht allein aus. Die nächste sinnvolle Messung wäre eine **vorher festgelegte** Beziehung zwischen weiteren Spuren, die bei unabhängig erzeugten Signalen oder einem gemeinsamen Instrumentfehler anders ausfallen müsste.
 
+## Beobachteter astronomischer Anschluss: Supernova Refsdal
+
+Ein realer Fall für *mehrere Lichtwege eines vergangenen Ereignisses* ist die gravitativ gelinste Supernova Refsdal. Vier Bilder wurden 2014 beobachtet. Modelle der Gravitationslinse sagten ein weiteres Bild voraus; Hubble beobachtete es am 11. Dezember 2015. Eine nach dem Modell mögliche frühere Erscheinung um 1998 wurde **nicht** mit einem Teleskop beobachtet. Hier wurden also aus späteren Bildern und einem gebundenen Linsenmodell Vorhersagen über weitere Ankünfte abgeleitet und an einer neuen Beobachtung geprüft. Quellen: [NASA/Hubble, 16. Dezember 2015](https://science.nasa.gov/missions/hubble/hubble-captures-first-ever-predicted-exploding-star/), [ESA/Hubble, Erscheinungsfolge](https://esahubble.org/videos/heic1525a/).
+
+Das ist kein mehrfaches Explodieren: Verschiedene Wege liefern verzögerte Bilder derselben Explosion. Der 1998er Pfad ist ein **Modellergebnis ohne damalige Beobachtung**; der 2015er Pfad besitzt eine beobachtete Ankunft. Die Geometrie und die unabhängigen Beobachtungen liefern hier zusätzliche Information, die unser kleines Zahlenmodell bewusst nicht enthält. Die Quellen wurden am 20. Dezember 2026 für diesen Vergleich gelesen; ihre Angaben sind keine von uns neu ausgewertete Rohphotometrie.
+
+| Erklärung | Vor der neuen Aufnahme unterscheidende Erwartung | Danach gebundener Stand |
+| --- | --- | --- |
+| Gemeinsame Explosion, mehrere Linsenwege | Ein weiteres Bild an einer aus dem Linsenmodell berechneten Position und in einem vorhergesagten Zeitfenster. | Die vorhergesagte Wiedererscheinung wurde 2015 beobachtet. |
+| Unabhängige ähnliche Explosionen | Die ersten Bilder allein legen ohne zusätzliche Annahmen keinen weiteren Ort und Zeitpunkt fest. | Diese Erklärung erhält aus der beobachteten Vorhersage keine gleichartige Unterstützung. |
+
+Das ist die entscheidende Methode für die größere Frage: Nicht rückwirkend ein Muster „Echo“ nennen, sondern aus der gemeinsamen-Herkunft-Hypothese **vor der nächsten Beobachtung** etwas ableiten, das eine Alternative nicht in gleicher Weise erwartet.
+
 ## Ausführbare Gegenprobe
 
 Aus dem Repository-Stamm: `python -B mathematikraum/echo-ohne-original/gegenprobe.py`. Das Skript berechnet die Kandidaten, die redundante und die trennende dritte Beobachtung, den Widerspruchsfall und den Formvergleich ohne Original als Eingabe mit ganzzahliger Arithmetik. Die unendliche Mehrdeutigkeit und der Rangschluss stehen als Beweis oben; die endliche Enumeration illustriert sie innerhalb der genannten Nichtnegativitätsgrenze.
