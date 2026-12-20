@@ -277,10 +277,12 @@
     {
       "id": "fegefeuer-provenance-transducer",
       "title": "Ereigniskern – Herkunft, Kandidaten und Zustandsänderungen",
-      "description": "In-Memory-Prototyp mit Ereignisidentität, Kandidatenaufnahme, HOLD und protokollierten Zustandsänderungen.",
+      "description": "Spiegel 0.4: Graphensuche, Zeitfilter und Wiederaufnahme in Bash. Ereignisidentität, Kandidatenaufnahme, HOLD und protokollierten Zustandsänderungen.",
       "source": "branches/fegefeuer-provenance-transducer/fegefeuer_core.py",
       "tests": [
-        "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py"
+        "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py",
+        "branches/fegefeuer-provenance-transducer/test_spiegel.py",
+        "branches/fegefeuer-provenance-transducer/test_spiegel_cli.py"
       ],
       "docs": "branches/fegefeuer-provenance-transducer/README.md",
       "demo": null
