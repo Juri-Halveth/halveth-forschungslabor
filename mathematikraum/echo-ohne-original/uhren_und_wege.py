@@ -49,6 +49,10 @@ def main():
     changed_ratios = interval_ratios(changed)
     assert all(changed_ratios[s] == Fraction(2, 3) for s in ("A", "B", "C"))
     assert changed_ratios["D"] != Fraction(2, 3)
+    hidden_change = observe(2, (0, 4, 10), offsets_x2, rates,
+                            {("D", 1): 2, ("D", 2): 5})
+    hidden_ratios = interval_ratios(hidden_change)
+    assert hidden_ratios["D"] == Fraction(2, 3)
 
     print(json.dumps({
         "model": "synthetic direct travel, stationary paths except named control",
@@ -66,6 +70,7 @@ def main():
                 sensor: str(value) for sensor, value in ratios.items()
             },
             "changed_path_at_D_third_event_ratio": str(changed_ratios["D"]),
+            "hidden_path_changes_at_D_ratio": str(hidden_ratios["D"]),
         },
         "claim_ceiling": "model-relative invariants; no historical common-source proof",
     }, indent=2))

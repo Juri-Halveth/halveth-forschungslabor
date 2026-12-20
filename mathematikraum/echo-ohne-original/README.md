@@ -71,12 +71,32 @@ Hier ist \(e_j\) die gemeinsame Emissionszeit, \(\tau_i\) eine für die Ereignis
 
 - Bei zwei Ereignissen verschwindet \(b_i\) und \(\tau_i\) in der Differenz: \(r_{i2}-r_{i1}=a_i(e_2-e_1)\). Mit bekannten gleichen Taktraten überlebt das Intervall auch ohne gemeinsame absolute Uhr.
 - Sind zusätzlich die \(a_i\) unbekannt, braucht es drei Ereignisse. Dann ist innerhalb jedes Sensors \((r_{i2}-r_{i1})/(r_{i3}-r_{i2})=(e_2-e_1)/(e_3-e_2)\), sofern der Nenner nicht null ist. Dieser Quotient überlebt Offset, konstante Laufzeit und konstante Taktrate.
-- Die Ortskoordinate der Quelle fällt aus diesen Differenzen heraus. Mit beliebigen getrennten Uhrenoffsets passen im Vier-Sensor-Modell sogar verschiedene Quellorte zu denselben angezeigten Zeiten. Ändert sich ein Weg zwischen zwei Ereignissen oder driftet eine Uhr nichtlinear, gilt die Invariante nicht mehr.
+- Die Ortskoordinate der Quelle fällt aus diesen Differenzen heraus. Mit beliebigen getrennten Uhrenoffsets passen im Vier-Sensor-Modell sogar verschiedene Quellorte zu denselben angezeigten Zeiten. Ändert sich ein Weg zwischen Ereignissen oder driftet eine Uhr nichtlinear, ist die Invariante **nicht mehr allgemein garantiert**; einzelne Änderungen können sie weiterhin exakt erhalten.
 
 [`uhren_und_wege.py`](uhren_und_wege.py) zeigt exakt zwei verschiedene Quellorte mit identischen Zwei-Ereignis-Aufzeichnungen, den bei vier verschiedenen Taktraten gleichen Quotienten \(2/3\) und eine gezielte Wegänderung, die ihn an Sensor D bricht. Auch dieser Quotient ist eine **Konsistenzrelation**: Getrennte passend koordinierte Quellen können ihn nachbilden. Er identifiziert keine historische Person, Singularität oder ursprüngliche Aussendung.
 
+Die Nutzer-Gegenprobe zur Phase 4 zeigt außerdem eine passende Wegänderung: Zusatzlaufzeiten \((0,2,5)\) machen aus den Emissionszeiten \((0,4,10)\) die Zeiten \((0,6,15)\); beide haben den Quotienten \(2/3\). Für drei Zeitpunkte bleibt er genau dann erhalten, wenn die beiden zusätzlichen Laufzeitdifferenzen im selben Verhältnis wie die ursprünglichen Zeitdifferenzen stehen (einschließlich beider Differenzen null). Die lokale Gegenprobe prüft nun sowohl eine sichtbare als auch eine solche unsichtbare Wegänderung. Ein passender Quotient beweist daher keinen konstanten Weg.
+
+## Phase 4: ausschließlich Echos, kein Direktweg
+
+Das vom Nutzer gelieferte [`echo_ohne_direktweg.py`](echo_ohne_direktweg.py) wurde bytegenau übernommen; SHA-256 `6e6ee87fd7037d3e81796555b38da60e52104f124fa204867d3c5c1322f92d6e`. Es modelliert eine 1D-Strecke mit Spiegeln bei 0 und \(L\), durchlässigem Empfänger bei 0 und einer Quelle \(0<x<L\). Bei vollständig beobachteter Echo-Folge sind die ersten drei reflektierten Wege \(2L-x,2L+x,4L-x\). Mit lokaler Anzeige \(T_j=a(e+d_j/v)+b\) und konstantem \(a,v>0\) gilt
+
+\[
+\frac{T_2-T_1}{T_3-T_1}=\frac{2ax/v}{2aL/v}=\frac{x}{L}.
+\]
+
+Bei **bekanntem** \(L=7\) und den Echos \((47,59,89)\) folgt \(x/L=2/7\), also \(x=2\). Der vierte Zeitstempel wird vor seiner Freigabe als \(T_4=T_2+(T_3-T_1)=101\) berechnet und stimmt mit dem synthetischen Testwert überein. Das Skript durchläuft 7.452 Parametertupel mit exakten Brüchen und prüft jeweils beide Startphasen.
+
+Fehlt das erste Echo, wechseln die alternierenden Abstände \(2x\) und \(2(L-x)\) ihre Rolle. Für die beobachtete Folge \((59,89,101,131)\) passen bei \(L=7\) zwei Konstruktionen: \(x=2\) ab dem zweiten Echo und \(x=5\) ab dem ersten, mit unterschiedlicher Emissionszeit. Das gilt auch bei beliebig langer **lückenloser** Fortsetzung. Ein Phasenbit trennt die beiden Kandidaten, sofern genau diese zwei Startphasen möglich sind; bei \(x=L/2\) fallen sie zusammen. Unbekannte weitere Ausfälle, andere Pfade oder andere Raumtopologien benötigen einen eigenen Beobachtungsvertrag und können mehr als zwei Kandidaten erzeugen.
+
+### Wenn sogar die Raumlänge unbekannt ist
+
+Die Echos identifizieren unter denselben Modellannahmen \(x/L=2/7\) und \(2La/v=T_3-T_1=42\), **nicht** \(L\), \(x\), \(a\) oder \(v\) einzeln. Für jedes \(c>0\) liefern \((L,x,a/v)\) und \((cL,cx,a/(cv))\) dieselben Zeitstempel aller Reflexionen. [`unbekannte_raumlaenge.py`](unbekannte_raumlaenge.py) rechnet dies exakt mit \((L,x,a/v)=(7,2,3),(14,4,3/2),(21,6,1)\) nach und vergleicht 30 aufeinanderfolgende Echos. Eine unabhängig kalibrierte Größe \(a/v\) würde \(L=(T_3-T_1)/(2a/v)\) und danach \(x\) bestimmbar machen. Die absolute Position der beiden Spiegel bleibt ohne eine äußere Koordinatenreferenz eine Wahl des Ursprungs.
+
+Das sind Aussagen über das deklarierte Zwei-Spiegel-Modell. Ein reales Echoexperiment benötigt zusätzlich geprüfte Pfadzuordnung, Reflexionseigenschaften, Zeitauflösung und mögliche ausgelassene Ankünfte. Die exakten Simulationen belegen keine neue physikalische Wirkung oder wissenschaftliche Priorität.
+
 ## Ausführbare Gegenprobe
 
-Aus dem Repository-Stamm ausführen: `python -B mathematikraum/echo-ohne-original/gegenprobe.py`, `python -B mathematikraum/echo-ohne-original/vier_beobachter.py` und `python -B mathematikraum/echo-ohne-original/uhren_und_wege.py`. Alle drei Skripte rechnen offline. Die unendliche Mehrdeutigkeit und die Invarianten folgen aus den Gleichungen; die endlichen Skripte illustrieren und prüfen die deklarierten Fälle.
+Aus dem Repository-Stamm ausführen: `python -B mathematikraum/echo-ohne-original/gegenprobe.py`, `python -B mathematikraum/echo-ohne-original/vier_beobachter.py`, `python -B mathematikraum/echo-ohne-original/uhren_und_wege.py`, `python -B mathematikraum/echo-ohne-original/echo_ohne_direktweg.py` und `python -B mathematikraum/echo-ohne-original/unbekannte_raumlaenge.py`. Alle fünf Skripte rechnen offline. Die Mehrdeutigkeiten und Invarianten folgen aus den Gleichungen; die endlichen Skripte illustrieren und prüfen die deklarierten Fälle.
 
 **Nächster unterscheidender Schritt für reale Daten:** Vor einer Quellbehauptung die konkreten Sensoren, ihren Übertragungsweg, Zeitbasis, Rauschen und eine alternative gemeinsame Störquelle binden. Dann eine Beziehung vorhersagen, die gemeinsamer Ursprung und unabhängige Quellen unterschiedlich erwarten. Ein Treffer wäre eine neue Beobachtung innerhalb dieser Coverage, kein Zugriff auf eine unbeobachtete „erste“ Aussendung.
