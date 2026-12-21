@@ -342,6 +342,54 @@ bleibt offen. Kein Alarm beweist Unabhängigkeit. Die Fehlalarmgrenze gilt
 für einen Block, nicht für wiederholtes Testen bis zum ersten Treffer.
 Alle Werte sind Modellrechnungen, keine Sensormessungen.
 
+## Phase 17 – Drei Empfangskanäle
+
+Übernommenes urspruenge.py, SHA-256
+ffed84c1f18b8f628a337407dff66068124874bb5f1d53fba682dd4102328804.
+Für acht identische, fehlerfreie Runden beträgt das Likelihood-Verhältnis
+000 zu 012 bei unabhängigen fairen Quellen und Runden 2^16. Alle fünf
+Partitionen bleiben möglich. Ein idealer Eingriff an A trennt drei Modelle
+eindeutig, 011 und 012 teilen sich das vierte Muster. Jedes Paar verschiedener
+Eingriffsorte trennt alle fünf. Drei gemeinsam gesteuerte Sender bleiben passiv
+von einer Quelle mit drei Kopien ununterscheidbar. Dokumentierte Wurzeln im
+Beleggraphen garantieren keine statistische Unabhängigkeit.
+
+## Phase 18 – Ohne Herkunftsvermerke
+
+Eigene Modellwahl in spuren.py. Drei synchronisierte, vollständig beobachtete
+Kanäle. Feste Partition, unabhängige faire Quellen je Runde, pro Kanal und
+Runde unabhängiger Bitfehler mit bekannter Wahrscheinlichkeit 1/10.
+Vier Klassen je Runde (alle gleich oder A, B, C abweichend) reichen wegen
+Komplementsymmetrie. Beispielsweise hat 000 die Klassenwahrscheinlichkeiten
+(730,90,90,90)/1000 und 001 hat (410,90,90,410)/1000.
+
+Das beste Modell muss mindestens die 80-fache Likelihood des zweitbesten
+haben, sonst bleibt die Entscheidung offen. Unter dem wahren Modell hat
+jeder der vier konkurrierenden Likelihood-Quotienten gegen die Wahrheit
+Erwartungswert eins. Markov und die Vereinigungsabschätzung begrenzen
+die Wahrscheinlichkeit einer falschen Festlegung auf 4/80 pro vorab
+festem Block. Das ist keine bedingte Fehlerquote unter den Entscheidungen.
+Alle Häufigkeitsvektoren werden mit Multinomialgewichten exakt summiert,
+zusätzlich werden für drei Runden alle 512 Rohfolgen gegengeprüft.
+
+64 Runden, Prozent aller Blöcke je wahrer Partition, gerundet
+
+| Modell | richtig | offen | falsch |
+|---|---:|---:|---:|
+| 000 | 98,613675 | 1,378020 | 0,008305 |
+| 001, 010, 011 jeweils | 96,578863 | 3,398964 | 0,022173 |
+| 012 | 95,163771 | 4,802472 | 0,033757 |
+
+Separate Gegenprobe für perfekte Übereinstimmung. Das erste Modell ordnet
+auch drei konstante Nullfolgen der Länge acht 000 zu. Unter unabhängigen,
+zeitlich je Kanal identisch und unabhängig verteilten Bits mit beliebigen
+festen Einsraten sind bei gegebener Einszahl k alle Anordnungen gleich
+wahrscheinlich. Bei gleichen Zählwerten ist die Chance der vollständigen
+Übereinstimmung 1/binom(n,k)^2, also 1/4900 bei vier Einsen in acht Runden
+und 1 bei null Einsen. Keine Korrektur des Klassifikators, separater Test.
+Keine Aussage über reale Senderzahlen, serielle Abhängigkeit, fehlende
+Zeitzuordnung oder nachträglich ausgesuchte Fenster. Rein synthetisch.
+
 ## Offline aus dem Repository-Stamm
 
 ```sh
@@ -353,4 +401,6 @@ python -B mathematikraum/restinformation/beziehungsbit.py
 python -B mathematikraum/restinformation/nullenzahl.py
 python -B mathematikraum/restinformation/beobachter.py
 python -B mathematikraum/restinformation/kanalpaare.py
+python -B mathematikraum/restinformation/urspruenge.py
+python -B mathematikraum/restinformation/spuren.py
 ```
