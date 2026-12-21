@@ -171,6 +171,8 @@ Illustratives numerisches Modell mit erhaltener Stoffsumme. Keine validierte bio
 
 ### [Ereigniskern – Herkunft, Kandidaten und Zustandsänderungen](branches/fegefeuer-provenance-transducer/)
 
+[Spiegel 0.4 in Bash](branches/fegefeuer-provenance-transducer/#spiegel-04-in-git-bash) zeigt, wann zwei Suchstände erstmals auseinanderlaufen. Gespeicherte Zwischenergebnisse lassen sich in einem neuen Prozess nachprüfen und fortsetzen.
+
 In-Memory-Prototyp mit Ereignisidentität, Kandidatenaufnahme, HOLD und protokollierten Zustandsänderungen.
 
 ### [Regelmodell – Konflikte, Vorrang und offene Zustände](branches/normenwerk-rule-universe/)

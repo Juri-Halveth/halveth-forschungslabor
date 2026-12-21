@@ -799,10 +799,12 @@
     {
       "id": "fegefeuer-provenance-transducer",
       "title": "Ereigniskern – Herkunft, Kandidaten und Zustandsänderungen",
-      "description": "In-Memory-Prototyp mit Ereignisidentität, Kandidatenaufnahme, HOLD und protokollierten Zustandsänderungen.",
+      "description": "Spiegel 0.4: Graphensuche, Zeitfilter und Wiederaufnahme in Bash. Ereignisidentität, Kandidatenaufnahme, HOLD und protokollierten Zustandsänderungen.",
       "source": "branches/fegefeuer-provenance-transducer/fegefeuer_core.py",
       "tests": [
-        "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py"
+        "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py",
+        "branches/fegefeuer-provenance-transducer/test_spiegel.py",
+        "branches/fegefeuer-provenance-transducer/test_spiegel_cli.py"
       ],
       "docs": "branches/fegefeuer-provenance-transducer/README.md",
       "demo": null,
@@ -814,13 +816,23 @@
         },
         {
           "path": "branches/fegefeuer-provenance-transducer/README.md",
-          "bytes": 890,
-          "sha256": "2faf3eab5c30387dd74b233bbccdad08e80f9ac2a8d4409bf4a442dfedaf46df"
+          "bytes": 3655,
+          "sha256": "253c0e7d355983f657aa9c2265ad2e5b3abb66e8f9ae64de07abc526d41a3a02"
         },
         {
           "path": "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py",
           "bytes": 8944,
           "sha256": "f390fbf814d30ba1908b648a4f6f8ff32b5cd73223ced7dd569ddaa76ff8c056"
+        },
+        {
+          "path": "branches/fegefeuer-provenance-transducer/test_spiegel.py",
+          "bytes": 5263,
+          "sha256": "f006c6fb5cdc4b341928ddefdd6050f93c299d4a591f1b8ce69272be46805fd1"
+        },
+        {
+          "path": "branches/fegefeuer-provenance-transducer/test_spiegel_cli.py",
+          "bytes": 2178,
+          "sha256": "cb918bdc0f7c58f8792a2c7629b08fcacbe987a60955f9daf079426feb40a31c"
         }
       ]
     },
