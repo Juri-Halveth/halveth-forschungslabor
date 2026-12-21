@@ -293,6 +293,55 @@ gezogen, bleibt die Wahrscheinlichkeit selbst bei eindeutigem Nachweis
 von UND heute bei 8/13. Die zeitliche Verbindung ist eine Modellannahme.
 Eine beliebige unbekannte Regelfamilie und die Zahl der Quellen bleiben offen.
 
+## Phase 15 – Unbekannter binärer Kanal
+
+Eigene Umsetzung der übergebenen Formel. Zwei unabhängige faire Wurzeln,
+geordnete Historie A=01, B=11. Wir betrachten vollständige Beobachtungen
+(keine Ausfälle oder unabhängige, wertneutrale Ausfälle). Die bedingten
+Einswahrscheinlichkeiten a und b gelten bei Eingabe 0 und 1 unverändert
+für Vergangenheit und Kalibrierung. Bei bedingt unabhängigen Ausgaben
+haben 01 und 11 die Likelihoods f(p)=p(1-p) und g(p)=p². Für die gemeinsamen
+Massen von Historie und jeweiliger XOR-Klasse gilt
+
+    4 (M_gleich − M_verschieden) = (f(a)−f(b))(g(a)−g(b))
+                                = (a−b)²(a+b)(1−a−b).
+
+Zuerst M_gleich + M_verschieden > 0 prüfen. Sonst ist die Historie unmöglich.
+Bei a=b oder a+b=1 herrscht dann Gleichstand. Sonst gewinnt gleich für
+a+b<1 und verschieden für a+b>1. Das ist eine Regel für bekannte Parameter.
+Endliche Schätzungen nahe der Grenze geben keine sichere Entscheidung.
+Exakte Enumeration aller vier Wurzelpaare je Rasterpunkt (Schritt 1/100)
+ergibt 5000 gleich, 5000 verschieden, 197 Gleichstände, 4 unmöglich.
+
+## Phase 16 – Was übersehen Einzelmessungen?
+
+Zwei stationäre Modelle haben a=1/4, b=1/2. Für Eingabe 0 bleiben beide
+Ausgaben unabhängig. Für Eingabe 1 zieht Modell I zweimal unabhängig,
+Modell II kopiert innerhalb jedes Paares denselben fairen Zufallswert.
+Verschiedene Paare sind bedingt auf die Eingaben unabhängig. Eine einzelne
+Ausgabe je frischem Paar hat in beiden Modellen dieselbe Verteilung, auch
+bei adaptiver Eingabewahl. Für 01,11 ergibt sich trotzdem P(XOR=1 | Historie)
+von 16/35 in I und 8/9 in II. Bei vollständigen Paarverteilungen bleibt
+die Differenzformel mit f und g als gemessenen Wahrscheinlichkeiten für
+01 und 11 je Eingabe gültig, solange die Gruppen unabhängig bleiben.
+
+Ein vorab festgelegter Testblock besteht aus acht vollständigen Paaren
+bei Eingabe 1. Alarm genau dann, wenn alle Paare intern übereinstimmen
+und drei bis fünf davon 11 sind. Von 4^8 geordneten Folgen erfüllen
+56+70+56=182 die Regel. Bei 16 unabhängigen identisch verteilten Bits mit
+unbekanntem Einsanteil p und q=p(1-p) ist die Alarmwahrscheinlichkeit
+
+    56 q^6 (p^4 + (1-p)^4) + 70 q^8 = 56 q^6 − 224 q^7 + 182 q^8.
+
+Die Ableitung nach q ist q^5 (336 − 1568 q + 1456 q²). Die Klammer fällt
+auf [0,1/4] bis 35. Somit liegt das Maximum bei p=1/2, mit 182/65536.
+In II sind 256 Folgen gleich wahrscheinlich, davon lösen 182 Alarm aus.
+Die Aufzählung prüft die Formel auf 101 p-Werten. Ein Alarm ist Evidenz
+gegen die angenommene unabhängige identische Verteilung. Seine Ursache
+bleibt offen. Kein Alarm beweist Unabhängigkeit. Die Fehlalarmgrenze gilt
+für einen Block, nicht für wiederholtes Testen bis zum ersten Treffer.
+Alle Werte sind Modellrechnungen, keine Sensormessungen.
+
 ## Offline aus dem Repository-Stamm
 
 ```sh
@@ -303,4 +352,5 @@ python -B mathematikraum/restinformation/fackel.py
 python -B mathematikraum/restinformation/beziehungsbit.py
 python -B mathematikraum/restinformation/nullenzahl.py
 python -B mathematikraum/restinformation/beobachter.py
+python -B mathematikraum/restinformation/kanalpaare.py
 ```
