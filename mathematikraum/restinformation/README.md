@@ -234,6 +234,65 @@ gerundet, ergeben 53,9018–56,1266 % bzw. 53,9018–55,3971 %. Die exakten
 Grenzwerte sind offen. Die unbekannte Übertragungsregel und die unbekannte
 Quellenzahl sind in diesen Versuchen nicht modelliert.
 
+### Phase 13 – Engere Schranken bei bekannter Tiefe und Rate
+
+[nullenzahl.py](nullenzahl.py) stammt aus der Nutzerübergabe, SHA-256
+`ca9a4eed25a780b8d8e383cbc6cb66644c89c3fa26f7566171edea837c87fdca`.
+Bei Beobachtung allein der Nullenzahl liegt die optimale langfristige
+Trefferquote zwischen **54,5058 % und 54,5942 %** (nach außen gerundet).
+Damit übertrifft sie die Anwesenheitsfrage mit 53,9018 %. Das Intervall
+gilt für die Nullenzahl, nicht für die gemeinsame Zählung von Nullen und Einsen.
+
+Die Untergrenze nutzt eine explizite randomisierte Entscheidungsregel für
+Tiefen ab 1380. Für große positive Anzahlen wechselt sie zunehmend zum Tipp
+„gleich“. Die Obergrenze betrachtet die bis zum Ende fortbestehenden
+Nulllinien an einem Schnitt bei Tiefe 40. Abrundung und Abschneiden oberhalb
+von 600 Linien unterschätzen die Überlappung der beiden Verteilungen.
+Der Code prüft die Schranken mit Brüchen und gerichteter Rundung.
+Die endlichen Trefferquoten und die oberen Schranken der Schnitte 1 bis 4
+wurden mit den Zählverteilungen aus beziehungsbit.py verglichen.
+
+## Phase 14 – Welche Regel gilt?
+
+[beobachter.py](beobachter.py) prüft zwei vorgegebene Regeln. Jede erfolgreiche
+Kante verknüpft das Elternbit mit einem unabhängigen Fremdbit per ODER oder UND.
+Die Erfolgswahrscheinlichkeit bleibt 3/4. Die frühere Beobachtung nach einer
+Generation ist A = (0,1), B = (1,1). Gesucht ist das XOR der beiden fairen,
+unabhängigen Wurzelbits. Bei ODER erzwingt die Null eine Null an Wurzel A.
+Bei B haben zwei Einsen die relativen Wahrscheinlichkeiten p² und 1 unter
+Wurzel null und eins, wobei p die Fremdeinsrate bezeichnet. Bei UND erzwingt
+jede gemessene Eins eine Eins an ihrer Wurzel.
+
+| Regel | p = 1/4 | p = 3/4 |
+|---|---:|---:|
+| ODER, Wahrscheinlichkeit für XOR = 1 | 16/17 | 16/25 |
+| UND, Wahrscheinlichkeit für XOR = 1 | 0 | 0 |
+
+Die Übergabe veränderte Regel und Rate gleichzeitig. Der Vergleich innerhalb
+jeder Spalte isoliert den Regelwechsel. Für das aktive Experiment gelten
+die zwei ursprünglichen Kandidaten ODER mit p = 1/4 und UND mit p = 3/4.
+Pro Runde setzt der Beobachter einmal 0 und einmal 1, jeweils mit zwei
+unabhängigen Kindversuchen. Eine beobachtete Änderung von 0 auf 1 schließt
+UND aus, die umgekehrte Änderung schließt ODER aus. Ohne Änderung bleiben
+beide Kandidaten möglich. Bei beiden Änderungsrichtungen scheitert die
+Annahme einer festen Regel. Ausfälle zählen separat.
+
+Pro Runde können genau zwei Versuche die tatsächlich geltende Regel enthüllen,
+jeweils mit Wahrscheinlichkeit 3/16. Die Wahrscheinlichkeit einer eindeutigen
+Bestimmung nach t Runden ist 1 − (13/16)^(2t). Nach acht Runden sind es
+96,3928 %. Das ist eine exakte Modellrechnung für 32 Kindversuche.
+
+**Rückschluss auf früher.** Vor der historischen Beobachtung setzen wir beide
+Modelle gleich wahrscheinlich und unabhängig von den Wurzelbits an. Danach
+stehen ihre Gewichte im Verhältnis 17 zu 9. Also gilt P(XOR = 1) = 8/13.
+Ein neuer Versuch mit Eingabe 0 und zwei beobachteten Nullen multipliziert
+das relative Gewicht von ODER mit (3/4)². Die Wahrscheinlichkeit sinkt auf
+16/33. Der beste Tipp wechselt damit von 1 auf 0, obwohl beide Regeln
+noch möglich sind. Wird die frühere Regel unabhängig von der heutigen
+gezogen, bleibt die Wahrscheinlichkeit selbst bei eindeutigem Nachweis
+von UND heute bei 8/13. Die zeitliche Verbindung ist eine Modellannahme.
+Eine beliebige unbekannte Regelfamilie und die Zahl der Quellen bleiben offen.
+
 ## Offline aus dem Repository-Stamm
 
 ```sh
@@ -242,4 +301,6 @@ python -B mathematikraum/restinformation/redundanz.py
 python -B mathematikraum/restinformation/verlust.py
 python -B mathematikraum/restinformation/fackel.py
 python -B mathematikraum/restinformation/beziehungsbit.py
+python -B mathematikraum/restinformation/nullenzahl.py
+python -B mathematikraum/restinformation/beobachter.py
 ```
