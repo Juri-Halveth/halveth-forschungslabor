@@ -390,6 +390,38 @@ und 1 bei null Einsen. Keine Korrektur des Klassifikators, separater Test.
 Keine Aussage über reale Senderzahlen, serielle Abhängigkeit, fehlende
 Zeitzuordnung oder nachträglich ausgesuchte Fenster. Rein synthetisch.
 
+## Phase 19 – Zeitspuren ohne gemeinsame Uhr
+
+Übernommenes zeitspuren.py, SHA-256
+708fa7b4d2a76c010c6f9a62c120174392d55aa64355c3ea6fd4ffa7ef968d2e.
+Offline ab Python 3.10, ohne Optimierung. Das Programm vergleicht je zwei
+synthetische Aufzeichnungen mit ganzzahligen Zeitstempeln. Es prüft sieben
+positive Taktverhältnisse und alle Versätze mit mindestens acht exakten
+Treffpunkten. Die Suchmenge steht vor dem Bitvergleich anhand der Zeiten fest.
+Unter unabhängigen fairen Bits über Kanäle und Zeit sowie wertunabhängigen
+Ausfällen hat die Fehlerzahl bei m gemeinsamen Zeiten die Verteilung
+Bin(m, 1/2). Die Bonferroni-Korrektur gilt je Block über alle Paarvergleiche
+und Ausrichtungen. Sie garantiert weder die richtige Ausrichtung noch die
+Herkunft. Die vier Blöcke sind getrennte Versuche.
+
+| Block | Tests insgesamt | Treffer AB / AC / BC |
+|---|---:|---|
+| 16 Bits, gleiche Taktrate | 159 | 1 / 1 / 1 |
+| 96 Bits, Lücken und Bitfehler | 8732 | 1 / 1 / 1 |
+| Unabhängige Kontrollfolge C | 8732 | 1 / 0 / 0 |
+| 64 alternierende Bits | 3957 | 203 / 203 / 203 |
+
+Im ersten Block sind die Versätze +4, +7 und +3. Im zweiten ergeben sich
+B = 2A + 4 (16 Fehler bei 80 Treffpunkten), C = 3A + 7 (17 bei 82)
+und C = 3B/2 + 1 (15 bei 82). Einsetzen der ersten Gleichung in die dritte
+liefert die zweite. Die periodische Folge liegt außerhalb des Nullmodells.
+Die 203 Treffer sind keine 203 unabhängigen Herkunftsnachweise.
+
+Gegenbeispiel bei gleichem Takt und konstanter Laufzeit. Der beobachtete
+Versatz ist die Summe aus Uhrenversatz und Laufzeit. Die Aufteilungen
+4 + 0, 1 + 3 und 0 + 4 erzeugen identische Zeitstempel. Eine Entfernung
+lässt sich daraus allein auch bei bekannter Geschwindigkeit nicht bestimmen.
+
 ## Offline aus dem Repository-Stamm
 
 ```sh
@@ -403,4 +435,5 @@ python -B mathematikraum/restinformation/beobachter.py
 python -B mathematikraum/restinformation/kanalpaare.py
 python -B mathematikraum/restinformation/urspruenge.py
 python -B mathematikraum/restinformation/spuren.py
+python -B mathematikraum/restinformation/zeitspuren.py
 ```
