@@ -160,6 +160,80 @@ gerichtetes Runden ein und stoppt bei einem stabilen Intervall. Der Abstand
 zum Grenzwert ist in beiden Beispielen kleiner als 10⁻²⁰. Diese Rechnung
 beschreibt weder reale Ausfallraten noch physikalische Übertragungswege.
 
+## Phasen 12 und 13 – Das Beziehungsbit
+
+[beziehungsbit.py](beziehungsbit.py) verwendet zwei unabhängige Bäume aus Phase 11
+mit s = 3/4 und Fremdeins-Wahrscheinlichkeit m = 1/4. Die Wurzeln A und B
+sind unabhängig und fair. Gesucht ist X = A XOR B. Für jede Beobachtung
+wird die größere der beiden gemeinsamen Wahrscheinlichkeiten für Beobachtung
+und X gewertet. Ihre Summe ist die optimale Trefferquote bei gleichem Preis
+beider Fehler. Eine fehlende Messung bleibt von einer gemessenen Null getrennt.
+
+| Beobachtung | Generation 1 | Generation 2 |
+|---|---:|---:|
+| Vollständig oder Gruppen ohne Namen | 82,6912 % | 74,6960 % |
+| Anzahlen der Nullen und Einsen zusammen über beide Gruppen | 78,6125 % | 69,2899 % |
+| Nur Anzahl der Nullen | 76,6350 % | 67,8419 % |
+| Gibt es irgendwo eine Null? | 66,3456 % | 62,3480 % |
+| Nur Baum A oder keine Beobachtung | 50 % | 50 % |
+
+Der Prüfer zählt 81 bzw. 6.561 Beobachtungspaare mit rationalen Gewichten.
+Eine zweite Rechnung faltet die Verteilungen der Anzahlen auf Kindebene
+und prüft beide Zählvarianten gegen die Enumeration.
+
+### Was auch ohne Kenntnis von Verlustwahrscheinlichkeit und Tiefe gilt
+
+Sei D(y) die Wahrscheinlichkeit von y unter Wurzel 0 abzüglich jener unter
+Wurzel 1. Enthält y eine Null, ist D positiv für mögliche Beobachtungen.
+Andernfalls ist D höchstens null. Bei gleichem Ausfallmuster liefert eine
+Wurzel 1 immer ausschließlich Einsen auf allen erhaltenen Plätzen.
+Die Differenz der gemeinsamen Massen für X = 0 und X = 1 ist
+D(a)D(b)/4. Damit ist die Entscheidung X = 1 genau dann optimal zu wählen,
+wenn genau eine Gruppe eine Null enthält. Bei Gleichstand sind beide erlaubt.
+Die Regel benötigt weder die Gruppennamen noch s oder die Generation.
+Sie erhält die Trefferquote, kann aber den Grad der Sicherheit verlieren.
+
+Sei r die Wahrscheinlichkeit, dass ein Baum mit Wurzel 0 mindestens eine
+Null zeigt. Die vier Wurzelpaare ergeben für die Gruppenregel die Trefferquote
+1/2 + r²/2. Ohne Gruppen wähle X = 1, wenn irgendwo eine Null auftritt,
+sonst X = 0. Das ergibt 1/2 + r²/4. Bei r → 32/81 folgen 7585/13122
+und 7073/13122. Diese Zahlen setzen die konkreten Modellparameter voraus.
+
+Bei reiner Nullenzahl können die optimalen Entscheidungen wechseln.
+Für zwei Nullen in Generation 1 ergibt s = 1/2 die Wahl 0 und s = 3/4
+die Wahl 1. Für drei Nullen bei s = 3/4 ergibt Generation 2 die Wahl 0
+und Generation 3 die Wahl 1. Hier wird ausschließlich die Nullenzahl übergeben.
+Für eine gemittelte Trefferquote bei unbekannten Parametern müsste man
+festlegen, wie diese verteilt sind.
+
+### Schranken für die ungeordneten Spuren
+
+Beide Zählprozesse sind Markovprozesse. Die nächste Nullenzahl hängt nur
+von der aktuellen Nullenzahl ab, das nächste Zahlenpaar nur vom aktuellen
+Paar. Jede spätere Entscheidung ließe sich aus früheren Zählwerten durch
+Simulation nachbilden. Die optimalen Quoten sinken daher monoton oder bleiben
+gleich und besitzen Grenzwerte. Die Ja-Nein-Regel liefert beiden eine Untergrenze.
+
+Für eine obere Schranke geben wir einem Hilfsbeobachter zusätzliche Daten.
+Fixiere Tiefe d vor der letzten Generation n. Markiere jeden dort aktiven
+Knoten, der mindestens einen erfolgreichen Weg ohne Fremdeins bis n hat.
+Die Markierungen sind unabhängig mit Wahrscheinlichkeit r_(n−d) und unabhängig
+vom Wert am Knoten. Der Hilfsbeobachter erhält die Anzahl markierter Nullen,
+markierter Einsen und aktiver unmarkierter Knoten. Diese drei Zahlen genügen,
+um die späteren ungeordneten Summen statistisch zu simulieren. Dazu zieht man
+für jeden Knoten einen unabhängigen Teilbaum bedingt auf seinen Markierungsstatus
+und addiert die Ergebnisse. Unmarkierte Knoten können nur Einsen oder Ausfälle
+liefern, unabhängig von ihrem früheren Wert. Für die reine Nullenzahl genügt
+deshalb sogar die Anzahl markierter Nullen.
+
+Für festes d ist die optimale Quote des Hilfsbeobachters eine stetige Funktion
+der Markierungswahrscheinlichkeit (endliche Summen und Maxima). Daher darf
+im Grenzwert 32/81 eingesetzt werden. Der Code prüft d = 1 bis 3 für beide
+Zahlen und d = 1 bis 4 für Nullen allein. Die engsten Schranken, nach außen
+gerundet, ergeben 53,9018–56,1266 % bzw. 53,9018–55,3971 %. Die exakten
+Grenzwerte sind offen. Die unbekannte Übertragungsregel und die unbekannte
+Quellenzahl sind in diesen Versuchen nicht modelliert.
+
 ## Offline aus dem Repository-Stamm
 
 ```sh
@@ -167,4 +241,5 @@ python -B mathematikraum/restinformation/schatten_und_ketten.py
 python -B mathematikraum/restinformation/redundanz.py
 python -B mathematikraum/restinformation/verlust.py
 python -B mathematikraum/restinformation/fackel.py
+python -B mathematikraum/restinformation/beziehungsbit.py
 ```
