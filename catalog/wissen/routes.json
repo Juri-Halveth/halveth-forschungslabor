@@ -23,8 +23,8 @@
         },
         {
           "path": "mathematikraum/README.md",
-          "bytes": 2641,
-          "sha256": "df996ba8d922160a92c9242f94c58442c41bc5d263211e314e15c1471aced8ca"
+          "bytes": 3493,
+          "sha256": "2c661dc7e677301d46bfe68d4075f7a8409c7c211fb8e4a6fb8dec662272894d"
         },
         {
           "path": "mathematikraum/test_web.py",

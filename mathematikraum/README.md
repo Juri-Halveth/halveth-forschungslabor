@@ -1,5 +1,11 @@
 # Mathematikraum
 
+[Echo ohne bekanntes Original](echo-ohne-original/README.md) prüft an einem exakten Gegenmodell, welche zusätzlichen Beobachtungen eine unbekannte Quelle eingrenzen und wann weitere Spuren dieselbe Information nur wiederholen.
+
+[Restinformation nach Trägerwechseln](restinformation/README.md) zählt alle binären 3×3- und 4×4-Schattenmuster, bindet das entscheidende Zusatzbit an seine Messposition und prüft, welche Eigenschaften deterministische Zustandsketten bewahren können. Die [Zeitspuren](restinformation/README.md#phase-19--zeitspuren-ohne-gemeinsame-uhr) vergleichen verrauschte Signale bei unterschiedlichen Taktraten.
+
+[Spiegelungen und Fixpunkte auf den ganzen Zahlen](fixpunkt-spiegelung/README.md) untersucht, wann ein unendliches System genau einen unveränderten Zustand besitzt. Beweis und endliche Gegenprobe sind getrennt.
+
 [Strukturrekonstruktion V5](sat/struktur/README.md) verbindet den exakten Referenzvergleich mit geteilten Beweisen, trennenden Fragen und der Rückwärtsrechnung für sieben Zielgleichungen.
 
 [Zwei Aussagen vergleichen](https://juri-halveth.github.io/halveth-forschungslabor/mathematikraum/vergleich/) · [Archiv im Terminal öffnen](archiv/README.md) · [Anschlüsse und lokale Prüfergebnisse](anbindungen/README.md) · [Quellen und Rechte](archiv/QUELLEN.md)
