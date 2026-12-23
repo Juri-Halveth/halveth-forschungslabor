@@ -1,0 +1,72 @@
+{
+  "scope": "M1",
+  "cutoff": "2025-01-03T00:00Z",
+  "records": [
+    {
+      "id": "r0",
+      "scope": "M1",
+      "claim": "payment",
+      "role": "team",
+      "origin": "register",
+      "source": "doc0",
+      "event": "2025-01-01T00:00Z",
+      "available": "2025-01-01T00:00Z",
+      "verdict": "supports"
+    },
+    {
+      "id": "r1",
+      "scope": "M1",
+      "claim": "payment",
+      "role": "team",
+      "origin": "register",
+      "source": "doc1",
+      "event": "2025-01-01T00:00Z",
+      "available": "2025-01-01T00:00Z",
+      "verdict": "supports"
+    },
+    {
+      "id": "r2",
+      "scope": "M1",
+      "claim": "payment",
+      "role": "reviewer",
+      "origin": "receipt",
+      "source": "doc2",
+      "event": "2025-01-01T00:00Z",
+      "available": "2025-01-01T00:00Z",
+      "verdict": "supports"
+    },
+    {
+      "id": "r3",
+      "scope": "M1",
+      "claim": "payment",
+      "role": "team",
+      "origin": "correction",
+      "source": "doc3",
+      "event": "2025-01-02T00:00Z",
+      "available": "2025-01-02T00:00Z",
+      "verdict": "disputes"
+    },
+    {
+      "id": "r4",
+      "scope": "M1",
+      "claim": "payment",
+      "role": "team",
+      "origin": "archive",
+      "source": "doc4",
+      "event": "2025-01-02T00:00Z",
+      "available": "2025-01-04T00:00Z",
+      "verdict": "supports"
+    },
+    {
+      "id": "r5",
+      "scope": "M2",
+      "claim": "payment",
+      "role": "team",
+      "origin": "memo",
+      "source": "doc5",
+      "event": "2025-01-01T00:00Z",
+      "available": "2025-01-01T00:00Z",
+      "verdict": "open"
+    }
+  ]
+}

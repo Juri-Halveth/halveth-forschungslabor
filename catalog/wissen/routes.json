@@ -814,8 +814,8 @@
         },
         {
           "path": "branches/fegefeuer-provenance-transducer/README.md",
-          "bytes": 890,
-          "sha256": "2faf3eab5c30387dd74b233bbccdad08e80f9ac2a8d4409bf4a442dfedaf46df"
+          "bytes": 2885,
+          "sha256": "5c152d177d793e52e25ed3cdb89deeaf257ac3e626061d1354c782b36f99e584"
         },
         {
           "path": "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py",
