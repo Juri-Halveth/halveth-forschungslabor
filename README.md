@@ -171,6 +171,8 @@ Illustratives numerisches Modell mit erhaltener Stoffsumme. Keine validierte bio
 
 ### [Ereigniskern – Herkunft, Kandidaten und Zustandsänderungen](branches/fegefeuer-provenance-transducer/)
 
+Mit der [Belegprüfung](branches/fegefeuer-provenance-transducer/#belegprüfung) kannst du lokale JSON-Daten nach Stichtag, Rolle und Herkunft auswerten. Das Beispiel zeigt, wie zwei Meldungen dieselbe Quelle verwenden und eine spätere Korrektur sichtbar bleibt.
+
 In-Memory-Prototyp mit Ereignisidentität, Kandidatenaufnahme, HOLD und protokollierten Zustandsänderungen.
 
 ### [Regelmodell – Konflikte, Vorrang und offene Zustände](branches/normenwerk-rule-universe/)
