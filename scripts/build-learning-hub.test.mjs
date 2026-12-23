@@ -44,3 +44,15 @@ test("missing test, unbound module and path traversal reject instead of producin
   for(const p of ["../outside","branches/../secret","C:/private","/private","branches/.hidden/a","branches/a\\b"])
     assert.throws(()=>safeSourcePath(p),/Invalid public source path/);
 });
+
+test("Fegefeuer binds its evidence tests, implementation, launcher and example",async()=>{
+  const routes=JSON.parse(await fs.readFile(path.join(root,"catalog/wissen/routes.json"),"utf8"));
+  const id="fegefeuer-provenance-transducer";
+  const entry=routes.entries.find(item=>item.id===id);
+  const dir=`branches/${id}/`;
+  assert.ok(entry.tests.includes(dir+"test_evidence.py"));
+  for(const name of ["evidence.py","evidence.sh","example.json"])
+    assert.ok(entry.assets?.includes(dir+name),name);
+  const bound=new Set(entry.files.map(file=>file.path));
+  for(const file of [...entry.tests,...entry.assets]) assert.ok(bound.has(file),file);
+});
