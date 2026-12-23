@@ -280,10 +280,16 @@
       "description": "In-Memory-Prototyp mit Ereignisidentität, Kandidatenaufnahme, HOLD und protokollierten Zustandsänderungen.",
       "source": "branches/fegefeuer-provenance-transducer/fegefeuer_core.py",
       "tests": [
-        "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py"
+        "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py",
+        "branches/fegefeuer-provenance-transducer/test_evidence.py"
       ],
       "docs": "branches/fegefeuer-provenance-transducer/README.md",
-      "demo": null
+      "demo": null,
+      "assets": [
+        "branches/fegefeuer-provenance-transducer/evidence.py",
+        "branches/fegefeuer-provenance-transducer/evidence.sh",
+        "branches/fegefeuer-provenance-transducer/example.json"
+      ]
     },
     {
       "id": "normenwerk-rule-universe",

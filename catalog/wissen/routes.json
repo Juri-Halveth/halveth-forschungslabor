@@ -802,10 +802,16 @@
       "description": "In-Memory-Prototyp mit Ereignisidentität, Kandidatenaufnahme, HOLD und protokollierten Zustandsänderungen.",
       "source": "branches/fegefeuer-provenance-transducer/fegefeuer_core.py",
       "tests": [
-        "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py"
+        "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py",
+        "branches/fegefeuer-provenance-transducer/test_evidence.py"
       ],
       "docs": "branches/fegefeuer-provenance-transducer/README.md",
       "demo": null,
+      "assets": [
+        "branches/fegefeuer-provenance-transducer/evidence.py",
+        "branches/fegefeuer-provenance-transducer/evidence.sh",
+        "branches/fegefeuer-provenance-transducer/example.json"
+      ],
       "files": [
         {
           "path": "branches/fegefeuer-provenance-transducer/fegefeuer_core.py",
@@ -821,6 +827,26 @@
           "path": "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py",
           "bytes": 8944,
           "sha256": "f390fbf814d30ba1908b648a4f6f8ff32b5cd73223ced7dd569ddaa76ff8c056"
+        },
+        {
+          "path": "branches/fegefeuer-provenance-transducer/test_evidence.py",
+          "bytes": 2057,
+          "sha256": "11a361be8b681163b4a2a7cb4533536144e8b0c17b987cf415b05ac1a5c6af67"
+        },
+        {
+          "path": "branches/fegefeuer-provenance-transducer/evidence.py",
+          "bytes": 3485,
+          "sha256": "bfb07869a8316269135086bbf084626615212ac84921257d089af0a4ade5b1ae"
+        },
+        {
+          "path": "branches/fegefeuer-provenance-transducer/evidence.sh",
+          "bytes": 222,
+          "sha256": "228938c4cecb517f1d8c0b3d75cf104ec5de63deb135b53e8a7c291bf6c694ce"
+        },
+        {
+          "path": "branches/fegefeuer-provenance-transducer/example.json",
+          "bytes": 1604,
+          "sha256": "69cc38c0ddae954819abf94f2440a4b2ccf096380c57beecb7220dc34eec0dc7"
         }
       ]
     },
