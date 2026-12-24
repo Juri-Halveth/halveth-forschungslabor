@@ -438,8 +438,8 @@
         },
         {
           "path": "branches/security-research-hub/README.md",
-          "bytes": 6578,
-          "sha256": "9de46709ba74f976a7ffdb6bdf27c24de3d8a55044d1d09c0c463eb513ed65f9"
+          "bytes": 6574,
+          "sha256": "7c5c3c813f6f184ced75bd224c87607f29c7de8c487058b9ce5b12f364cf4916"
         },
         {
           "path": "branches/security-research-hub/model.test.mjs",
@@ -468,8 +468,8 @@
         },
         {
           "path": "branches/security-workbench/README.md",
-          "bytes": 6822,
-          "sha256": "0f6a5dfd56459ae604586f5e492eb1be544a139633508c34ea1e4eec84d7152b"
+          "bytes": 6818,
+          "sha256": "01e942668c38df32950c4ae73c19dc8a2fffdcdca3adffab7462bd626873e54b"
         },
         {
           "path": "branches/security-workbench/core.test.mjs",
@@ -542,8 +542,8 @@
         },
         {
           "path": "branches/encounter-systems/README.md",
-          "bytes": 11668,
-          "sha256": "8366d26a2385a60797690fede40ea4c921c8ea7572f189a3283c7de7cd18a0c5"
+          "bytes": 11660,
+          "sha256": "153f0964256da73d558e9210225012755b337c93a5b8f32b26ce818f103fc40a"
         },
         {
           "path": "branches/encounter-systems/model.test.mjs",

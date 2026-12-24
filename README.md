@@ -205,4 +205,4 @@ Gemeinsame Hilfsfunktionen unter `scripts/` prüfen Plain-JSON, Quellenpakete un
 
 Projektleitung: **Juri / HALVETH**. Entwicklung mit KI-Unterstützung. `SOURCE_PROVENANCE.json` bindet die übernommenen Codebytes und ihre historische Commitfassung. Die bisherigen Lizenzbedingungen gelten weiter; siehe [Lizenzzuordnung](LICENSES.md). Frühere nichttechnische Arbeiten werden getrennt privat erhalten.
 
-[Portfolio](https://juri-halveth.github.io/) · [Kontakt](mailto:security@halveth.de)
+[Portfolio](https://juri-halveth.github.io/) · [Kontakt](mailto:info@halveth.de)

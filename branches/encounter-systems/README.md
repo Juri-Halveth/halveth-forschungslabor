@@ -142,4 +142,4 @@ Der Forschungsworkflow arbeitet mit lesenden Repository-Berechtigungen, gebunden
 
 Die ursprüngliche lokale Anschauung bleibt erhalten. Dieser Branch erweitert sie um wissenschaftlich prüfbare Fragen, Referenzen, Versuche und eine öffentliche Quellfassung. Anwendungen auf reale Dienste bleiben eigene Integrationsaufgaben.
 
-**Lizenzen:** Code, Tests, HTML und CSS: MIT. Daten/Fixtures: CC0 1.0. Neu geschriebene Texte: CC BY 4.0. Siehe die [Lizenzübersicht](../../LICENSES.md). Kontakt: [security@halveth.de](mailto:security@halveth.de).
+**Lizenzen:** Code, Tests, HTML und CSS: MIT. Daten/Fixtures: CC0 1.0. Neu geschriebene Texte: CC BY 4.0. Siehe die [Lizenzübersicht](../../LICENSES.md). Kontakt: [info@halveth.de](mailto:info@halveth.de).
