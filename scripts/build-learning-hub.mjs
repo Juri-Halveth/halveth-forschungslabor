@@ -10,7 +10,7 @@ const hash=bytes=>createHash("sha256").update(bytes).digest("hex");
 const escape=text=>String(text).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 const github="https://github.com/Juri-Halveth/halveth-forschungslabor/";
 export function safeSourcePath(value){
-  if (["README.md", "mathematikraum/README.md", "mathematikraum/test_web.py", "mathematikraum/vergleich/models.js", "mathematikraum/vergleich/models.test.cjs"].includes(value)) return value;
+  if (["mathematikraum/restinformation/kernmodell.py", "mathematikraum/restinformation/beobachtungsluecke.py", "mathematikraum/restinformation/BEOBACHTUNG.md", "README.md", "mathematikraum/README.md", "mathematikraum/test_web.py", "mathematikraum/vergleich/models.js", "mathematikraum/vergleich/models.test.cjs"].includes(value)) return value;
   if(typeof value!=="string"||!value||value.startsWith("/")||value.includes("\\")||value.split("/").some(p=>!p||p===".."||p==="."||p.startsWith("."))||! /^(branches|research|scripts)\//.test(value))throw Error("Invalid public source path");
   return value;
 }

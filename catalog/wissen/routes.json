@@ -12,7 +12,14 @@
       "docs": "mathematikraum/README.md",
       "tests": [
         "mathematikraum/test_web.py",
-        "mathematikraum/vergleich/models.test.cjs"
+        "mathematikraum/vergleich/models.test.cjs",
+        "scripts/test_beobachtungsluecke.py",
+        "scripts/test_kernmodell.py"
+      ],
+      "assets": [
+        "mathematikraum/restinformation/kernmodell.py",
+        "mathematikraum/restinformation/beobachtungsluecke.py",
+        "mathematikraum/restinformation/BEOBACHTUNG.md"
       ],
       "demo": "mathematikraum/vergleich/",
       "files": [
@@ -35,6 +42,31 @@
           "path": "mathematikraum/vergleich/models.test.cjs",
           "bytes": 2210,
           "sha256": "e14ef2dcc596321007139b1b9bf7dac9259ee42ab4621c401b6c7d8f01c141d1"
+        },
+        {
+          "path": "scripts/test_beobachtungsluecke.py",
+          "bytes": 4020,
+          "sha256": "a6775275bad4c8def81dd21070d6904cd819b03b1cf4aaf48c37576a9b392f57"
+        },
+        {
+          "path": "scripts/test_kernmodell.py",
+          "bytes": 874,
+          "sha256": "4a704d6ea115ac3a4b1be6507fdf00cf0da38d5e0db474a814ef29b3e5d7a2f5"
+        },
+        {
+          "path": "mathematikraum/restinformation/kernmodell.py",
+          "bytes": 1152,
+          "sha256": "7d44672717536c36fab24633901d9feb401e7bc9d6273c9065d4901eca863481"
+        },
+        {
+          "path": "mathematikraum/restinformation/beobachtungsluecke.py",
+          "bytes": 7894,
+          "sha256": "e2315be6adab98771d69021ee8a59c75c94afb06c9faedc55085924f7cb4bffc"
+        },
+        {
+          "path": "mathematikraum/restinformation/BEOBACHTUNG.md",
+          "bytes": 5130,
+          "sha256": "7985dd237b7564a476275516bc8c397bfb76f244b27904f5c6d7178ea1e2579e"
         }
       ]
     },
@@ -222,7 +254,11 @@
       "description": "Berechne die Ausgänge eines idealen Interferometers und vergleiche Raumzeitkoordinaten in zwei Inertialsystemen.",
       "source": "branches/light-time-model/core.cjs",
       "tests": [
-        "branches/light-time-model/tests/core.test.mjs"
+        "branches/light-time-model/tests/core.test.mjs",
+        "branches/light-time-model/tests/retarded-state.test.mjs"
+      ],
+      "assets": [
+        "branches/light-time-model/retarded-state.mjs"
       ],
       "docs": "branches/light-time-model/README.md",
       "demo": null,
@@ -234,13 +270,23 @@
         },
         {
           "path": "branches/light-time-model/README.md",
-          "bytes": 2439,
-          "sha256": "b8f32d49bf02137fc5b532eb9f15c31c9e1d7cda71805d078865ed2f7d35c3be"
+          "bytes": 2772,
+          "sha256": "48801612250f932cb29fee819050a1f3d9386bcdaffbcb4be52f371bc7f90796"
         },
         {
           "path": "branches/light-time-model/tests/core.test.mjs",
           "bytes": 3818,
           "sha256": "73adefefe4b2ca31015d6b54a0cb38e78f82a306c6025ed2edcd36e4e2093fc7"
+        },
+        {
+          "path": "branches/light-time-model/tests/retarded-state.test.mjs",
+          "bytes": 1437,
+          "sha256": "dbead6894e33c511434202ea6c885cc6d58dbe0ea26733e618c0c4d2462d6135"
+        },
+        {
+          "path": "branches/light-time-model/retarded-state.mjs",
+          "bytes": 1437,
+          "sha256": "31ec1944c51b9ced8b0218057a10fc203f362cfb57a870adb4ec88cc850a4603"
         }
       ]
     },
@@ -803,14 +849,16 @@
       "source": "branches/fegefeuer-provenance-transducer/fegefeuer_core.py",
       "tests": [
         "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py",
-        "branches/fegefeuer-provenance-transducer/test_evidence.py"
+        "branches/fegefeuer-provenance-transducer/test_evidence.py",
+        "branches/fegefeuer-provenance-transducer/test_occurrences.py"
       ],
       "docs": "branches/fegefeuer-provenance-transducer/README.md",
       "demo": null,
       "assets": [
         "branches/fegefeuer-provenance-transducer/evidence.py",
         "branches/fegefeuer-provenance-transducer/evidence.sh",
-        "branches/fegefeuer-provenance-transducer/example.json"
+        "branches/fegefeuer-provenance-transducer/example.json",
+        "branches/fegefeuer-provenance-transducer/occurrences.py"
       ],
       "files": [
         {
@@ -820,8 +868,8 @@
         },
         {
           "path": "branches/fegefeuer-provenance-transducer/README.md",
-          "bytes": 2885,
-          "sha256": "5c152d177d793e52e25ed3cdb89deeaf257ac3e626061d1354c782b36f99e584"
+          "bytes": 3529,
+          "sha256": "6452e07b82d46f6de9d94678fcf48f267f5e25ae74c73f3d9ae8c6af0b364297"
         },
         {
           "path": "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py",
@@ -832,6 +880,11 @@
           "path": "branches/fegefeuer-provenance-transducer/test_evidence.py",
           "bytes": 2057,
           "sha256": "11a361be8b681163b4a2a7cb4533536144e8b0c17b987cf415b05ac1a5c6af67"
+        },
+        {
+          "path": "branches/fegefeuer-provenance-transducer/test_occurrences.py",
+          "bytes": 2092,
+          "sha256": "6aa0bd57345994255f270a09c567fa11df9cd45743177743a786896f1cad2d36"
         },
         {
           "path": "branches/fegefeuer-provenance-transducer/evidence.py",
@@ -847,6 +900,11 @@
           "path": "branches/fegefeuer-provenance-transducer/example.json",
           "bytes": 1604,
           "sha256": "69cc38c0ddae954819abf94f2440a4b2ccf096380c57beecb7220dc34eec0dc7"
+        },
+        {
+          "path": "branches/fegefeuer-provenance-transducer/occurrences.py",
+          "bytes": 3509,
+          "sha256": "a64b6e1b742e07d81506f27c4f5ddfb489e6e5d703158246ff8fb9a0e30170cd"
         }
       ]
     },
