@@ -49,3 +49,30 @@ Stichtags. Der Speichervorteil zählt ausschließlich Nutzbytes im Modell.
 Die Prüfung rekonstruiert alle sichtbaren Zeilen und vergleicht die Entscheidungen.
 Zwei Quellen mit gleicher Versionsnummer können verschiedene Programme liefern.
 Die Herkunft wird deklariert und bleibt getrennt vom Inhalt.
+
+### Wann beeinflusst eine Relation die Prüfung?
+
+`ledger` wertet nur Kanten aus, deren beide Endpunkte zum Bereich und zum
+Stichtag sichtbar sind. Eine sichtbare Kante vom Typ `disputes` setzt
+`needs_review` für die Gruppen beider Endpunkte. Das gilt auch, wenn beide
+manuellen Einordnungen auf `supports` stehen. Eine unterstützende Kante
+hebt diesen Prüfbedarf nicht auf. Die ursprünglichen Bewertungen bleiben
+in der Historie erhalten.
+
+Bei Ableitungen nennt `relation_review.roots` die erreichbaren Wurzel-IDs
+im sichtbaren Ausschnitt. Abweichende Ursprungsangaben auf einem Weg oder
+zwischen mehreren Vorlagen erscheinen unter `origin_conflicts`, fehlende
+unter `unknown_origins`. Beides löst eine Prüfung der betroffenen Gruppe aus.
+Die Wurzeln belegen keine Unabhängigkeit. Eine außerhalb der Sicht liegende
+Vorlage kann fehlen.
+
+Im synthetischen Test stammen drei Einträge mit drei verschiedenen
+Ursprungsangaben laut Versuchsanordnung aus derselben Quelle. Das bloße
+Vergleichen dieser Angaben trennt alle drei Paare irrtümlich. Beim Verfolgen
+der beiden eingetragenen Ableitungen haben alle drei Paare eine gemeinsame
+Wurzel. Daraus folgt keine gemessene Fehlerrate für fremde Daten.
+
+Der Vergleich vor und nach der JSON-Rückleseprüfung umfasst die sichtbaren
+Zeilen, Kanten und Prüfergebnisse. Jede sichtbare Nutzlast wird einmal pro
+Inhaltswert im Arbeitsspeicher als Base64 serialisiert und nach dem Einlesen
+mit Prüfsumme und Originalbytes verglichen. Der Bericht allein ist kein wiederherstellbares Archiv.

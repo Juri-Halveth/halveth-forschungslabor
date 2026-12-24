@@ -113,11 +113,98 @@ def next_sample(curves, known, costs, speed):
     return best, scores[best]
 
 
+PRIOR = ((0, 0, 1, 2, 1, 2, 2, 1, 0),
+             (0, 1, 1, 2, 2, 1, 0, 1, 0),
+             (0, 1, 0, 0, 0, 1, 0, 1, 0))
+
+
+def guaranteed_sample(known, costs, speed):
+    """Choose one measurement by guaranteed reduction per cost, no path prior.
+
+    Exact values on an integer grid. The worst feasible observation is the
+    midpoint of the two neighboring values clipped to the envelope at i.
+    """
+    grid = range(len(costs))
+    if (not {0, len(costs)-1} <= known.keys() or not known.keys() < set(grid)
+            or any(type(i) is not int for i in known)):
+        raise ValueError("Require observed endpoints and an open interior point")
+    if any(rational(c) <= 0 for c in costs):
+        raise ValueError("Costs must be positive")
+    rows = [(i, y, 0) for i, y in known.items()]
+    before = area(rows, speed)
+    scores = {}
+    times = sorted(known)
+    for left, right in zip(times, times[1:]):
+        middle = (rational(known[left]) + rational(known[right])) / 2
+        for i in range(left+1, right):
+            lo, hi = bounds(rows, speed, i)
+            y = min(hi, max(lo, middle))
+            scores[i] = (before - area(rows + [(i, y, 0)], speed)) / costs[i]
+    best = max(scores, key=scores.get)
+    return best, scores[best]
+
+
+def held_out_benchmark():
+    """Exhaust all remaining unit-step bridges. Never fill gaps using the oracle."""
+    from itertools import accumulate, product
+    from functools import lru_cache
+
+    counts = dict(tested=0, prior_misses=0, covered=0)
+    strategies = {k:dict(better=0, equal=0, worse=0, area_sum=0, uniform_sum=0)
+                  for k in ("prior_only", "prior_with_fallback", "guaranteed_only")}
+    costs = (1,)*9
+
+    @lru_cache(maxsize=None)
+    def plan(points, use_prior):
+        known = dict(points)
+        if use_prior and any(all(c[i] == y for i, y in points) for c in PRIOR):
+            return next_sample(PRIOR, known, costs, 1)[0], False
+        return guaranteed_sample(known, costs, 1)[0], use_prior
+
+    @lru_cache(maxsize=None)
+    def evaluate(points):
+        rows = [(i, y, 0) for i, y in points]
+        data = knots(rows, 1)
+        return area(rows, 1), [_bounds(data, 1, i) for i in range(9)]
+
+    def record(label, score, baseline):
+        r = strategies[label]
+        r["better" if score < baseline else "worse" if score > baseline else "equal"] += 1
+        r["area_sum"] += score
+        r["uniform_sum"] += baseline
+
+    for increments in product((-1, 0, 1), repeat=8):
+        if sum(increments):
+            continue
+        curve = tuple(accumulate(increments, initial=0))
+        if curve in PRIOR:
+            continue
+        counts["tested"] += 1
+        uniform, _ = evaluate(tuple((i, curve[i]) for i in (0, 3, 5, 8)))
+        covered = True
+        for use_prior in (True, False):
+            observed = {0:0, 8:0}
+            missed = False
+            for _ in range(2):
+                i, miss = plan(tuple(sorted(observed.items())), use_prior)
+                missed |= miss
+                observed[i] = curve[i]
+            score, intervals = evaluate(tuple(sorted(observed.items())))
+            covered &= all(a <= y <= b for (a,b),y in zip(intervals, curve))
+            if use_prior:
+                if missed:
+                    counts["prior_misses"] += 1
+                else:
+                    record("prior_only", score, uniform)
+            record("prior_with_fallback" if use_prior else "guaranteed_only", score, uniform)
+        counts["covered"] += covered
+    return dict(counts, strategies=strategies)
+
+
+
 def sampling_benchmark():
     """Compare four exact samples on nine grid points, without look-ahead."""
-    prior = [(0, 0, 1, 2, 1, 2, 2, 1, 0),
-             (0, 1, 1, 2, 2, 1, 0, 1, 0),
-             (0, 1, 0, 0, 0, 1, 0, 1, 0)]
+    prior = PRIOR
     random_pairs = list(combinations(range(1, 8), 2))
     results = []
     for curve in prior:
@@ -182,10 +269,11 @@ def three_body():
 
 def receipt():
     return {
-        "value": {"sampling": sampling_benchmark(), "three_body": three_body()},
+        "value": {"sampling": sampling_benchmark(), "held_out": held_out_benchmark(), "three_body": three_body()},
         "source": "synthetic 9-point prior and analytic rotating triangle",
-        "version": "observation-gap/1",
+        "version": "observation-gap/2",
         "assumptions": ["|dx/dt| <= 1", "sampling: uniform prior on three paths, unit costs",
+                        "held-out: increments -1, 0, 1 over eight steps, return to zero, excluding the prior",
                         "orbit: G*m=sqrt(3), radius=omega=1, t in [0,4], held-out grid 1/64"],
         "uncertainty": "sampling: exact. orbit: assumed measurement tolerance 1e-11, rounded oracle",
         "reproduction": {"script_sha256": sha256(Path(__file__).read_bytes()).hexdigest(),

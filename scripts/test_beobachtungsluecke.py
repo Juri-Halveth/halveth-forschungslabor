@@ -75,6 +75,36 @@ class Benchmarks(unittest.TestCase):
         self.assertEqual([x["covered_of_9"] for x in rows], [9, 9, 9])
         self.assertEqual([x["steps"][1]["index"] for x in rows], [6, 6, 5])
 
+    def test_most_uncertain_result_against_half_step_oracle(self):
+        for y in range(-4, 5):
+            known = {0:0, 4:y}
+            rows = [(0,0,0), (4,y,0)]
+            base = gap.area(rows, 1)
+            for costs in ([1]*5, [1,1,4,2,1]):
+                scores = {}
+                for i in range(1,4):
+                    # Integer endpoints imply an extremum on the half grid.
+                    valid = [Q(k,2) for k in range(-8,9)
+                             if abs(k)<=2*i and abs(2*y-k)<=2*(4-i)]
+                    scores[i] = min((base-gap.area(rows+[(i,m,0)],1))/costs[i]
+                                    for m in valid)
+                pick = max(scores, key=scores.get)
+                self.assertEqual(gap.guaranteed_sample(known,costs,1), (pick,scores[pick]))
+        self.assertEqual(gap.guaranteed_sample({0:1, 2:1},[1]*3,0),(1,0))
+        for known, costs in [({0:1,2:4},[1]*3), ({0:1,2:1},[1,0,1]), ({0:0},[1]*3)]:
+            with self.assertRaises(ValueError):
+                gap.guaranteed_sample(known,costs,1)
+
+    def test_every_unseen_bridge_including_prior_failures(self):
+        outcome = gap.held_out_benchmark()
+        self.assertEqual((outcome["tested"], outcome["prior_misses"], outcome["covered"]),
+                         (1104, 660, 1104))
+        for k,r in outcome["strategies"].items():
+            self.assertEqual(r["better"]+r["equal"]+r["worse"], 444 if k=="prior_only" else 1104)
+        r = outcome["strategies"]["prior_with_fallback"]
+        self.assertEqual((r["better"],r["equal"],r["worse"]),(29,1045,30))
+        self.assertEqual((r["area_sum"],r["uniform_sum"]), (10011,10010))
+
     def test_three_body_oracle_and_convergence(self):
         orbit = gap.three_body()
         self.assertLess(orbit["max_force_residual"], 1e-12)

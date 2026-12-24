@@ -45,8 +45,8 @@
         },
         {
           "path": "scripts/test_beobachtungsluecke.py",
-          "bytes": 4020,
-          "sha256": "a6775275bad4c8def81dd21070d6904cd819b03b1cf4aaf48c37576a9b392f57"
+          "bytes": 5671,
+          "sha256": "d3fddc6e52903d9d46b42f44b891701f909564867dada5cf5c81ebfef3ddfba6"
         },
         {
           "path": "scripts/test_kernmodell.py",
@@ -60,13 +60,13 @@
         },
         {
           "path": "mathematikraum/restinformation/beobachtungsluecke.py",
-          "bytes": 7894,
-          "sha256": "e2315be6adab98771d69021ee8a59c75c94afb06c9faedc55085924f7cb4bffc"
+          "bytes": 11476,
+          "sha256": "6bf40830fd51f5df4964886332142ee43381b8bc5c16b940b94d958fed2d793b"
         },
         {
           "path": "mathematikraum/restinformation/BEOBACHTUNG.md",
-          "bytes": 5130,
-          "sha256": "7985dd237b7564a476275516bc8c397bfb76f244b27904f5c6d7178ea1e2579e"
+          "bytes": 6709,
+          "sha256": "9102019f7ef749cb00d9865fff0e515d69e84a8ffed511ff637762cb474605de"
         }
       ]
     },
@@ -868,8 +868,8 @@
         },
         {
           "path": "branches/fegefeuer-provenance-transducer/README.md",
-          "bytes": 3529,
-          "sha256": "6452e07b82d46f6de9d94678fcf48f267f5e25ae74c73f3d9ae8c6af0b364297"
+          "bytes": 5069,
+          "sha256": "900264512ab9e51555af09303969ff563497cdf9ed2e0b7eba550ca5e818bd33"
         },
         {
           "path": "branches/fegefeuer-provenance-transducer/test_fegefeuer_core.py",
@@ -883,8 +883,8 @@
         },
         {
           "path": "branches/fegefeuer-provenance-transducer/test_occurrences.py",
-          "bytes": 2092,
-          "sha256": "6aa0bd57345994255f270a09c567fa11df9cd45743177743a786896f1cad2d36"
+          "bytes": 6311,
+          "sha256": "38c472f5239d87d1f4c9120550a85244c15911b32c8371f02b4d761b81768904"
         },
         {
           "path": "branches/fegefeuer-provenance-transducer/evidence.py",
@@ -903,8 +903,8 @@
         },
         {
           "path": "branches/fegefeuer-provenance-transducer/occurrences.py",
-          "bytes": 3509,
-          "sha256": "a64b6e1b742e07d81506f27c4f5ddfb489e6e5d703158246ff8fb9a0e30170cd"
+          "bytes": 5853,
+          "sha256": "637c2938676441401aac35d4c1ee5fefdd0573dcfeeedf0b6fc2d09ba1fd986d"
         }
       ]
     },

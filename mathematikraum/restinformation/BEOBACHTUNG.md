@@ -44,6 +44,33 @@ Im eingebauten Beispiel beträgt R adaptiv 7, 7 und 10 gegenüber 7, 8 und 10
 bei festen Zeiten 0, 3, 5 und 8. Nur ein Beispiel profitiert. Der verwendete
 Prior enthält die Testsignale. Für fremde Messreihen ist damit kein Vorteil belegt.
 
+### Gegenprobe außerhalb der drei bekannten Verläufe
+
+Die zweite Fassung untersucht alle 1.107 Wege mit acht Schritten aus
+{−1, 0, 1} von null nach null. Nach Ausschluss der drei Muster bleiben 1.104
+Testfälle. Nur die beiden Endpunkte und jeweils schon erhobene Werte gehen in
+die Planung ein. Die Vergleichsgruppe benutzt immer die Zeiten 0, 3, 5 und 8.
+Ein kleineres R ist besser.
+
+| Planung | Fälle | besser | gleich | schlechter | Summe R | Summe R bei festen Zeiten |
+|---|---:|---:|---:|---:|---:|---:|
+| Drei bekannte Muster, nur lösbare Fälle | 444 | 29 | 385 | 30 | 4.215 | 4.214 |
+| Bei fehlendem Muster garantierte Verringerung wählen | 1.104 | 29 | 1.045 | 30 | 10.011 | 10.010 |
+| Beide Messzeiten nach garantierter Verringerung wählen | 1.104 | 196 | 146 | 762 | 11.212 | 10.010 |
+
+In 660 Fällen scheiterte die nächste Auswahl ohne Ersatzregel. Beide
+vollständigen Strategien umschlossen an jedem Gitterpunkt den wahren Wert.
+Die festen Zeiten gewinnen hier im Mittel. Die Auswahl der Wege ist keine
+Stichprobe aus einer beobachteten Population.
+
+Bei fehlerfreien Messungen und V > 0 bleibt nach Einsetzen eines neuen
+Messwerts y zwischen den Werten a und b eine Fläche der Form
+C − ((y − a)² + (b − y)²)/(2V). Ihr Maximum liegt bei (a + b)/2,
+beschnitten auf das zulässige Intervall. Bei V = 0 ist die Fläche null.
+`guaranteed_sample` maximiert die so gesicherte Flächenabnahme pro Kosteneinheit
+für genau einen Schritt. Das garantiert keine optimale Folge von Messungen.
+`next_sample` behält seine Fehlermeldung bei fehlendem Muster.
+
 ## Kontrollierte Dreikörperbahn
 
 Drei gleiche Massen rotieren um den Schwerpunkt, im Abstand von jeweils 120°.
