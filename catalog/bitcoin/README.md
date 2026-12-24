@@ -1,5 +1,7 @@
 # Can 17 results hide a missing test?
 
+[Experiments 002 and 003 · two captures, one indistinguishable report](provenance/)
+
 [Run the experiment](https://juri-halveth.github.io/halveth-forschungslabor/bitcoin/?lang=en) · [Deutsch](https://juri-halveth.github.io/halveth-forschungslabor/bitcoin/?lang=de)
 
 The default example copies A3 over B2. Both have the ID `p2mr_single_leaf_script_tree`. A dashboard that checks only row count and the set of IDs still sees 17 rows and 11 names. It has lost the result from file B. Switch to **Not run** to see why even a complete inventory needs a separate outcome check.
