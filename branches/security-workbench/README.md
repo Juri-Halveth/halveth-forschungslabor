@@ -87,4 +87,4 @@ Ein neuer Fall ergänzt Eingabe, Erwartung, tatsächlichen Consumer, Gegenhypoth
 
 ## Herkunft
 
-Eigene neue Implementierung, keine übernommene Exploit-Implementierung. [Vendor- und Werkzeugquellen](SOURCES.md). [Repository-Lizenzen](../../LICENSES.md): Code MIT, Erläuterungen CC BY 4.0, Metadaten CC0. Historische Grants und Quellregister bleiben erhalten. Kontakt für Sicherheitskommunikation: `security@halveth.de`.
+Eigene neue Implementierung, keine übernommene Exploit-Implementierung. [Vendor- und Werkzeugquellen](SOURCES.md). [Repository-Lizenzen](../../LICENSES.md): Code MIT, Erläuterungen CC BY 4.0, Metadaten CC0. Historische Grants und Quellregister bleiben erhalten. Kontakt für Sicherheitskommunikation: `info@halveth.de`.

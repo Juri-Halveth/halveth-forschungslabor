@@ -140,4 +140,4 @@ werden nicht automatisch veröffentlicht.
 
 Code: MIT. Eigene Erläuterungen: CC BY 4.0. Katalogmetadaten: CC0. Verlinkte
 Quellen behalten ihre Bedingungen. [Repository-Lizenzen](../../LICENSES.md).
-Kontakt: `security@halveth.de`.
+Kontakt: `info@halveth.de`.
