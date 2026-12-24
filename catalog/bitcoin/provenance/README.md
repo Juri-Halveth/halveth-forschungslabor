@@ -11,6 +11,10 @@ Use Node 24.22.1 or later in the 24 series and Python 3.11+. No npm install, wal
 
 Open the printed results directory under catalog/bitcoin/provenance. The original captured records in capture-X.json and capture-Y.json include measured outputs. Compare relabeled.json and rewritten.json with capture-X.json. report.json contains all verdicts. The CI test uses an empty temporary folder. Outputs are local and excluded from Git.
 
+## Reading report.json
+
+Each check builds on the previous one. `inventory` requires each planned identity exactly once. `match` also requires the expected outcome categories. `fixedX` additionally requires every run label to be X. `equalsCaptureX` compares all fields by identity, independent of order. A skipped case retains its identity and fails at `match`. A missing case already fails at `inventory`. Older reports used `inventory` for the combined check. Regenerate those reports before comparing the fields.
+
 ## Expected results and limits
 
 * Each process returns 14 constructions and 3 expected input rejections. Both share one implementation and input set. They do not independently validate Bitcoin Core.
@@ -19,6 +23,8 @@ Open the printed results directory under catalog/bitcoin/provenance. The origina
 * A mixed report can be legitimate. This experiment evaluates a specific claim that all records belong to one selected run. No signature, transaction spending, consensus, wallet or mainnet behavior is tested.
 
 ## Deutsch
+
+Bei einem übersprungenen Fall bleibt der Bestand vollständig (`inventory`). Die Ergebniskategorie weicht ab (`match`). Fehlt die Zeile ganz, scheitert bereits die Bestandsprüfung. Ältere Berichte fassen beide Prüfungen unter `inventory` zusammen. Für Vergleiche bitte neu erzeugen.
 
 Zwei Prozesse führen denselben Prüfer aus. Der Vergleich mit X erkennt einen veränderten Messwert und eine fremde Sitzungskennung. Bei gleichen Messwerten und vollständig angeglichenen Kennungen bleibt kein Unterschied im Bericht. Die grüne letzte Zeile zeigt die Grenze der Aussagekraft. Die 131.072 Kombinationen entstehen aus zwei Aufnahmen. Sie messen keine reale Fehlerhäufigkeit.
 

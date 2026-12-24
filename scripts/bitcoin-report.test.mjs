@@ -50,6 +50,11 @@ test('Two actual captures, 11 scenarios and exhaustive binary attribution',()=>{
     assert.notEqual(read('capture-X'),read('relabeled'));
     const r=JSON.parse(read('report'));
     assert.equal(Object.keys(r.checks).length,11);
+    assert.deepEqual(r.checks.skip,{inventory:true,match:false,fixedX:false,equalsCaptureX:false});
+    for(const name of ['missing','duplicate']){
+      assert.deepEqual(r.checks[name],{inventory:false,match:false,fixedX:false,equalsCaptureX:false});
+    }
+    assert.deepEqual(r.checks.alteredValue,{inventory:true,match:true,fixedX:true,equalsCaptureX:false});
     assert.deepEqual(r.census,{total:131072,mixed:131070,inventoryMixed:131070,uniformMixed:0,uniform:2,fixedX:1});
   } finally {rmSync(dir,{recursive:true,force:true});}
 });
