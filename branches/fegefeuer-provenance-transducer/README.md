@@ -38,3 +38,14 @@ Kopiere [example.json](example.json) außerhalb des Repositories. Ersetze die Ei
 - `verdict` ist die eigene Einstufung als `supports`, `disputes` oder `open`.
 
 Die Ausgabe zeigt den Verlauf pro Aussage und Rolle. `latest_observations` enthält alle Bewertungen zum jüngsten Ereigniszeitpunkt. Bei Wechsel, Widerspruch, aktuell offener Bewertung oder unklarer Herkunft erscheint `needs_review`. Frühere Aussagen bleiben erhalten. Ein leeres Ergebnis bedeutet fehlende passende Beobachtungen. Das Werkzeug erkennt keine fehlenden Soll-Anforderungen, prüft keine externen Quellen und leitet aus unterschiedlichen Ursprungskennungen keine Unabhängigkeit ab.
+
+### Gleiche Bytes, getrennte Beobachtungen
+
+`occurrences.ledger(case, payloads, edges)` verwendet dieselbe Prüfung wie
+`evidence.py`. Zu jeder ID gehört ein Bytewert. Eine Relation hat die Form
+`(Kind, Bezug, Typ)`, etwa `("b","a","derived_from")`. Nur Ableitungen
+müssen kreisfrei sein. Die Sicht enthält keine Nutzdaten außerhalb des
+Stichtags. Der Speichervorteil zählt ausschließlich Nutzbytes im Modell.
+Die Prüfung rekonstruiert alle sichtbaren Zeilen und vergleicht die Entscheidungen.
+Zwei Quellen mit gleicher Versionsnummer können verschiedene Programme liefern.
+Die Herkunft wird deklariert und bleibt getrennt vom Inhalt.

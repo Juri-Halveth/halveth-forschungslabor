@@ -52,3 +52,10 @@ Forschungslabor der dortigen Dokumentationslizenz.
 
 - [Raumzeit und kausale Struktur, Einstein Online](https://www.einstein-online.info/en/spacetime/)
 - [CODATA-Konstanten, NIST](https://physics.nist.gov/cuu/Constants/Table/allascii.txt)
+
+### Verzögerte Beobachtung
+
+[retarded-state.mjs](retarded-state.mjs) berechnet die Emissionszeit für ein
+erklärtes Bewegungsmodell. Die [Tests](tests/retarded-state.test.mjs) zeigen
+auch, warum mehrere Ursachen dieselbe Beobachtung erzeugen können.
+[Messlücken und Orakel](../../mathematikraum/restinformation/BEOBACHTUNG.md).
