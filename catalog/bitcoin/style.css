@@ -1,0 +1,32 @@
+/* SPDX-License-Identifier: MIT */
+:root{color-scheme:dark;--a:#70efd7;--b:#b0a7ff;--bad:#ffbd76;--line:#27354b}
+*{box-sizing:border-box}
+body{margin:0;color:#eef6ff;background:radial-gradient(ellipse at 85% 0,#162b42,transparent 58%),#080f1c;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1080px,93%);margin:auto;padding:20px 0 70px}
+header,.flex,.row,.verdict{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:18px;font:13px monospace;letter-spacing:1px}
+header b{margin-right:auto}i,a,small{color:var(--a)}a{text-underline-offset:4px}
+h1{font-size:clamp(34px,5.4vw,66px);letter-spacing:-.05em;line-height:1.04;margin:32px 0 16px}
+h2{font-size:21px;margin:0 0 14px}p{color:#c0ccdf;margin:10px 0 20px;max-width:84ch}
+button,select{background:#122139;color:#eef6ff;border:1px solid #435877;border-radius:8px;cursor:pointer;font:inherit;padding:10px 13px;max-width:100%}
+button[aria-pressed=true],button:hover{color:#061524;background:var(--a)}
+:focus-visible{outline:3px solid white;outline-offset:3px}
+.controls{margin:20px 0;gap:7px}.controls button{font-size:14px}
+label{min-width:0;flex:1;font-size:13px;color:#bfccdf}
+select{display:block;width:100%;margin-top:5px;font:14px monospace;text-overflow:ellipsis}
+article{border:1px solid var(--line);background:#101b2ccf;padding:22px;border-radius:16px;margin:16px 0}
+.grid{display:grid;grid-template-columns:1.6fr 1fr;gap:20px}
+.row{margin:10px 0;gap:5px;font:13px monospace}
+.cell{flex:1;text-align:center;padding:11px 0;border-radius:6px;border:1px solid currentColor;color:var(--a);background:#133038}
+.b{color:var(--b);background:#242343}
+.bad{background:var(--bad);color:#161222;border-color:var(--bad)}
+.gone{border-style:dashed;color:var(--bad);background:none}
+.verdict{justify-content:space-between;border-bottom:1px solid var(--line);padding:10px 0;font-size:14px}
+.verdict strong{color:var(--a)}.verdict .fail,em{font-style:normal;color:var(--bad)}
+small{font:13px monospace;letter-spacing:.08em}
+code{overflow-wrap:anywhere;color:white;font-size:13px}
+#reason{margin:13px 0 0;font-size:15px}
+.metric{font-size:30px;font-weight:700;color:var(--a);display:block}
+footer{margin-top:26px;font-size:14px}footer a{display:inline-block;margin:4px 14px 5px 0}
+@media(max-width:780px){.grid{grid-template-columns:1fr;gap:10px}.inputs{display:block}label{display:block;margin-top:8px}article{padding:14px}.row{gap:3px;font-size:11px}header span{font-size:10px}header{gap:7px;font-size:11px}.verdict{font-size:13px}.cell{padding:8px 0}}
+[hidden]{display:none}

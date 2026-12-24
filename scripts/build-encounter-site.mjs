@@ -39,6 +39,9 @@ export const licenseFiles = Object.freeze([
 
 // Source and public addresses are explicit; adjacent files never enter Pages.
 export const publicFiles = Object.freeze([
+  ...["index.html", "style.css", "model.mjs", "view.mjs"].map(name => ({
+    path: "bitcoin/" + name, sourcePath: "catalog/bitcoin/" + name,
+  })),
   ...["vergleich/index.html", "vergleich/style.css", "vergleich/models.js", "vergleich/app.js",
     "catalog/catalog.js", ...["hol", "iset", "nf", "ql", "set"].flatMap(book =>
       [`beweise/${book}/labels.js`, ...Array.from({length: 16}, (_, n) => `beweise/${book}/${n.toString(16)}.js`)])].map(name => ({

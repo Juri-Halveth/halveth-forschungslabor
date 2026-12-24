@@ -2,6 +2,8 @@
 
 Im [Faltlabor](branches/fold-resolution-lab/) kannst du ein ideales Blatt falten. Bei jeder Faltung halbiert sich die Grundfläche des Stapels und die Zahl der Lagen verdoppelt sich. Weitere Browserexperimente und lokale Werkzeuge in JavaScript und Python zeigen, welche Regel sie verwenden und wie du das Ergebnis prüfen kannst.
 
+[**Bitcoin · 17 Ergebnisse, ein Test fehlt**](https://juri-halveth.github.io/halveth-forschungslabor/bitcoin/) · [Code und Reproduktion](catalog/bitcoin/) – simulierte Berichtsfehler mit den Fallnamen aus zwei BIP-360-Dateien. DE / EN. Keine Wallet erforderlich.
+
 [**Forschungslabor direkt öffnen**](https://juri-halveth.github.io/halveth-forschungslabor/) · [Wissen & Code](https://juri-halveth.github.io/halveth-forschungslabor/wissen/) · [Modulquellen](branches/)
 
 Die Sammlung ist ein Forschungs- und Prototyping-Stand. Modelltests und lokale Gegenproben sind keine pauschalen externen Sicherheits- oder Naturwirkungsnachweise. [Person und Projektname](IDENTITY.md) sind getrennt zugeordnet.
