@@ -22,9 +22,9 @@ const labelOK=(rows,run)=>['X','Y'].includes(run)&&rows.every(r=>r.run===run);
 const key=keyOf;
 const ledger=new Map(X.map(r=>[key(r),r]));
 function grade(rows){
- const inventory=inspect(rows).match;
- const fixedX=inventory&&labelOK(rows,'X');
- return {inventory,fixedX,equalsCaptureX:fixedX&&rows.every(r=>equal(ledger.get(key(r)),r))};
+ const {inventory,match}=inspect(rows);
+ const fixedX=match&&labelOK(rows,'X');
+ return {inventory,match,fixedX,equalsCaptureX:fixedX&&rows.every(r=>equal(ledger.get(key(r)),r))};
 }
 const mixed=X.map((r,i)=>i%2?Y[i]:r);
 const labelOnly=mixed.map(r=>({...r,run:'X'}));
@@ -37,15 +37,15 @@ function test(name,rows,expected){
  assert.deepEqual(Object.values(verdict),expected);
  checks[name]=verdict;
 }
-const yes=[true,true,true],no=[false,false,false];
+const yes=[true,true,true,true],no=[false,false,false,false];
 test('original',X,yes);
 test('reverse',[...X].reverse(),yes);
-test('other',Y,[true,false,false]);
-test('mixed',mixed,[true,false,false]);
-test('relabel',labelOnly,[true,true,false]);
-test('alteredValue',altered,[true,true,false]);
-test('padded',X.map(r=>({...r,run:' X '})),[true,false,false]);
-test('skip',X.map((r,i)=>i?r:{...r,outcome:'not_run'}),no);
+test('other',Y,[true,true,false,false]);
+test('mixed',mixed,[true,true,false,false]);
+test('relabel',labelOnly,[true,true,true,false]);
+test('alteredValue',altered,[true,true,true,false]);
+test('padded',X.map(r=>({...r,run:' X '})),[true,true,false,false]);
+test('skip',X.map((r,i)=>i?r:{...r,outcome:'not_run'}),[true,false,false,false]);
 test('duplicate',[...X,X[0]],no);
 test('missing',X.slice(1),no);
 test('rewriteAllMetadata',rewritten,yes);
@@ -54,11 +54,11 @@ save('relabeled',labelOnly);save('rewritten',rewritten);
 const census={total:0,mixed:0,inventoryMixed:0,uniformMixed:0,uniform:0,fixedX:0};
 for(let m=0;m<2**plan.length;m++){
  const rows=X.map((r,i)=>m>>i&1?Y[i]:r);
- const ok=inspect(rows).match;
+ const {inventory,match:ok}=inspect(rows);
  const x=ok&&labelOK(rows,'X'), uniform=x||(ok&&labelOK(rows,'Y'));
  census.total++;census.uniform+=Number(uniform);census.fixedX+=Number(x);
  if(m!==0&&m!==2**plan.length-1){
-  census.mixed++;census.inventoryMixed+=Number(ok);census.uniformMixed+=Number(uniform);
+  census.mixed++;census.inventoryMixed+=Number(inventory);census.uniformMixed+=Number(uniform);
  }
 }
 assert.deepEqual(census,{total:131072,mixed:131070,inventoryMixed:131070,uniformMixed:0,uniform:2,fixedX:1});
