@@ -34,3 +34,22 @@ test('Pages includes just four demo files',()=>{
   assert.deepEqual(publicFiles.filter(x=>x.path.startsWith('bitcoin/')).map(x=>x.path.split('/')[1]).sort(),
     ['index.html','model.mjs','style.css','view.mjs']);
 });
+
+import {execFileSync} from 'node:child_process';
+import {mkdtempSync,readFileSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+test('Two actual captures, 11 scenarios and exhaustive binary attribution',()=>{
+  const dir=mkdtempSync(join(tmpdir(),'halveth-runs-'));
+  try {
+    execFileSync(process.execPath,['catalog/bitcoin/provenance/run.mjs'],{
+      cwd:join(import.meta.dirname,'..'), env:{...process.env,HALVETH_CAPTURE_DIR:dir}
+    });
+    const read=name=>readFileSync(join(dir,name+'.json'),'utf8');
+    assert.equal(read('capture-X'),read('rewritten'));
+    assert.notEqual(read('capture-X'),read('relabeled'));
+    const r=JSON.parse(read('report'));
+    assert.equal(Object.keys(r.checks).length,11);
+    assert.deepEqual(r.census,{total:131072,mixed:131070,inventoryMixed:131070,uniformMixed:0,uniform:2,fixedX:1});
+  } finally {rmSync(dir,{recursive:true,force:true});}
+});

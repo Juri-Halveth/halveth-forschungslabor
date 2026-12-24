@@ -25,6 +25,14 @@ function draw(){
     <div class="flex"><button id="all">${L('Check every combination','Alle Kombinationen prüfen')}</button>
     <button id="save">${L('Export JSON','JSON exportieren')}</button></div>
     <div id="stats" aria-live="polite"></div>
+    <article>
+    <small>002 / 003 · X + Y</small>
+    <h2>${L('Can you tell which run produced the report?','Aus welchem Lauf stammt der Bericht?')}</h2>
+    <p>${L('Two runs produce the same values. Follow one row from Y as its labels change. This browser example uses synthetic data.','Zwei Läufe liefern gleiche Werte. Verfolge eine Zeile aus Y, während sich ihre Kennungen ändern. Der Browser simuliert die Daten.')}</p>
+    <div class="flex"><button id="step"></button><code id="sample"></code></div>
+    <p id="explain" aria-live="polite"></p>
+    <a href="https://github.com/Juri-Halveth/halveth-forschungslabor/tree/main/catalog/bitcoin/provenance">${L('Run both processes locally and review all 131,072 assignments','Beide Prozesse lokal starten und 131.072 Zuordnungen prüfen')}</a>
+    </article>
     <article><h2>${L('What does this tell us about Bitcoin?','Was sagt das über Bitcoin?')}</h2>
     <p>${L('BIP 360 proposes a new output format. A wallet team needs separate evidence for constructing an output, spending it and recovering a backup. A complete construction report alone proves none of the later steps.','BIP 360 schlägt ein neues Ausgabeformat vor. Ein Wallet-Team muss das Erstellen eines Ausgangs, das Ausgeben und die Wiederherstellung aus einer Sicherung getrennt prüfen. Ein vollständiger Bericht zum ersten Schritt belegt die weiteren Schritte nicht.')}</p>
     <p>${L('This simulation compares record identities and expected categories only. No transactions, signatures, funds or wallet software are tested. No Bitcoin defect is claimed. BIP 360 was a draft on 24 Dec 2026.','Die Simulation vergleicht nur Datensatzidentitäten und Soll-Kategorien. Sie testet weder Transaktionen noch Signaturen, Guthaben oder Wallet-Software. Es wurde kein Bitcoin-Fehler nachgewiesen. BIP 360 war am 24.12.2026 ein Entwurf.')}</p>
@@ -35,6 +43,23 @@ function draw(){
     <a href="https://github.com/Juri-Halveth/halveth-forschungslabor/tree/main/catalog/bitcoin">GitHub · MIT</a>
     </footer></article>`;
   for(const btn of document.querySelectorAll('[data-mode]')) btn.onclick=()=>{mode=btn.dataset.mode;update()};
+  let phase=0;
+  function showRun(){
+    const record=[['Y','02'],['X','02'],['X','01']][phase];
+    $('sample').textContent='X / 01 / 42  ↔  '+record.join(' / ')+' / 42';
+    $('step').textContent=L(['Set run to X','Set session to 01','Restart'],['Lauf auf X setzen','Sitzung auf 01 setzen','Neu starten'])[phase];
+    $('explain').textContent=L([
+      'Run and session differ. The value 42 matches.',
+      'The run now matches. Session 02 still differs from 01.',
+      'All fields match. The row came from Y. The report alone can no longer show that.'
+    ],[
+      'Lauf und Sitzung unterscheiden sich. Der Wert 42 stimmt überein.',
+      'Der Lauf stimmt jetzt überein. Sitzung 02 weicht noch von 01 ab.',
+      'Alle Felder stimmen überein. Die Zeile stammt aus Y. Im Bericht allein ist das nicht mehr erkennbar.'
+    ])[phase];
+  }
+  $('step').onclick=()=>{phase=(phase+1)%3;showRun()};
+  showRun();
   $('a').onchange=()=>{i=Number($('a').value);if(i===j)j=(i+1)%17;update()};
   $('b').onchange=()=>{j=Number($('b').value);update()};
   $('all').onclick=()=>{
