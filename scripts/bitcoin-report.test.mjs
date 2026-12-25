@@ -58,3 +58,10 @@ test('Two actual captures, 11 scenarios and exhaustive binary attribution',()=>{
     assert.deepEqual(r.census,{total:131072,mixed:131070,inventoryMixed:131070,uniformMixed:0,uniform:2,fixedX:1});
   } finally {rmSync(dir,{recursive:true,force:true});}
 });
+test('Bitcoin demo and reproduction guides link to the run provenance discussion',()=>{
+  const issue='https://github.com/Juri-Halveth/halveth-forschungslabor/issues/63';
+  for(const path of ['view.mjs','README.md','provenance/README.md']){
+    const source=readFileSync(new URL('../catalog/bitcoin/'+path,import.meta.url),'utf8');
+    assert.ok(source.includes(path==='view.mjs'?`href="${issue}"`:`](${issue})`),path);
+  }
+});
