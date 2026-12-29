@@ -4,7 +4,25 @@
   "project": "HALVETH",
   "scope": "Current repository module and research entry points, not an audit of other repositories",
   "entries": [
-    {"id": "mathematikraum", "title": "Mathematikraum · Beweise und Prototypen vergleichen", "description": "Zwei Aussagen mit ihren Voraussetzungen öffnen, eine Gegenprobe ausführen und den Beleg mit beiden Quellen herunterladen.", "source": "mathematikraum/vergleich/models.js", "docs": "mathematikraum/README.md", "tests": ["mathematikraum/test_web.py", "mathematikraum/vergleich/models.test.cjs", "scripts/test_beobachtungsluecke.py", "scripts/test_kernmodell.py"], "assets": ["mathematikraum/restinformation/kernmodell.py", "mathematikraum/restinformation/beobachtungsluecke.py", "mathematikraum/restinformation/BEOBACHTUNG.md"], "demo": "mathematikraum/vergleich/"},
+    {
+      "id": "mathematikraum",
+      "title": "Mathematikraum · Beweise und Prototypen vergleichen",
+      "description": "Zwei Aussagen mit ihren Voraussetzungen öffnen, eine Gegenprobe ausführen und den Beleg mit beiden Quellen herunterladen.",
+      "source": "mathematikraum/vergleich/models.js",
+      "docs": "mathematikraum/README.md",
+      "tests": [
+        "mathematikraum/test_web.py",
+        "mathematikraum/vergleich/models.test.cjs",
+        "scripts/test_beobachtungsluecke.py",
+        "scripts/test_kernmodell.py"
+      ],
+      "assets": [
+        "mathematikraum/restinformation/kernmodell.py",
+        "mathematikraum/restinformation/beobachtungsluecke.py",
+        "mathematikraum/restinformation/BEOBACHTUNG.md"
+      ],
+      "demo": "mathematikraum/vergleich/"
+    },
     {
       "id": "system-essence-detector",
       "title": "Zwei lokale Verzeichnisbäume vergleichen",
@@ -77,7 +95,9 @@
         "branches/light-time-model/tests/core.test.mjs",
         "branches/light-time-model/tests/retarded-state.test.mjs"
       ],
-      "assets": ["branches/light-time-model/retarded-state.mjs"],
+      "assets": [
+        "branches/light-time-model/retarded-state.mjs"
+      ],
       "docs": "branches/light-time-model/README.md",
       "demo": null
     },
@@ -97,7 +117,10 @@
       "title": "1001 Türen – Zahlen, Rollen und Zustandsräume",
       "description": "Alle Werte von 0 bis 1000 erkunden, Darstellungen und Wege vergleichen und ein endliches Abstimmungsmodell ausführen.",
       "source": "branches/1001-doors/model.mjs",
-      "tests": ["branches/1001-doors/model.test.mjs", "branches/1001-doors/role-journey.test.mjs"],
+      "tests": [
+        "branches/1001-doors/model.test.mjs",
+        "branches/1001-doors/role-journey.test.mjs"
+      ],
       "docs": "branches/1001-doors/README.md",
       "demo": "branches/1001-doors/"
     },
@@ -106,7 +129,10 @@
       "title": "Chronosphere – vier sichtbare Zeitkanäle",
       "description": "Eine kompakte, verschiebbare Vektoruhr mit vier Zeitkanälen und einer voll nutzbaren Terminal-Shell.",
       "source": "branches/temporal-clock/vector/ClockWindow.cs",
-      "tests": ["branches/temporal-clock/vector/Program.cs", "branches/temporal-clock/ClockSelfTest.cs"],
+      "tests": [
+        "branches/temporal-clock/vector/Program.cs",
+        "branches/temporal-clock/ClockSelfTest.cs"
+      ],
       "docs": "branches/temporal-clock/README.md",
       "demo": null
     },
@@ -115,7 +141,10 @@
       "title": "Faltgrenze – Papier, Kompression und Prüftiefe",
       "description": "Beobachte eine maßgebundene Umlegebewegung und den berechneten Stapel bis zur illustrativen Freiraumschwelle; vergleiche danach die getrennte hypothetische Raumkompression und die Prüftiefe für Codefragen.",
       "source": "branches/fold-resolution-lab/model.js",
-      "tests": ["branches/fold-resolution-lab/model.test.mjs", "branches/fold-resolution-lab/fold-motion.test.mjs"],
+      "tests": [
+        "branches/fold-resolution-lab/model.test.mjs",
+        "branches/fold-resolution-lab/fold-motion.test.mjs"
+      ],
       "docs": "branches/fold-resolution-lab/README.md",
       "demo": "faltgrenze/"
     },
@@ -124,7 +153,9 @@
       "title": "Security Research – Methoden, Quellen und nächste Gegenprobe",
       "description": "18 Prüfmethoden, vier lokale Gegenproben, öffentliche Fallanalysen und ein exportierbarer Forschungsplan mit getrenntem Arbeits- und Belegstand.",
       "source": "branches/security-research-hub/model.mjs",
-      "tests": ["branches/security-research-hub/model.test.mjs"],
+      "tests": [
+        "branches/security-research-hub/model.test.mjs"
+      ],
       "docs": "branches/security-research-hub/README.md",
       "demo": "security/"
     },
@@ -363,6 +394,17 @@
         "branches/next-action-navigator/model.test.mjs"
       ],
       "docs": "branches/next-action-navigator/README.md",
+      "demo": null
+    },
+    {
+      "id": "studio404-contact",
+      "title": "Studio 404 · Sitzkontakt gegenrechnen",
+      "description": "Unabhängig angegebene Weltkoordinaten gegen eine gemeldete Kontaktlücke prüfen.",
+      "source": "branches/studio404-contact/probe.mjs",
+      "tests": [
+        "branches/studio404-contact/probe.test.mjs"
+      ],
+      "docs": "branches/studio404-contact/README.md",
       "demo": null
     }
   ]
