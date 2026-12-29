@@ -1099,6 +1099,34 @@
           "sha256": "2520eb7d384a97a93951aca871383b42a37e4f4765ad5bc8792e04b9cb415031"
         }
       ]
+    },
+    {
+      "id": "studio404-contact",
+      "title": "Studio 404 · Sitzkontakt gegenrechnen",
+      "description": "Unabhängig angegebene Weltkoordinaten gegen eine gemeldete Kontaktlücke prüfen.",
+      "source": "branches/studio404-contact/probe.mjs",
+      "tests": [
+        "branches/studio404-contact/probe.test.mjs"
+      ],
+      "docs": "branches/studio404-contact/README.md",
+      "demo": null,
+      "files": [
+        {
+          "path": "branches/studio404-contact/probe.mjs",
+          "bytes": 2511,
+          "sha256": "d390107a18fd104457cb1929ba9d723426a23af463d2f0e086895aceef7fe847"
+        },
+        {
+          "path": "branches/studio404-contact/README.md",
+          "bytes": 730,
+          "sha256": "6702c034d132d88a494819f0afb232ec2b168a4d7c68ffbbd4617250004e4eea"
+        },
+        {
+          "path": "branches/studio404-contact/probe.test.mjs",
+          "bytes": 887,
+          "sha256": "6181d2ba616a4de35254a2773f806abaf29b753dd8bdd13cf28aad19e7bbbc27"
+        }
+      ]
     }
   ]
 }
