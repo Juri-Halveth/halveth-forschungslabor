@@ -3,6 +3,12 @@
 Diese Auswahl übernimmt ihre jeweiligen ursprünglichen Dateilizenzen. Sie
 verleiht keine Rechte an verlinkten Quellen oder an fremden Projekten.
 
+## HALVETH STROM · strom-0.1.0
+
+Für diese Version haben die Einzelzuordnungen im [STROM-Dateiregister](research/strom/HALVETH-RIGHTS.json) Vorrang vor den allgemeinen Regeln. Für jede dort mit Pfad, Git-Blob und SHA-256 bezeichnete Datei gilt [LicenseRef-HALVETH-PIRL-2.0](LICENSE-HALVETH-PIRL-2.0.md) ausschließlich für die eigens geschaffenen, geschützten und autorisierten Beiträge in der benannten Fassung. Zuschreibung an Juri (Projekt HALVETH), @Juri-Halveth. Codex unterstützte Implementierung, Prüfung und Darstellung.
+
+Messwerte, Ideen, Verfahren und Namen sind ausgenommen. Rechte Dritter, gesetzliche Ausnahmen und frühere wirksame Freigaben bleiben erhalten. Die Zuordnung erfasst keine zukünftige Fassung und ändert die Rechte anderer Module nicht.
+
 ## Rang 3 im festen V5-Pool
 
 Für die Fassung `r3-2026-12-13.1` im Verzeichnis

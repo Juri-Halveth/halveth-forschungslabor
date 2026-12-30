@@ -2,6 +2,8 @@
 
 Im [Faltlabor](branches/fold-resolution-lab/) kannst du ein ideales Blatt falten. Bei jeder Faltung halbiert sich die Grundfläche des Stapels und die Zahl der Lagen verdoppelt sich. Weitere Browserexperimente und lokale Werkzeuge in JavaScript und Python zeigen, welche Regel sie verwenden und wie du das Ergebnis prüfen kannst.
 
+[**HALVETH STROM · 14 Bestellungen zwischen Absturz und Antwort**](https://juri-halveth.github.io/halveth-forschungslabor/strom/) · [Rust, Bash und Messdaten](research/strom/) · Zweimal 9.600 Anfragen. Ein Raspberry Pi übernimmt den Bestelldienst.
+
 [**Bitcoin · 17 Ergebnisse, ein Test fehlt**](https://juri-halveth.github.io/halveth-forschungslabor/bitcoin/) · [Code und Reproduktion](catalog/bitcoin/) – simulierte Berichtsfehler mit den Fallnamen aus zwei BIP-360-Dateien. DE / EN. Keine Wallet erforderlich.
 
 [**Forschungslabor direkt öffnen**](https://juri-halveth.github.io/halveth-forschungslabor/) · [Wissen & Code](https://juri-halveth.github.io/halveth-forschungslabor/wissen/) · [Modulquellen](branches/)
@@ -112,6 +114,10 @@ es dort auch eine [NOVA-Anleitung](catalog/LEARNING_PIPELINE.md#weiterarbeiten-m
 Vier bewegte Punkte, eine flache und eine räumliche Ansicht: Projektion,
 tatsächliches Zusammenfallen, 4 → 3 → 2 → 1 Orte und zwei mögliche Wege
 zwischen denselben gespeicherten Bildern. [Direkt ausprobieren](https://juri-halveth.github.io/halveth-forschungslabor/endeck/).
+
+### [HALVETH STROM · Wenn die Antwort noch fehlt](research/strom/)
+
+Was wird aus einer bereits gespeicherten Bestellung, wenn der Prozess vor der Antwort stirbt? Verfolge den Wechsel vom PC auf den Pi anhand zweier Zeitreihen und prüfe jede Bestell-ID offline. [Zum Versuch](https://juri-halveth.github.io/halveth-forschungslabor/strom/)
 
 ### [Nachhall – Prozessende und erhaltene Ergebnisse](research/lifecycle-echo/)
 

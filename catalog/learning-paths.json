@@ -178,6 +178,24 @@
       "demo": "signals.html#signal-experiment"
     },
     {
+      "id": "strom",
+      "title": "HALVETH STROM · 14 Bestellungen zwischen Absturz und Antwort",
+      "description": "Ein Raspberry Pi übernimmt den Bestelldienst. Zwei Zeitreihen zeigen, welche Aufträge schon gesichert waren und welche Antworten noch fehlten.",
+      "source": "research/strom/src/server.rs",
+      "tests": [
+        "research/strom/run.bash",
+        "research/strom/src/verify.rs",
+        "research/strom/check-orders.bash"
+      ],
+      "docs": "research/strom/README.md",
+      "assets": [
+        "research/strom/index.html",
+        "research/strom/SHA256SUMS",
+        "research/strom/HALVETH-RIGHTS.json"
+      ],
+      "demo": "strom/"
+    },
+    {
       "id": "lifecycle-echo",
       "title": "Nachhall – Prozessende und Ergebnis",
       "description": "Vier eigene Python-Läufe trennen Prozessende, erhaltene Daten, abgefangene Ausnahmen und neue Instanzen.",

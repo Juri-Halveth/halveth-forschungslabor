@@ -591,6 +591,66 @@
       ]
     },
     {
+      "id": "strom",
+      "title": "HALVETH STROM · 14 Bestellungen zwischen Absturz und Antwort",
+      "description": "Ein Raspberry Pi übernimmt den Bestelldienst. Zwei Zeitreihen zeigen, welche Aufträge schon gesichert waren und welche Antworten noch fehlten.",
+      "source": "research/strom/src/server.rs",
+      "tests": [
+        "research/strom/run.bash",
+        "research/strom/src/verify.rs",
+        "research/strom/check-orders.bash"
+      ],
+      "docs": "research/strom/README.md",
+      "assets": [
+        "research/strom/index.html",
+        "research/strom/SHA256SUMS",
+        "research/strom/HALVETH-RIGHTS.json"
+      ],
+      "demo": "strom/",
+      "files": [
+        {
+          "path": "research/strom/src/server.rs",
+          "bytes": 15894,
+          "sha256": "2eb9b6c16b7be465fd939621881d563f4de5cd04bbe257a802f5ee944cbe56cd"
+        },
+        {
+          "path": "research/strom/README.md",
+          "bytes": 8493,
+          "sha256": "6f117f28f2873ce2e5e0e0798c721076b73ae8aee3a9ff632dceaecee84a2154"
+        },
+        {
+          "path": "research/strom/run.bash",
+          "bytes": 1497,
+          "sha256": "f3235e3f517ce2f742d6e441804adf7f854c931b61b9ed78944952a6033d0ec2"
+        },
+        {
+          "path": "research/strom/src/verify.rs",
+          "bytes": 2972,
+          "sha256": "cd9c66a045a89af26e15df56786301610f234cb816847947ec222350e88079a1"
+        },
+        {
+          "path": "research/strom/check-orders.bash",
+          "bytes": 474,
+          "sha256": "875edc8bb5902aeefa8c32a1b98c3b03205eef748fbf7fbc054ad7c521107321"
+        },
+        {
+          "path": "research/strom/index.html",
+          "bytes": 8435,
+          "sha256": "1967d9b3c191a9efedb03a28f0dabc5efb041625d51139f17b8b2efff58da9f9"
+        },
+        {
+          "path": "research/strom/SHA256SUMS",
+          "bytes": 1391,
+          "sha256": "5408ce183a591ba7ea047dbbd19e0626b54d2239988ceba7be109b5a0c4e8fbf"
+        },
+        {
+          "path": "research/strom/HALVETH-RIGHTS.json",
+          "bytes": 5609,
+          "sha256": "dd343b09ecfb96349e893e48f1451dfdb4775dec5eff2eb01362d14ca404c928"
+        }
+      ]
+    },
+    {
       "id": "lifecycle-echo",
       "title": "Nachhall – Prozessende und Ergebnis",
       "description": "Vier eigene Python-Läufe trennen Prozessende, erhaltene Daten, abgefangene Ausnahmen und neue Instanzen.",
