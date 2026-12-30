@@ -1,0 +1,110 @@
+{
+  "schema": "halveth.rights.files.v1",
+  "repository": "Juri-Halveth/halveth-forschungslabor",
+  "version": "strom-0.1.0",
+  "base": "3b0aa10493ae47b715f95645d4fd625f8f00bf6f",
+  "license_map": "LICENSES.md",
+  "license_text": {
+    "path": "LICENSE-HALVETH-PIRL-2.0.md",
+    "git_blob": "55f9f79acba46fea72970c930db1ded0930f6b54",
+    "sha256": "cbccae247a59b7d364a0613ad4f324d4a4c43c2ec749bd07e01b2ef5e17994b7"
+  },
+  "attribution": "Juri (Projekt HALVETH), @Juri-Halveth",
+  "scope": "Only original, protected and authorized contributions identified below in these exact bytes. No directory or future-version grant.",
+  "provenance": "Juri / HALVETH specified the research question, finite scope, tests, release constraints and priorities. Codex assisted with implementation and test execution. No presumption that generated lines are independently protected.",
+  "tdm": {
+    "reserved": true,
+    "scope": "listed authorized contributions only, to the extent legally reservable",
+    "reference": "UrhG § 44b Abs. 3",
+    "exceptions": [
+      "statutory exceptions including applicable research uses",
+      "earlier effective grants",
+      "hosting terms",
+      "permissions expressly granted by the license"
+    ]
+  },
+  "exclusions": ["Facts, measurements, methods, names, standards and third-party material", "Prior grants and statutory exceptions remain unaffected"],
+  "external_inputs": [],
+  "files": [
+    {
+      "path": "research/strom/src/server.rs",
+      "sha256": "2eb9b6c16b7be465fd939621881d563f4de5cd04bbe257a802f5ee944cbe56cd",
+      "git_blob": "82ddf8559cb0dafd07df33d80810aaec23f9c2c6",
+      "origin": {"kind": "ai_assisted_project_work", "path": "research/strom/src/server.rs"},
+      "prior": "Earlier effective grants survive.",
+      "contribution": "Bestelldienst und Übernahme",
+      "exceptions": "Only protected and authorized contributions.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    },
+    {
+      "path": "research/strom/src/verify.rs",
+      "sha256": "cd9c66a045a89af26e15df56786301610f234cb816847947ec222350e88079a1",
+      "git_blob": "f6ada42635d94dcd03c7429dd6d5b3f7bee79f07",
+      "origin": {"kind": "ai_assisted_project_work", "path": "research/strom/src/verify.rs"},
+      "prior": "Earlier effective grants survive.",
+      "contribution": "Zeitreihenabgleich",
+      "exceptions": "Only protected and authorized contributions.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    },
+    {
+      "path": "research/strom/lab/bilanz.rs",
+      "sha256": "f80cf8661aa1bebec6a2486a0df14e38700c12f6d4b3708fe02964ffa18b4fb2",
+      "git_blob": "d7e70a7e12eb9ed08b4c07e2aaae916d5d9138c2",
+      "origin": {"kind": "ai_assisted_project_work", "path": "research/strom/lab/bilanz.rs"},
+      "prior": "Earlier effective grants survive.",
+      "contribution": "Verteilungsmodell",
+      "exceptions": "Only protected and authorized contributions.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    },
+    {
+      "path": "research/strom/lab/puls.rs",
+      "sha256": "b7502e3a6eb944c799ece6e61ed8cb7d0f0fabd5943799e34ae47e4c0216c5b9",
+      "git_blob": "ea4460a0a14392d21636d7d2b1809136ce588741",
+      "origin": {"kind": "ai_assisted_project_work", "path": "research/strom/lab/puls.rs"},
+      "prior": "Earlier effective grants survive.",
+      "contribution": "Pulsversuch",
+      "exceptions": "Only protected and authorized contributions.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    },
+    {
+      "path": "research/strom/check-orders.bash",
+      "sha256": "875edc8bb5902aeefa8c32a1b98c3b03205eef748fbf7fbc054ad7c521107321",
+      "git_blob": "deb47b2ab72c450ee40de794846e1551ebcd3428",
+      "origin": {"kind": "ai_assisted_project_work", "path": "research/strom/check-orders.bash"},
+      "prior": "Earlier effective grants survive.",
+      "contribution": "Bestandsprüfung",
+      "exceptions": "Only protected and authorized contributions.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    },
+    {
+      "path": "research/strom/run.bash",
+      "sha256": "f3235e3f517ce2f742d6e441804adf7f854c931b61b9ed78944952a6033d0ec2",
+      "git_blob": "73330ba4b1149a36c996ea841666eba77ac04df9",
+      "origin": {"kind": "ai_assisted_project_work", "path": "research/strom/run.bash"},
+      "prior": "Earlier effective grants survive.",
+      "contribution": "Versuchsläufe",
+      "exceptions": "Only protected and authorized contributions.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    },
+    {
+      "path": "research/strom/README.md",
+      "sha256": "6f117f28f2873ce2e5e0e0798c721076b73ae8aee3a9ff632dceaecee84a2154",
+      "git_blob": "bbca4464be8d730c11e130503d11403ed5e38248",
+      "origin": {"kind": "ai_assisted_project_work", "path": "research/strom/README.md"},
+      "prior": "Earlier effective grants survive.",
+      "contribution": "Versuchsbeschreibung",
+      "exceptions": "Only protected and authorized contributions.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    },
+    {
+      "path": "research/strom/index.html",
+      "sha256": "1967d9b3c191a9efedb03a28f0dabc5efb041625d51139f17b8b2efff58da9f9",
+      "git_blob": "e3392d387849fb6835f4477e9df232ed6e1c1623",
+      "origin": {"kind": "ai_assisted_project_work", "path": "research/strom/index.html"},
+      "prior": "Earlier effective grants survive.",
+      "contribution": "Webdarstellung",
+      "exceptions": "Only protected and authorized contributions.",
+      "SPDX-License-Identifier": "LicenseRef-HALVETH-PIRL-2.0"
+    }
+  ]
+}

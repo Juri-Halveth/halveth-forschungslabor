@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HALVETH STROM · 14 Bestellungen zwischen Absturz und Antwort</title>
+<meta name="description" content="Ein Raspberry Pi übernimmt im laufenden Bestellversuch. Zwei aufgezeichnete Läufe mit jeweils 9.600 Antworten. Rust, Bash und die Messdaten.">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f5f2e8;background:radial-gradient(ellipse at 87% 14%,#133033,transparent 37%),#0a1116;font:18px/1.58 system-ui,sans-serif;--red:#ff917f;--aqua:#75f0d7;--muted:#b3c3ca;--edge:#35434d}main,header,footer{max-width:1130px;margin:auto;padding:0 6%}header,footer,nav,.legend{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}header,footer{padding-block:26px}header{font-weight:750;letter-spacing:.1em}nav{justify-content:flex-start}a{color:var(--aqua);text-underline-offset:.25em}a:focus-visible,summary:focus-visible{outline:3px solid white;outline-offset:6px}header a,nav a{font:600 14px system-ui;letter-spacing:0}section{border-top:1px solid var(--edge);padding:clamp(28px,5vw,60px) 0}.k,small,dt,footer{font:600 13px/1.6 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.c{color:var(--aqua)}.r{color:var(--red)}h1,h2,p,dl,dd{margin:0}h1,h2,dd{font-weight:660;letter-spacing:-.05em;line-height:1.04}h1{font-size:clamp(39px,6.7vw,80px);margin:.36em 0}h2{font-size:clamp(29px,4vw,47px);margin:.3em 0 .58em}p{max-width:68ch;color:#ced8db;margin-bottom:1em}.lead{font-size:clamp(18px,2vw,22px);max-width:63ch}strong{color:white}figure{margin:32px 0 0;background:#0d171c;border:1px solid var(--edge);border-radius:16px;padding:clamp(13px,3vw,34px)}.track{display:flex;align-items:center;gap:1.3%;min-height:84px}.track:before,.track:after{content:"";flex:1;height:3px;background:var(--red)}.track:after{background:var(--aqua)}.track b{width:3.05%;border:1px solid #ffdfa3;aspect-ratio:1;transform:rotate(45deg);background:#ffd28a24;box-shadow:0 0 16px #f4c57820}.legend{font:600 clamp(12px,1.4vw,15px) monospace}figcaption{font-size:14px;color:var(--muted);margin-top:16px}dl{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}dd{font-size:clamp(28px,4.2vw,49px);margin-top:7px;font-variant-numeric:tabular-nums}summary{cursor:pointer;color:var(--aqua);font-weight:650}details{margin-top:1.2em}details p{margin-top:1em}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:right;border-bottom:1px solid var(--edge);padding:.7em 0}th:first-child,td:first-child{text-align:left}th{font-size:.84em}td:first-child{color:var(--muted)}.note{font-size:15px;margin-top:1.2em}code{color:#ffe0ac}footer{border-top:1px solid var(--edge);text-transform:none;letter-spacing:0}@media(max-width:650px){body{font-size:16px}dl{grid-template-columns:1fr;gap:13px}dl div{display:flex;justify-content:space-between;align-items:baseline}dt{font-size:11px}table{font-size:14px}.track{min-height:58px}.legend{gap:4px}header{font-size:14px}}
+</style></head>
+<body>
+<header>HALVETH <span class="c">STROM / 01</span><a href="https://github.com/Juri-Halveth/halveth-forschungslabor/tree/main/research/strom">Rust &amp; Bash ↗</a></header>
+<main>
+<section>
+<div class="k">Prozessausfall · PC und Raspberry Pi · Messprotokoll</div>
+<h1>14 Bestellungen.<br>Der Server fällt aus.<br><span class="c">Der Pi antwortet.</span></h1>
+<p class="lead">Der PC hat Bestellung Nr. 3.995 beantwortet. Auf dem Raspberry Pi liegen schon 4.009 Einträge. Genau jetzt beenden wir den ersten Serverprozess. Was passiert mit den 14 offenen Antworten?</p>
+<figure>
+<div class="legend"><span class="r">PC · #3995</span><span class="c">Pi · #3996</span></div>
+<div class="track" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+<div class="legend"><span>9,993989 s</span><span>42,352 ms</span><span>10,036341 s</span></div>
+<figcaption>Jede Raute steht für eine der 14 erneut vorgelegten Bestellungen. Die Zeiten markieren die letzte PC-Antwort und die erste Pi-Antwort beim Testclient. Schematische Darstellung des ersten Laufs.</figcaption>
+</figure>
+<dl><div><dt>Antworten im Lauf</dt><dd>9.600</dd></div><div><dt>Davon vom Pi</dt><dd class="c">5.605</dd></div><div><dt>Doppelte Journalzeilen</dt><dd>0</dd></div></dl>
+</section>
+<section>
+<div class="k">01 / Der entscheidende Moment</div>
+<h2>Die Bestellung war schon da.</h2>
+<p>Nr. 3.996 verlangt drei Stück von Artikel 31. Vor jeder Antwort sichert das Gateway den Auftrag auch auf dem Pi. Als der erste Prozess abbricht, liest der Pi sein Journal in <strong>5,438 ms</strong> ein. Er rekonstruiert dabei Bestand und Quittungen.</p>
+<p>Das Gateway legt ihm die offene Gruppe noch einmal vor. Der Pi erkennt jede ID samt Inhalt und gibt die jeweilige Quittung zurück. Der Bestand sinkt dabei kein zweites Mal. Mit Nr. 4.010 geht der normale Betrieb weiter.</p>
+<details><summary>Die 42,352 Millisekunden nachrechnen</summary><p>Die Zeilen 3.995 und 3.996 in der <a href="https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/research/strom/evidence/gap.csv">Zeitreihe</a> enthalten die Empfangszeit in Mikrosekunden. 10.036.341 − 9.993.989 = 42.352 µs. Darin steckt auch die Wartezeit der Stapelbildung. Vom beobachteten Prozessende bis zur ersten Pi-Antwort vergingen 7,019 ms.</p></details>
+</section>
+<section>
+<div class="k">02 / Zwei Abbrucharten · je 24 Sekunden Sollzeit</div>
+<h2>Was ändert der Zeitpunkt?</h2>
+<p>Im ersten Lauf treffen wir gezielt die Lücke nach der Sicherung. Im zweiten beendet ein Timer den Prozess unabhängig vom Bestellstand. Beide Male sendet derselbe Client dieselbe Folge mit einem Soll von 400 Anfragen pro Sekunde.</p>
+<table><thead><tr><th>Messwert</th><th>Nach Kopie</th><th>Timer</th></tr></thead><tbody>
+<tr><td>PC-Antworten</td><td>3.995</td><td>3.881</td></tr>
+<tr><td>Pi-Antworten</td><td>5.605</td><td>5.719</td></tr>
+<tr><td>Erneut vorgelegt</td><td>14</td><td>0</td></tr>
+<tr><td>Journal einlesen</td><td>5,438 ms</td><td>5,240 ms</td></tr>
+<tr class="c"><td>Antwortabstand beim Wechsel</td><td>42,352 ms</td><td>42,776 ms</td></tr>
+<tr><td>Größter Abstand im Lauf</td><td>75,267 ms</td><td>54,383 ms</td></tr>
+<tr><td>Antwortzeit p99</td><td>48,749 ms</td><td>51,673 ms</td></tr>
+<tr><td>Pi-Antworten je Sekunde¹</td><td>399,4</td><td>400,5</td></tr>
+</tbody></table>
+<p class="note">¹ Gemittelt von Sekunde 12 bis vor Sekunde 22. In beiden Läufen lag die längste Antwortpause außerhalb des Wechsels. Zwei Läufe zeigen, was hier passiert ist. Für eine Verfügbarkeitsgarantie reichen sie nicht.</p>
+</section>
+<section>
+<div class="k">03 / Reichweite</div>
+<h2>Was lief weiter?</h2>
+<p>Ein echter Pi hat die Bestelllogik übernommen. PC, Gateway, Testclient und Datenverbindung blieben aktiv. Alle Aufträge waren synthetisch. Einen Stromausfall, die Übernahme eines ganzen Rechners und echte Zahlungen haben wir hier nicht getestet.</p>
+<p>Die nächste Frage ist, ob der Dienst auch dann erreichbar bleibt, wenn der ganze erste Standort mitsamt Gateway ausfällt. Dafür braucht der Versuch einen unabhängigen Zugang und eine Regel, die zwei gleichzeitig schreibende Server verhindert.</p>
+<p>Mit <code>bash run.bash verify</code> prüfst du beide Zeitreihen, das Journal und den Bestand offline.</p>
+<nav><a href="https://github.com/Juri-Halveth/halveth-forschungslabor/tree/main/research/strom">Versuch wiederholen ↗</a><a href="https://github.com/Juri-Halveth/halveth-forschungslabor/tree/main/research/strom/evidence">Messdaten ↗</a><a href="../lifecycle/">Weiter zu Nachhall</a></nav>
+<details lang="en"><summary>English summary</summary><p>A Raspberry Pi took over a synthetic order service after the primary process was killed. In the first run, 14 orders had been replicated before their replies could reach the client. The standby replayed its journal and returned the original receipts with no duplicate journal entries. Both trials delivered 9,600 checked responses each. The PC gateway stayed online. Full host loss and independent power remain open.</p></details>
+</section>
+</main><footer>Juri · HALVETH / STROM 0.1.0<a href="https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/research/strom/HALVETH-RIGHTS.json">PIRL 2.0 · Zuordnung</a></footer>
+</body></html>

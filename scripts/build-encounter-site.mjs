@@ -39,6 +39,7 @@ export const licenseFiles = Object.freeze([
 
 // Source and public addresses are explicit; adjacent files never enter Pages.
 export const publicFiles = Object.freeze([
+  { path: "strom/index.html", sourcePath: "research/strom/index.html" },
   ...["index.html", "style.css", "model.mjs", "view.mjs"].map(name => ({
     path: "bitcoin/" + name, sourcePath: "catalog/bitcoin/" + name,
   })),
