@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 388" role="img" aria-labelledby="name">
+<title id="name">Ein Direktweg von 100 ms zu C bei beiden Quellen. Der Umweg über die Oberfläche hängt von der Tiefe ab.</title>
+<defs><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#114257"/><stop offset="1" stop-color="#061826"/></linearGradient></defs>
+<rect width="960" height="388" rx="14" fill="url(#sea)"/>
+<g font-family="sans-serif" font-size="17" fill="#ecf7f9">
+<text x="34" y="35" letter-spacing="3" font-size="13">HALVETH   /   ECHOLOT                                      SCHNITT DURCH C</text>
+<path d="M32 62H928" stroke="#90d5db" stroke-width="2"/><text x="799" y="49" font-size="14">Oberfläche</text>
+<path d="M52 234.5H504" stroke="#a3c6d4" stroke-dasharray="4 6"/>
+<path d="M110 234.5L398.43 152M110 234.5L398.43 317" fill="none" stroke="#e6f4fb" stroke-width="2.5"/>
+<path d="M110 234.5L299.54 62L398.43 152" fill="none" stroke="#66e5c4" stroke-width="3"/>
+<path d="M110 234.5L226.39 62L398.43 317" fill="none" stroke="#ffbc75" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="110" cy="234.5" r="7" fill="white"/><circle cx="398.43" cy="152" r="7" fill="#66e5c4"/><circle cx="398.43" cy="317" r="7" fill="#ffbc75"/>
+<text x="63" y="226">C</text><text x="44" y="263">86,25 m</text><text x="416" y="157">S1 · 45 m</text><text x="416" y="322">S2 · 127,5 m</text>
+<g transform="translate(560 112)"><text letter-spacing="2" font-size="14">ANKUNFT BEI C</text><text y="47">Direkt · beide Quellen</text><rect y="60" width="190" height="7" fill="white"/><text x="203" y="70">100 ms</text>
+<text y="118" fill="#66e5c4">S1 · über die Oberfläche</text><rect y="131" width="247" height="7" fill="#66e5c4"/><text x="260" y="141">130 ms</text>
+<text y="190" fill="#ffbc75">S2 · über die Oberfläche</text><rect y="203" width="326.6" height="7" fill="#ffbc75"/><text x="235" y="237">171,901 ms</text></g></g></svg>

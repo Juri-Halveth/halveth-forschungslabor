@@ -3,6 +3,10 @@
 Diese Auswahl übernimmt ihre jeweiligen ursprünglichen Dateilizenzen. Sie
 verleiht keine Rechte an verlinkten Quellen oder an fremden Projekten.
 
+## HALVETH ECHOLOT · echolot-0.1.0
+
+Für diese Fassung gilt die gleiche Einzelzuordnung wie bei STROM für die im [ECHOLOT-Dateiregister](research/echolot/HALVETH-RIGHTS.json) ausdrücklich benannten Eigenanteile unter [HALVETH PIRL 2.0](LICENSE-HALVETH-PIRL-2.0.md). Messwerte, Methoden und fremde Beiträge sind ausgenommen.
+
 ## HALVETH STROM · strom-0.1.0
 
 Für diese Version haben die Einzelzuordnungen im [STROM-Dateiregister](research/strom/HALVETH-RIGHTS.json) Vorrang vor den allgemeinen Regeln. Für jede dort mit Pfad, Git-Blob und SHA-256 bezeichnete Datei gilt [LicenseRef-HALVETH-PIRL-2.0](LICENSE-HALVETH-PIRL-2.0.md) ausschließlich für die eigens geschaffenen, geschützten und autorisierten Beiträge in der benannten Fassung. Zuschreibung an Juri (Projekt HALVETH), @Juri-Halveth. Codex unterstützte Implementierung, Prüfung und Darstellung.

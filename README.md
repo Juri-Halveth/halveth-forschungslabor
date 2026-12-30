@@ -2,6 +2,8 @@
 
 Im [Faltlabor](branches/fold-resolution-lab/) kannst du ein ideales Blatt falten. Bei jeder Faltung halbiert sich die Grundfläche des Stapels und die Zahl der Lagen verdoppelt sich. Weitere Browserexperimente und lokale Werkzeuge in JavaScript und Python zeigen, welche Regel sie verwenden und wie du das Ergebnis prüfen kannst.
 
+[**HALVETH ECHOLOT · Zwei Tiefen, drei gleiche Laufzeiten**](research/echolot/) · Warum dieselbe Rechnung zweimal aufgeht und ein Echo die Quellen unterscheidet. Rust und Bash, lokal ausführbar.
+
 [**HALVETH STROM · 14 Bestellungen zwischen Absturz und Antwort**](https://juri-halveth.github.io/halveth-forschungslabor/strom/) · [Rust, Bash und Messdaten](research/strom/) · Zweimal 9.600 Anfragen. Ein Raspberry Pi übernimmt den Bestelldienst.
 
 [**Bitcoin · 17 Ergebnisse, ein Test fehlt**](https://juri-halveth.github.io/halveth-forschungslabor/bitcoin/) · [Code und Reproduktion](catalog/bitcoin/) – simulierte Berichtsfehler mit den Fallnamen aus zwei BIP-360-Dateien. DE / EN. Keine Wallet erforderlich.

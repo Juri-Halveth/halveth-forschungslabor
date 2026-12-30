@@ -1,0 +1,35 @@
+{
+  "schema": "halveth.rights.files.v1",
+  "repository": "Juri-Halveth/halveth-forschungslabor",
+  "version": "echolot-0.1.0",
+  "base": "70961e9965fabd19bee1c022bb9f4d5aa8cbe4ad",
+  "license_map": "LICENSES.md",
+  "license_text": {
+    "path": "LICENSE-HALVETH-PIRL-2.0.md",
+    "git_blob": "55f9f79acba46fea72970c930db1ded0930f6b54",
+    "sha256": "cbccae247a59b7d364a0613ad4f324d4a4c43c2ec749bd07e01b2ef5e17994b7"
+  },
+  "attribution": "Juri (Projekt HALVETH), @Juri-Halveth",
+  "scope": "Only original, protected and authorized contributions identified below in these exact bytes. No directory or future-version grant.",
+  "provenance": "Juri / HALVETH specified the research question, finite scope, tests, release constraints and priorities. Codex assisted with implementation and test execution. No presumption that generated lines are independently protected.",
+  "tdm": {
+    "reserved": true,
+    "scope": "listed authorized contributions only, to the extent legally reservable",
+    "reference": "UrhG § 44b Abs. 3",
+    "exceptions": [
+      "statutory exceptions including applicable research uses",
+      "earlier effective grants",
+      "hosting terms",
+      "permissions expressly granted by the license"
+    ]
+  },
+  "exclusions": ["Facts, measurements, methods, names, standards and third-party material", "Prior grants and statutory exceptions remain unaffected"],
+  "external_inputs": [],
+  "files": [
+
+    {"path":"research/echolot/README.md","sha256":"e93d15a73654ea39cc2c2d897209e736402f2981fb6726181cd1c0bf85bde657","git_blob":"af39e80bf95a498912b8cb20c2e23de405e7848a","origin":{"kind":"ai_assisted_project_work","path":"research/echolot/README.md"},"prior":"Earlier effective grants survive.","contribution":"ECHOLOT model, presentation and reproduction","exceptions":"Only protected and authorized contributions.","SPDX-License-Identifier":"LicenseRef-HALVETH-PIRL-2.0"},
+    {"path":"research/echolot/src/main.rs","sha256":"df3650a381619c0c0add75fba714488fabc29a5740e77706018707581c28f546","git_blob":"75e94fb248d728724f7aec67f79414c0cabdc77e","origin":{"kind":"ai_assisted_project_work","path":"research/echolot/src/main.rs"},"prior":"Earlier effective grants survive.","contribution":"ECHOLOT model, presentation and reproduction","exceptions":"Only protected and authorized contributions.","SPDX-License-Identifier":"LicenseRef-HALVETH-PIRL-2.0"},
+    {"path":"research/echolot/run.bash","sha256":"e2a84914dff2f245e6efc0fe2e50165d50d35ffd29fb996e85ff8338dfef07d9","git_blob":"a83b7a3c392ca4c1c10e67939b46f9c1aa809d1a","origin":{"kind":"ai_assisted_project_work","path":"research/echolot/run.bash"},"prior":"Earlier effective grants survive.","contribution":"ECHOLOT model, presentation and reproduction","exceptions":"Only protected and authorized contributions.","SPDX-License-Identifier":"LicenseRef-HALVETH-PIRL-2.0"},
+    {"path":"research/echolot/echo.svg","sha256":"1068ea80bebd227faa6e1d721bc5aee1ebac4005ca5fd6adbeed39659fc387bc","git_blob":"03fa512de96e3ac245dcb904fa92f7f74cdfb4bb","origin":{"kind":"ai_assisted_project_work","path":"research/echolot/echo.svg"},"prior":"Earlier effective grants survive.","contribution":"ECHOLOT model, presentation and reproduction","exceptions":"Only protected and authorized contributions.","SPDX-License-Identifier":"LicenseRef-HALVETH-PIRL-2.0"}
+  ]
+}
