@@ -1,5 +1,7 @@
 # Can the final report establish who ran a test?
 
+[Research question #63](https://github.com/Juri-Halveth/halveth-forschungslabor/issues/63) · What evidence outside the report would distinguish a single run from a mix of runs? Public or synthetic examples are welcome.
+
 Two Python processes run the same 17 public construction fixtures. Each checks and records the same computed object. The Node runner keeps X in memory, mixes records from X and Y, and compares each candidate with X by revision, file and case ID. The first six names common to both files are separate cases. Run identifiers are local labels. Session UUIDs are observations, not signatures.
 
 ## Reproduce from repository root

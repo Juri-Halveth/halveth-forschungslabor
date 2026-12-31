@@ -1,5 +1,7 @@
 # Can 17 results hide a missing test?
 
+[Research question #63](https://github.com/Juri-Halveth/halveth-forschungslabor/issues/63) · What evidence outside the report would distinguish a single run from a mix of runs? Public or synthetic examples are welcome.
+
 [Experiments 002 and 003 · two captures, one indistinguishable report](provenance/)
 
 [Run the experiment](https://juri-halveth.github.io/halveth-forschungslabor/bitcoin/?lang=en) · [Deutsch](https://juri-halveth.github.io/halveth-forschungslabor/bitcoin/?lang=de)

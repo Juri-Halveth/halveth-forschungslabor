@@ -32,6 +32,8 @@ function draw(){
     <div class="flex"><button id="step"></button><code id="sample"></code></div>
     <p id="explain" aria-live="polite"></p>
     <a href="https://github.com/Juri-Halveth/halveth-forschungslabor/tree/main/catalog/bitcoin/provenance">${L('Run both processes locally and review all 131,072 assignments','Beide Prozesse lokal starten und 131.072 Zuordnungen prüfen')}</a>
+    <p>${L('What evidence outside the report would distinguish a single run from a mix of runs?', 'Welche Belege außerhalb des Berichts würden zeigen, ob die Ergebnisse aus einem oder mehreren Läufen stammen?')}
+    <a href="https://github.com/Juri-Halveth/halveth-forschungslabor/issues/63">${L('Share a public or synthetic example in GitHub issue #63', 'Öffentliches oder synthetisches Beispiel in GitHub-Issue #63 teilen')}</a></p>
     </article>
     <article><h2>${L('What does this tell us about Bitcoin?','Was sagt das über Bitcoin?')}</h2>
     <p>${L('BIP 360 proposes a new output format. A wallet team needs separate evidence for constructing an output, spending it and recovering a backup. A complete construction report alone proves none of the later steps.','BIP 360 schlägt ein neues Ausgabeformat vor. Ein Wallet-Team muss das Erstellen eines Ausgangs, das Ausgeben und die Wiederherstellung aus einer Sicherung getrennt prüfen. Ein vollständiger Bericht zum ersten Schritt belegt die weiteren Schritte nicht.')}</p>
