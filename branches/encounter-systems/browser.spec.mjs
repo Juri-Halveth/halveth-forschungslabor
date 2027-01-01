@@ -201,7 +201,7 @@ test("the repository tunnel exposes every bound source and test route and mobile
   await page.goto("/wissen/");await expect(page.locator(".route")).toHaveCount(registered);
   await expect(page.getByRole("link",{name:"Code",exact:true})).toHaveCount(registered);
   await expect(page.getByRole("link",{name:"Tests",exact:true})).toHaveCount(registered);
-  await expect(page.locator('.route').filter({hasText:'ASTER Quelllinse'})).toHaveCount(1);
+  await expect(page.locator('.route').filter({hasText:'Quelllinse – vier Adressen getrennt prüfen'})).toHaveCount(1);
   await expect(page.locator('.route').filter({hasText:'1001 Türen'}).getByRole('link',{name:'Ansicht öffnen ↗',exact:true})).toHaveAttribute('href','../branches/1001-doors/');
   await expect(page.locator('.route').filter({hasText:'Sicherheitsprüfungen'}).getByRole('link',{name:'Ansicht öffnen ↗',exact:true})).toHaveAttribute('href','../sicherheitslabor/');
   await expect(page.locator('.route').filter({hasText:'Security Research'}).getByRole('link',{name:'Ansicht öffnen ↗',exact:true})).toHaveAttribute('href','../security/');
