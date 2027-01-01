@@ -95,5 +95,5 @@ export const FAMILIES = Object.freeze({web:'Web & Parser',identity:'Identität &
 export const ROLES = Object.freeze([
   {id:'capture',system:'HALVETH',title:'System zerlegen',text:'Oberflächen, Zustände und zulässige Gegenmodelle öffnen.'},
   {id:'evaluate',system:'LUCINET',title:'Differenz prüfen',text:'Quelle, Consumer, Gegenprobe und Beleggrenze zusammenhalten.'},
-  {id:'coordinate',system:'RACHEL',title:'Arbeit weiterführen',text:'Nächste Aktion, Verantwortlichkeit und Wiederaufnahme festhalten.'},
+  {id:'coordinate',system:'LUCINETA',title:'Arbeit weiterführen',text:'Nächste Aktion, Verantwortlichkeit und Wiederaufnahme festhalten.'},
 ]);

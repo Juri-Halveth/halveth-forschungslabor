@@ -45,12 +45,12 @@ Das wachsende Projektwissen besteht aus versionierten Regeln, Beispielen und
 Tests. Ein selbstlernendes KI-Modell oder eine Änderung von Modellgewichten
 wird hierdurch nicht implementiert.
 
-## Weiterarbeiten mit NOVA
+## Weiterarbeiten mit LUCINET
 
 Der Wissenstunnel oben prüft **dieses** Repository. Für einen begrenzten,
 lesenden Blick über öffentliche HALVETH-Repositories hinweg kann die
-[NOVA Research Workbench](https://github.com/Juri-Halveth/lucinet-seedspace/tree/main/nova)
-einen getrennten lokalen Arbeitsstand anlegen. Im NOVA-Checkout, mit Python 3.11+
+[LUCINET Research Workbench](https://github.com/Juri-Halveth/lucinet-seedspace/tree/main/nova)
+einen getrennten lokalen Arbeitsstand anlegen. Im LUCINET-Checkout, mit Python 3.11+
 und einem für GitHub angemeldeten `gh`, zum Beispiel:
 
 ```sh
@@ -61,9 +61,9 @@ python nova/nova.py --workspace ../halveth-research-local verify
 python nova/nova.py --workspace ../halveth-research-local resume
 ```
 
-Der Beispielpfad liegt außerhalb des NOVA-Checkouts. Stelle sicher, dass dein
+Der Beispielpfad liegt außerhalb des LUCINET-Checkouts. Stelle sicher, dass dein
 lokaler Speicherort auch außerhalb anderer Git-Checkouts liegt, und
-veröffentliche den NOVA-Arbeitsordner nicht ungeprüft.
+veröffentliche den LUCINET-Arbeitsordner nicht ungeprüft.
 `universe` liest über GitHub nur die gewählte, begrenzte Auswahl und bindet sie
 an den aufgelösten Commit. `files_read`, `eligible_files` und
 `omitted_file_count` zeigen, was der Lauf erfasst beziehungsweise ausgelassen

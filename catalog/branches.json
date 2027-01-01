@@ -147,7 +147,7 @@
     },
     {
       "id": "aster-source-lens",
-      "title": "ASTER Quelllinse – Quelle, Darstellung und Zeitspur trennen",
+      "title": "Quelllinse – Quelle, Darstellung und Zeitspur trennen",
       "description": "Vier Adressen und Digestvergleich als lokaler Quellprototyp; Ursache und Außenwirkung bleiben ungebunden.",
       "path": "branches/aster-source-lens",
       "entry": "src/aster-lens.mjs",

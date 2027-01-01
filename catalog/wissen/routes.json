@@ -433,13 +433,13 @@
       "files": [
         {
           "path": "branches/security-research-hub/model.mjs",
-          "bytes": 10767,
-          "sha256": "5ed22307c6b8704f24f5cc7cf0d13ad642be288c025961b1142ca2657e053ad1"
+          "bytes": 10771,
+          "sha256": "0337256db3ef3b5bb604a36bb93d2e4ec012987a31aa6f8a1bb8414905e60bde"
         },
         {
           "path": "branches/security-research-hub/README.md",
-          "bytes": 6574,
-          "sha256": "7c5c3c813f6f184ced75bd224c87607f29c7de8c487058b9ce5b12f364cf4916"
+          "bytes": 6577,
+          "sha256": "417846a38203089fe19a30df3062122a6bc588eacfe9b6aaa12ecd51017fe57a"
         },
         {
           "path": "branches/security-research-hub/model.test.mjs",
@@ -483,8 +483,8 @@
         },
         {
           "path": "branches/encounter-systems/browser.spec.mjs",
-          "bytes": 30562,
-          "sha256": "e99c32bd3137d7ee986130bb7584d841f8ef0fc3026bcdc4f0fa17fc18e51aa5"
+          "bytes": 30591,
+          "sha256": "7b24216ac7f5212726c3f146eab296bb1ead53476507ff6691a22b2c5c027e88"
         }
       ]
     },
@@ -557,8 +557,8 @@
         },
         {
           "path": "branches/encounter-systems/browser.spec.mjs",
-          "bytes": 30562,
-          "sha256": "e99c32bd3137d7ee986130bb7584d841f8ef0fc3026bcdc4f0fa17fc18e51aa5"
+          "bytes": 30591,
+          "sha256": "7b24216ac7f5212726c3f146eab296bb1ead53476507ff6691a22b2c5c027e88"
         }
       ]
     },
@@ -1004,7 +1004,7 @@
     },
     {
       "id": "aster-source-lens",
-      "title": "ASTER Quelllinse – vier Adressen getrennt prüfen",
+      "title": "Quelllinse – vier Adressen getrennt prüfen",
       "description": "Synthetische Quellrecords und Digests vergleichen, ohne Kausalität oder reale Beobachtung zu behaupten.",
       "source": "branches/aster-source-lens/src/aster-lens.mjs",
       "tests": [
@@ -1020,8 +1020,8 @@
         },
         {
           "path": "branches/aster-source-lens/README.md",
-          "bytes": 1728,
-          "sha256": "7519ec62eed56032c45ebe873d5d339664981e981b34cbfb585db0713af3ba4b"
+          "bytes": 1722,
+          "sha256": "9f3b15529f115b80e29bc0f2743037eeb9b486653a555842940ca4d51f707ebc"
         },
         {
           "path": "branches/aster-source-lens/test/aster-lens.test.mjs",
