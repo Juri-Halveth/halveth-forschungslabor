@@ -1,4 +1,4 @@
-# ASTER Quelllinse · vier Adressen getrennt prüfen
+# Quelllinse · vier Adressen getrennt prüfen
 
 Dieser kleine, lokal ausführbare Kern hält **Quelle**, **Darstellung**, **ältere Spur** und **aktuellen Zustand** als getrennte Records. Er vergleicht vorhandene SHA-256-Digests der beiden Zeitadressen. Fehlt einer, bleibt das Ergebnis `UNKNOWN`.
 

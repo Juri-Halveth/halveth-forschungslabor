@@ -1,5 +1,7 @@
 # HALVETH Forschungslabor
 
+[HALVETH und LUCINETA im Überblick](SYSTEME.md) · [Drei Meldungen vergleichen](https://juri-halveth.github.io/arbeiten/#gegenprobe)
+
 Im [Faltlabor](branches/fold-resolution-lab/) kannst du ein ideales Blatt falten. Bei jeder Faltung halbiert sich die Grundfläche des Stapels und die Zahl der Lagen verdoppelt sich. Weitere Browserexperimente und lokale Werkzeuge in JavaScript und Python zeigen, welche Regel sie verwenden und wie du das Ergebnis prüfen kannst.
 
 [**HALVETH STROM · 14 Bestellungen zwischen Absturz und Antwort**](https://juri-halveth.github.io/halveth-forschungslabor/strom/) · [Rust, Bash und Messdaten](research/strom/) · Zweimal 9.600 Anfragen. Ein Raspberry Pi übernimmt den Bestelldienst.
@@ -107,7 +109,7 @@ verknüpft alle aktuellen Modul- und Forschungsordner mit konkreten Quellen,
 Tests, Erklärungen und den veröffentlichten Ansichten. Dateibindungen und
 Gegenbeispiele werden in CI erneut geprüft. [Methode für Mitwirkende](catalog/LEARNING_PIPELINE.md).
 Für begrenztes, lesendes Wiederfinden über öffentliche Repositories hinweg gibt
-es dort auch eine [NOVA-Anleitung](catalog/LEARNING_PIPELINE.md#weiterarbeiten-mit-nova).
+es dort auch eine [LUCINET-Anleitung](catalog/LEARNING_PIPELINE.md#weiterarbeiten-mit-lucinet).
 
 ### [ENDECK – Was sieht ein Quadrat?](branches/endeck-observer/)
 
@@ -187,7 +189,7 @@ In-Memory-Prototyp mit Ereignisidentität, Kandidatenaufnahme, HOLD und protokol
 
 Python-Regelmodell mit dreiwertiger Logik, explizitem Vorrang und Replay der mitgelieferten Modelle.
 
-### [ASTER Quelllinse – Quelle, Darstellung und Zeitspur trennen](branches/aster-source-lens/)
+### [Quelllinse – Quelle, Darstellung und Zeitspur trennen](branches/aster-source-lens/)
 
 Vier getrennte Quelladressen mit begrenztem Digestvergleich. Der aus dem privaten Forschungsarchiv ausgewählte Code ist hier öffentlich testbar; persönliche Erzählungen und Identitätsrecords wurden nicht übernommen.
 

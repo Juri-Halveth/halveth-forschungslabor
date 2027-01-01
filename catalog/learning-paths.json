@@ -327,7 +327,7 @@
     },
     {
       "id": "aster-source-lens",
-      "title": "ASTER Quelllinse – vier Adressen getrennt prüfen",
+      "title": "Quelllinse – vier Adressen getrennt prüfen",
       "description": "Synthetische Quellrecords und Digests vergleichen, ohne Kausalität oder reale Beobachtung zu behaupten.",
       "source": "branches/aster-source-lens/src/aster-lens.mjs",
       "tests": [

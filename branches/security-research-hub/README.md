@@ -123,11 +123,11 @@ einen konkreten Auftrag wird die aktuelle Programmpolicy erneut gebunden.
 | --- | --- |
 | HALVETH | Oberflächen, Zustand und mögliche Modelle öffnen |
 | LUCINET | Differenz, Gegenprobe, Quelle und Beleggrenze prüfen |
-| Rachel | Arbeitszustand, Zuständigkeit und Wiederaufnahme halten |
+| LUCINETA | Arbeitszustand, Zuständigkeit und Wiederaufnahme halten |
 
 Diese Rollen werden vom Navigator zugeordnet. Die Ansicht startet keine
 separaten Agenten und verbindet sich nicht automatisch mit einem privaten
-Rachel-Board. Der JSON-Plan ist ein eigener Vertrag, kein stiller Import in ein
+Auftragsboard. Der JSON-Plan ist ein eigener Vertrag, kein stiller Import in ein
 anderes System.
 
 ## Weiterbauen

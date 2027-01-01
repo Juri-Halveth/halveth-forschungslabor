@@ -41,7 +41,7 @@ export function buildPlan(input) {
   const needed=['target','owner','policyUrl','allowedAction'].filter(key=>!input.scope[key].trim());
   const route=input.environment==='PROGRAM'?'BIND_CURRENT_PROGRAM_POLICY':input.environment==='OWN_LOCAL'?'COMPARE_OWNED_SYNTHETIC_FIXTURE':'TRACE_PUBLIC_SOURCE';
   const first=route==='BIND_CURRENT_PROGRAM_POLICY'
-    ?task('scope','Aktuelle Policy und exaktes Asset binden',needed.length?'Noch offen: '+needed.join(', ')+'. Zuerst Quelle und zulässige Handlung dokumentieren.':'Die Felder sind ausgefüllt. Nun die tatsächliche Policy, Ausschlüsse und erlaubten Verfahren an der Quelle prüfen.','RACHEL')
+    ?task('scope','Aktuelle Policy und exaktes Asset binden',needed.length?'Noch offen: '+needed.join(', ')+'. Zuerst Quelle und zulässige Handlung dokumentieren.':'Die Felder sind ausgefüllt. Nun die tatsächliche Policy, Ausschlüsse und erlaubten Verfahren an der Quelle prüfen.','LUCINETA')
     :route==='COMPARE_OWNED_SYNTHETIC_FIXTURE'
       ?task('scope','Eigenen lokalen Prüfstand festlegen','Dieses Browserlabor kann seine festen synthetischen Beispiele berechnen. Andere lokale Dienste oder Geräte brauchen einen eigenen Ausführungsscope.','HALVETH')
       :task('scope','Öffentliche Quelle und Version lesen','Einen konkreten Quellstand, den tatsächlichen Consumer und die gewünschte Sicherheitseigenschaft festhalten.','HALVETH');
@@ -50,7 +50,7 @@ export function buildPlan(input) {
     task('counter','Gegenmodell und kleinste Gegenprobe formulieren',methods[0].counter+' Unterscheidende lokale Prüfung: '+methods[0].test,'LUCINET'),
     task('effect','Beobachtung und behauptete Wirkung vergleichen','Version, Eingabe, tatsächlich beobachtete Ausgabe und fehlende Wirkungskante getrennt notieren. Ein Source-Fund oder Modellpass bleibt in seinem Scope.','LUCINET'),
     task('review','Korrektur und normalen Pfad gegenprüfen','Absichtlich defekte Kontrolle, korrigierte Variante und legitime Nutzung gegen dieselbe erwartete Eigenschaft prüfen.','LUCINET'),
-    task('handoff','Berichtsstand und Wiederaufnahme festhalten','Reproduktion, Grenzen, Verantwortlichkeit und nächsten Auslöser dokumentieren. Aktuelle Einreichungs- und Veröffentlichungsregeln getrennt prüfen.','RACHEL')];
+    task('handoff','Berichtsstand und Wiederaufnahme festhalten','Reproduktion, Grenzen, Verantwortlichkeit und nächsten Auslöser dokumentieren. Aktuelle Einreichungs- und Veröffentlichungsregeln getrennt prüfen.','LUCINETA')];
   return {
     schema:'halveth.security-research-plan.v1',logicVersion:VERSION,
     input:JSON.parse(JSON.stringify(input)),route,
